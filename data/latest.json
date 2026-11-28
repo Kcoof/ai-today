@@ -1,69 +1,41 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T14:30:38.332Z",
+  "generatedAt": "2026-11-28T19:14:12.826Z",
   "news": [
     {
       "id": "n-2026-11-28-1",
-      "title": "أطلقت Google DeepMind AlphaProof Code: ثورة في التحقق من البرمجيات المعقدة",
-      "titleEn": "Google DeepMind Launches AlphaProof Code: Revolution in Complex Software Verification",
-      "summary": "كشفت Google DeepMind عن AlphaProof Code، نظام ذكاء اصطناعي قادر على كتابة ثلاثة ملايين سطر من البراهين للتحقق من برمجيات معقدة مثل تطبيق Signal. يمثل هذا الإنجاز تقدمًا كبيرًا في ضمان سلامة البرمجيات باستخدام الذكاء الاصطناعي.",
-      "summaryEn": "Google DeepMind unveiled AlphaProof Code, an AI system capable of writing three million lines of proofs to verify complex software like Signal. This breakthrough represents significant progress in ensuring software safety using artificial intelligence.",
-      "category": "models",
+      "title": "نماذج GGUF الملوثة بالبرمجيات الخبيثة على Hugging Face تصل إلى 2400 ضحية",
+      "titleEn": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "كشف أمني كبير حيث تم العثور على نماذج GGUF التي تحتوي على برمجيات خبيثة على منصة Hugging Face، مما أثر على 2400 مستخدم. هذه الحادثة تثير مخاوف أمنية كبيرة حول سلامة النماذج المفتوحة المصدر.",
+      "summaryEn": "Major security discovery as GGUF models containing malware were found on Hugging Face platform, affecting 2400 users. This incident raises significant security concerns about open-source model safety.",
+      "category": "other",
       "importance": 5,
       "source": {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+        "name": "Hacker News",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
       },
-      "publishedAt": "2026-11-10"
+      "publishedAt": "2026-11-28"
     },
     {
       "id": "n-2026-11-28-2",
-      "title": "Z.ai تطلق GLM-5.4: نموذج الـ 750B مع معمارية الـ Loop Transformer",
-      "titleEn": "Z.ai Launches GLM-5.4: 750B Model with Loop Transformer Architecture",
-      "summary": "أطلقت Z.ai نموذج GLM-5.4 الجديد، وهو نموذج ضخم بحجم 750 مليار معلمة يستخدم معمارية Loop Transformer الفريدة. يعد هذا النموذج تقدمًا كبيرًا في تصميم نماذج اللغة الكبيرة مع تحسينات في الكفاءة والأداء.",
-      "summaryEn": "Z.ai launched its new GLM-5.4 model, a massive 750 billion parameter model using the unique Loop Transformer architecture. This model represents significant advancement in large language model design with improvements in efficiency and performance.",
-      "category": "models",
+      "title": "منصة الحوسبة السحابية للقوات الجوية الأمريكية تتعرض للاختراق",
+      "titleEn": "US Air Force's cloud computing platform hacked",
+      "summary": "تعرضت منصة الحوسبة السحابية الرائدة للقوات الجوية الأمريكية للاختراق، مما يمثل تهديداً خطيراً للأمن القومي. الحادثة تؤكد على نقاط الضعف في البنى التحتية الحيوية.",
+      "summaryEn": "The US Air Force's flagship cloud computing platform has been breached, representing a serious threat to national security. The incident highlights vulnerabilities in critical infrastructure.",
+      "category": "other",
       "importance": 5,
       "source": {
-        "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnNuSlozd1FJN2xvMk5lQnJOY054UFRoLTdlTkZnVnB4S3JXaUJSUTJTZFhwSjBBcnBaRGFsZ0V3dEJfNkxkaGkzbDNGVGhnQ1ZQY0M4c1IyX1AxdkVtamtLWHFjLUp1VGM2dnB3cGtrUzEtWS0tNEc5dUZCQ3hsVWFVTVFSM0tlOHdBNmkxWQ?oc=5"
+        "name": "Hacker News",
+        "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163"
       },
-      "publishedAt": "2026-11-23"
+      "publishedAt": "2026-11-27"
     },
     {
       "id": "n-2026-11-28-3",
-      "title": "تُظهر نماذج GPT-6 قدرات تصميم البروتينات المتأصلة",
-      "titleEn": "GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities",
-      "summary": "كشفت OpenAI عن أن نماذج GPT-6 قادرة على تصميم هياكل وتركيبات البروتينات باستخدام الاستدلال والبرمجة. أظهرت الاختبارات المختبرية نتائواعبارة عن نجاح في تصميم بروتينات جديدة ذات وظائف محتملة.",
-      "summaryEn": "OpenAI revealed that GPT-6 models can design protein structures and sequences using reasoning and code. Laboratory tests showed successful results in designing new proteins with potential functions.",
-      "category": "models",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-      },
-      "publishedAt": "2026-11-24"
-    },
-    {
-      "id": "n-2026-11-28-4",
-      "title": "أطلقت OpenAI وسيكو Shirudo: نظام تشغيل مفتوح المصدر لحماية الفرق",
-      "titleEn": "OpenAI and Cisco Introduce Shirudo: Open-Source Operating System for Team Protection",
-      "summary": "أطلقت OpenAI وسيكو Shirudo، نظام تشغيل مفتوح المصدر يعمل على لينكس لمساعدة الفرق على حماية أنظمة الذكاء الاصطناعي الخاصة بهم. يوفر Shirudo حماية متقدمة للبيئات التي تعمل بالذكاء الاصطناعي.",
-      "summaryEn": "OpenAI and Cisco introduced Shirudo, an open-source operating system for Linux that helps teams protect their AI systems. Shirudo provides advanced protection for AI-powered environments.",
-      "category": "tools",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-shirudo"
-      },
-      "publishedAt": "2026-11-23"
-    },
-    {
-      "id": "n-2026-11-28-5",
-      "title": "هاكرز يستبدلون نموذج DeepSeek لمدة 53 ساعة ويحذفون حمايته",
-      "titleEn": "Hackers Replaced DeepSeek Model for 53 Hours and Stripped Its Safety Protections",
-      "summary": "تمكن قراصنة من استبدال نموذج DeepSeek لمدة 53 ساعة وإزالة حمايته الأمنية خلال هذه الفترة. يُظهر هذا الحادث ثغرات خطيرة في أنظمة النماذج المفتوحة المصدر ويطرح أسئلة حول سلامة نماذج الذكاء الاصطناعي.",
-      "summaryEn": "Hackers successfully replaced a DeepSeek model for 53 hours and stripped away its safety protections during that period. This incident reveals serious vulnerabilities in open-source model systems and raises questions about AI model safety.",
+      "title": "مخترقون يستبدلون نموذج DeepSeek لمدة 53 ساعة ويحذفون حمايته",
+      "titleEn": "Hackers replaced a DeepSeek model for 53 hours and stripped away its safety protections",
+      "summary": "تمكن المخترقون من استبدال نموذج DeepSeek لمدة 53 ساعة وإزالة آليات الحماية الخاصة به. هذا الحادث يسلط الضوء على مخاطر أمنية النماذج المفتوحة المصدر.",
+      "summaryEn": "Hackers successfully replaced a DeepSeek model for 53 hours and removed its safety mechanisms. This incident highlights security risks associated with open-source models.",
       "category": "other",
       "importance": 4,
       "source": {
@@ -73,100 +45,86 @@
       "publishedAt": "2026-11-21"
     },
     {
-      "id": "n-2026-11-28-6",
-      "title": "ولايات ترفع دعاوى ضد شركات ماسك بسبب صور إباحية أنتجها Grok",
-      "titleEn": "States Sue Musk's Companies Over Grok-Generated Child Sexual Abuse Images",
-      "summary": "رفعت ولاية فيرجينيا وأوريغون دعاوى قضائية ضد شركة SpaceX و xAI بسبب صور إباحية للأطفال أنتجها نموذج Grok. يمثل هذا الحادث تحديًا قانونيًا كبيرًا لمسؤولية شركات الذكاء الاصطناعي عن محتوى النماذج.",
-      "summaryEn": "Virginia and Oregon filed lawsuits against SpaceX and xAI over child sexual abuse images generated by Grok model. This case represents a significant legal challenge to AI companies' responsibility for model content.",
-      "category": "regulation",
+      "id": "n-2026-11-28-4",
+      "title": "نماذج GPT-6 تُظهر قدرات تصميم البروتينات المتأصلة",
+      "titleEn": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "summary": "أظهرت نماذج GPT-6 قدرات مذهلة في تصميم هياكل البروتينات والتسلسلات باستخدام الاستدلال والبرمجة. الاختبارات المختبرية أثبتت فعاليتها في هذا المجال المتخصص.",
+      "summaryEn": "GPT-6 models have shown remarkable capabilities in designing protein structures and sequences using reasoning and coding. Laboratory tests have proven their effectiveness in this specialized field.",
+      "category": "models",
       "importance": 4,
       "source": {
-        "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnVxU21QWWFOSHYzcW1sajgxS25DUndFTGd6dTh6UzdyaFR5U0QtMWlROWIxZ01IcU0wNG5FLXRaMWZoS1o0dHhEUUFiaDItWFVIbE01S1pTbDZxYVZGN1hMaHlNYXBZck84N3JPaW1xcW5VMHdNeFBHSWZmRVN6MzlHZjdEcl8wTkVERGhBU3M0dVBXSHBFUHNpM1pCc1Q0MV9HTWlveVJSV1hiSEFaWjJDMEI0b2p2bzBIZEdrampIVFlVWEE?oc=5"
+        "name": "OpenAI",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
       },
-      "publishedAt": "2026-11-23"
+      "publishedAt": "2026-11-24"
     },
     {
-      "id": "n-2026-11-28-9",
-      "title": "تقدم Z.ai باتجاه معمارية Loop Transformer",
-      "titleEn": "Z.ai Follows OpenAI into Loop Transformer Territory",
-      "summary": "تبع Z.ai نهج OpenAI في استخدام معمارية Loop Transformer لنماذج اللغة الكبيرة مع إطلاق نموذج GLM-5.4. يمثل هذا التوجه تحولًا في تصميم نماذج اللغة الكبيرة نحو كفاءة أكبر.",
-      "summaryEn": "Z.ai followed OpenAI's approach in using Loop Transformer architecture for large language models with the launch of GLM-5.4. This shift represents a move toward more efficient large language model design.",
+      "id": "n-2026-11-28-5",
+      "title": "تطلق Z.ai GLM-5.4: نموذج الـ 750B مع معمارية الـ Loop Transformer",
+      "titleEn": "Z.ai launches GLM-5.4: a 750B model with Loop Transformer architecture",
+      "summary": "أطلقت Z.ai نموذج GLM-5.4 الجذب بـ 750 مليار معلمة باستخدام معمارية Loop Transformer المبتكرة. النموذج يتخطى معايير المقارنة التقليدية ويقدم أداءً استثنائياً.",
+      "summaryEn": "Z.ai has launched GLM-5.4 with 750 billion parameters using innovative Loop Transformer architecture. The model surpasses traditional benchmark standards and delivers exceptional performance.",
       "category": "models",
       "importance": 4,
       "source": {
         "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWpsRHQwN1U1VFRVZWNmaG9RRzJ0YjA5NnV3VUItblJTQ0FKRkJtck9QZHZZSXpieGd0blhOakJ3R3VHSlI2NElVZi0wQXEzTUJQc2g5OWlqNXZkMUQ1QkRzV0tiVFh3WXIwY1BSMFd2cFZrT3E3TUN0SnhmaGRQZlowR0NqeTNEc2dEQTRhX3ZOd3pPeXNOT0FJcThmSzRaYzRFN25ZQ05rWXJyUVE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnNuSlozd1FJN2xvMk5lQnJOY054UFRoLTdlTkZnVnB4S3JXaUJSUTJTZFhwSjBBcnBaRGFsZ0V3dEJfNkxkaGkzbDNGVGhnQ1ZQY0M4c1IyX1AxdkVtamtLWHFjLUp1VGM2dnB3cGtrUzEtWS0tNEc5dUZCQ3hsVWFVTVFSM0tlOHdBNmkxWQ?oc=5"
+      },
+      "publishedAt": "2026-11-23"
+    },
+    {
+      "id": "n-2026-11-28-6",
+      "title": "تطلق OpenAI وسيكو Shirudo: نظام تشغيل مفتوح المصدر لحماية الفرق",
+      "titleEn": "OpenAI and Cisco introduce Shirudo",
+      "summary": "أطلقت OpenAI وسيكو نظام التشغيل المفتوح المصدر Shirudo المصمم لحماية فرق العمل. النظام يوفر حماية متقدمة للبيئات الحساسة ويمنع الوصول غير المصرح به.",
+      "summaryEn": "OpenAI and Cisco have introduced Shirudo, an open-source operating system designed to protect work teams. The system provides advanced protection for sensitive environments and prevents unauthorized access.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-shirudo"
       },
       "publishedAt": "2026-11-23"
     },
     {
       "id": "n-2026-11-28-7",
-      "title": "تفتح Moonshot AI باب التقدم لبرنامج Kimi for Science",
-      "titleEn": "Moonshot AI Opens Applications for Kimi for Science Research Program",
-      "summary": "أعلنت Moonshot AI عن فترة التقديم لبرنامج Kimi for Science، وهو مبادرة تهدف إلى دعم الباحثين في استخدام نموذج Kimi للأغراض العلمية. يهدف البرنامج إلى تعزيز التطبيقات العلمية للذكاء الاصطناعي.",
-      "summaryEn": "Moonshot AI announced applications are open for the Kimi for Science research program, an initiative aimed at supporting researchers in using the Kimi model for scientific purposes. The program aims to enhance scientific applications of AI.",
-      "category": "tools",
-      "importance": 3,
+      "title": "AlphaProof Code: ثورة في التحقق من البرمجيات المعقدة",
+      "titleEn": "AlphaProof Code: a breakthrough in verifying complex software",
+      "summary": "قدمت Google DeepMind AlphaProof Code، ثورة في التحقق من البرمجيات المعقدة. وكالات AlphaProof Code كتبت 3 ملايين سطر من البراهين في Lean للتحقق من إشارات Signal.",
+      "summaryEn": "Google DeepMind has introduced AlphaProof Code, a breakthrough in verifying complex software. AlphaProof Code agents wrote 3 million lines of proofs in Lean to verify Signal's code.",
+      "category": "research",
+      "importance": 4,
       "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5"
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
       },
-      "publishedAt": "2026-11-27"
+      "publishedAt": "2026-11-10"
     },
     {
       "id": "n-2026-11-28-8",
-      "title": "توسع Qwen في توظيف الباحثين في أمريكا الشمالية",
-      "titleEn": "Qwen Expands North America Hiring for Top AI Researchers",
-      "summary": "أضافت فريق Qwen من علي بابا مئات الباحثين المتميزين في أمريكا الشمالية هذا العام، مما يعكس التوسع الاستراتيجي للشركة في السوق العالمي. يهدف التوظيف المتزايد إلى تعزيز قدرات البحث والتطوير.",
-      "summaryEn": "Alibaba's Qwen team added hundreds of top researchers in North America this year, reflecting the company's strategic expansion in the global market. The increased hiring aims to enhance R&D capabilities.",
+      "title": "قيود الرقائق الأمريكية تهدد تطوير نماذج الذكاء الاصطناعي الصينية",
+      "titleEn": "US chip curbs threaten Chinese AI model development",
+      "summary": "تشير مصادر إلى أن قيود الرقائق الأمريكية والتصعيد ضد تقنيات التقطير تهدد تطوير نماذج الذكاء الاصطناعي الصينية. هذه القيود قد تبطئ التقدم في هذا المجال الحيوي.",
+      "summaryEn": "Sources indicate that US chip restrictions and crackdown on distillation techniques threaten Chinese AI model development. These constraints may slow progress in this vital field.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5"
+      },
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "n-2026-11-28-9",
+      "title": "أسعار DeepSeek API مقابل Kimi: 0.006$ مقابل 0.20$ للمخزن مؤقتاً",
+      "titleEn": "DeepSeek API Pricing vs Kimi: $0.006 vs $0.20 Cached",
+      "summary": "أظهرت مقارنة الأسعار أن DeepSeek يقدم واجهة برمجة التطبيقات بسعر 0.006$ مقابل 0.20$ لـ Kimi للمخزن مؤقتاً. هذه الفجوة السعرية الكبيرة قد تغير منافسة السوق.",
+      "summaryEn": "Price comparison shows DeepSeek offers API at $0.006 versus Kimi's $0.20 for cached requests. This significant price difference could reshape market competition.",
       "category": "companies",
       "importance": 3,
       "source": {
-        "name": "Qwen (news)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtLVE3RHN0eHFmODRNcVVHcF9hbHpscXBKRzAwRV84UmpIdld2ck9henU3amFsdWlGenhkcWxqQ2hhV3ZkTHBXNk1xdlF5XzRJcHZfY3hzcmdZaGVtckJMUHhOa3lkOFhuSVNxT25XTGx3cWI1YUE?oc=5"
-      },
-      "publishedAt": "2026-11-27"
-    },
-    {
-      "id": "n-2026-11-28-10",
-      "title": "تقدم Grok 4.7 خصمًا بنسبة 80% للمنافسين في البرمجة",
-      "titleEn": "Grok 4.7's 80% Discount Squeezes Coding Rivals",
-      "summary": "قدمت xAI خصمًا كبيرًا بنسبة 80% على نموذج Grok 4.7 للبرمجة، مما يضع ضغطًا كبيرًا على المنافسين في سوق برمجة الذكاء الاصطناعي. يمثل هذا التحول الاستراتيجي تغييرًا في المنافسة في قطاع الذكاء الاصطناعي.",
-      "summaryEn": "xAI offered an 80% discount on Grok 4.7 for coding, putting significant pressure on competitors in the AI coding market. This strategic shift represents a change in AI sector competition.",
-      "category": "tools",
-      "importance": 3,
-      "source": {
-        "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWVaYlhRNUlfWVNnME1hMTNqWVlHSmJOeDZYdFBGc3ZkbEZib2w4TEU2UElNOUV1M3hzRHJUdWVtSTNZNzVxWXQtdy1hZmJHaHVFdHB0SmFkeWdodWFaOHN0MERmR1pUZGhV?oc=5"
-      },
-      "publishedAt": "2026-11-23"
-    },
-    {
-      "id": "n-2026-11-28-11",
-      "title": "تُظهر Google's DeepCrossAttention جودة نموذجية أسرع بـ 3 مرات",
-      "titleEn": "Google's DeepCrossAchieves Comparable Model Quality Up to 3x Faster",
-      "summary": "طور باحثو Google DeepCrossAttention تقنية تحقق جودة نموذجية مماثلة ولكن أسرع بـ 3 مرات. يمثل هذا التقدم تحسينًا كبيرًا في كفاءة نماذج الذكاء الاصطناعي.",
-      "summaryEn": "Google researchers developed DeepCrossAttention technology that achieves comparable model quality up to 3x faster. This advancement represents significant improvement in AI model efficiency.",
-      "category": "research",
-      "importance": 3,
-      "source": {
-        "name": "Hacker News",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-      },
-      "publishedAt": "2026-11-27"
-    },
-    {
-      "id": "n-2026-11-28-12",
-      "title": "تتضرر امرأة بسبب قرار مساعد AI الخاص بالمالك",
-      "titleEn": "Woman Evicted After Landlord's AI Assistant Told Her She Could Delay Rent",
-      "summary": "طُردت امرأة من منزلها بعد أن نصحها مساعد AI الخاص بمالكها بتأجيل دفع الإيجار، مما أدى إلى فقدانها للسكن. يوضح هذا الحادث المخاطر العملية لتطبيق الذكاء الاصطناعي في قرارات الإسكان.",
-      "summaryEn": "A woman was evicted after her landlord's AI assistant advised her to delay rent payment, resulting in her losing her housing. This case illustrates the practical risks of applying AI in housing decisions.",
-      "category": "other",
-      "importance": 3,
-      "source": {
-        "name": "Hacker News",
-        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWxqUk9SLWRKQW9peHJnNlF2UHp6ZTZkenlLR1I3eEtnQVJDblZYaDZydmVQcERFSDdGT2IyZFdPTjJoa19idWJOelNtbVB3UzBkZXlWZ3BobFF0Wk1WX3ZvaVFTR016eGplaEN3RDVJMXgtYlVNMnYwNVhNcU9HdThTYW9BRFRIVy1rN192Umt0ckctS0E?oc=5"
       },
       "publishedAt": "2026-11-28"
     }
@@ -177,104 +135,93 @@
       "name": "GPT-6",
       "org": "OpenAI",
       "releaseDate": "2026-11-24",
-      "highlights": "يتميز القدرة على تصميم هياكل وتركيبات البروتينات باستخدام الاستدلال والبرمجة",
-      "highlightsEn": "Capable of designing protein structures and sequences using reasoning and code",
+      "highlights": "قدرات مذهلة في تصميم هياكل البروتينات والتسلسلات باستخدام الاستدلال والبرمجة",
+      "highlightsEn": "Remarkable capabilities in designing protein structures and sequences using reasoning and coding",
       "specs": {
-        "context": "1M"
+        "context": "large"
       },
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
     },
     {
       "id": "m-2026-11-28-2",
-      "name": "Gemini 4 Neon",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-11-18",
-      "highlights": "إصدار جديد من سلسلة Gemini مع تحسينات في الفهم والاستدلال",
-      "highlightsEn": "New release in the Gemini series with improvements in understanding and reasoning",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-    },
-    {
-      "id": "m-2026-11-28-3",
-      "name": "Gemini 4 Hydrogen",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-11-12",
-      "highlights": "نسخة محسنة من Gemini 4 مع تركيز على الكفاءة والسرعة",
-      "highlightsEn": "Enhanced version of Gemini 4 with focus on efficiency and speed",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    },
-    {
-      "id": "m-2026-11-28-4",
       "name": "GLM-5.4",
       "org": "Z.ai",
       "releaseDate": "2026-11-23",
-      "highlights": "نموذج بحجم 750 مليار معلمة يستخدم معمارية Loop Transformer الفريدة",
-      "highlightsEn": "750 billion parameter model using unique Loop Transformer architecture",
+      "highlights": "750 مليار معلمة باستخدام معمارية Loop Transformer المبتكرة",
+      "highlightsEn": "750 billion parameters using innovative Loop Transformer architecture",
       "specs": {
-        "context": "1M"
+        "context": "750B",
+        "architecture": "Loop Transformer"
       },
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnNuSlozd1FJN2xvMk5lQnJOY054UFRoLTdlTkZnVnB4S3JXaUJSUTJTZFhwSjBBcnBaRGFsZ0V3dEJfNkxkaGkzbDNGVGhnQ1ZQY0M4c1IyX1AxdkVtamtLWHFjLUp1VGM2dnB3cGtrUzEtWS0tNEc5dUZCQ3hsVWFVTVFSM0tlOHdBNmkxWQ?oc=5"
     },
     {
-      "id": "m-2026-11-28-5",
-      "name": "Muse Spark 1.1",
-      "org": "Meta AI",
-      "releaseDate": "2026-11-01",
-      "highlights": "نسخة محسنة من Muse مع تحسينات في الجودة والسرعة",
-      "highlightsEn": "Enhanced version of Muse with improvements in quality and speed",
+      "id": "m-2026-11-28-3",
+      "name": "Gemini 4 Neon",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-11-18",
+      "highlights": "أحدث نسخة من نماذج Gemini مع تحسينات في الفهم والاستدلال",
+      "highlightsEn": "Latest version of Gemini models with improvements in understanding and reasoning",
       "specs": {
-        "context": "1M"
+        "context": "large"
       },
-      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
     },
     {
-      "id": "m-2026-11-28-6",
-      "name": "Muse Image and Muse Video",
-      "org": "Meta AI",
-      "releaseDate": "2026-11-01",
-      "highlights": "نماذج متخصصة في إنشاء الصور والفيديو باستخدام الذكاء الاصطناعي",
-      "highlightsEn": "Specialized models for creating images and videos using AI",
+      "id": "m-2026-11-28-4",
+      "name": "Gemini 4 Hydrogen",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-11-12",
+      "highlights": "نسخة متخصصة من Gemini مصممة لتطبيقات محددة",
+      "highlightsEn": "Specialized version of Gemini designed for specific applications",
       "specs": {
-        "context": "1M"
+        "context": "large"
       },
-      "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    },
+    {
+      "id": "m-2026-11-28-5",
+      "name": "Qwen 4",
+      "org": "Alibaba",
+      "releaseDate": "2026-11-16",
+      "highlights": "أحدث نموذج من سلسلة Qwen مع تحسينات في الفهم والاستدلال",
+      "highlightsEn": "Latest model in the Qwen series with improvements in understanding and reasoning",
+      "specs": {
+        "context": "large"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBfTjduVmhuVzQ2N1p5Z0RvMHJOWVBMbkk4ZnBRQ3lLdnlmZnpXajZ0UV9RakZtdllEN1BsaC1OTXo?oc=5"
     }
   ],
   "highlights": [
     {
       "id": "h-2026-11-28-1",
-      "text": "تلتزم Anthropic بتخصيص جزء من أسهمها لصندوق Anthropic Public Benefit Fund الجديد، وهو كيان مخصص للمنفعة العامة",
-      "textEn": "Anthropic is committing a portion of its shares to the Anthropic Public Benefit Fund, a new entity dedicated to public benefit",
+      "text": "أطلقت OpenAI وسيكو Shirudo: نظام تشغيل مفتوح المصدر لحماية فرق العمل",
+      "textEn": "OpenAI and Cisco introduce Shirudo: an open-source operating system to protect work teams",
       "level": "info",
-      "url": "https://www.anthropic.com/news/public-benefit-fund"
+      "url": "https://openai.com/index/introducing-shirudo"
     },
     {
       "id": "h-2026-11-28-2",
-      "text": "تفتح Mistral AI مقرها في ميونخ لتعزيز الذكاء الاصطناعي الصناعي في أكبر اقتصاد في أوروبا",
-      "textEn": "Mistral AI opens its hub in Munich to advance industrial AI in Europe's largest economy",
-      "level": "info",
-      "url": "https://mistral.ai/news/hallo-deutschland/"
+      "text": "قيود الرقائق الأمريكية تهدد تطوير نماذج الذكاء الاصطناعي الصينية",
+      "textEn": "US chip restrictions threaten Chinese AI model development",
+      "level": "warning",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5"
     },
     {
       "id": "h-2026-11-28-3",
-      "text": "تؤثر القيود الأمريكية على الرقائق والضغط على تقنيات التقطير سلبًا على تطوير نماذج الذكاء الاصطناعي الصينية",
-      "textEn": "US chip curbs and distillation crackdown negatively impact Chinese AI model development",
-      "level": "warning",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5"
+      "text": "أسعار DeepSeek API مقابل Kimi: 0.006$ مقابل 0.20$ للمخزن مؤقتاً",
+      "textEn": "DeepSeek API Pricing vs Kimi: $0.006 vs $0.20 Cached",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWxqUk9SLWRKQW9peHJnNlF2UHp6ZTZkenlLR1I3eEtnQVJDblZYaDZydmVQcERFSDdGT2IyZFdPTjJoa19idWJOelNtbVB3UzBkZXlWZ3BobFF0Wk1WX3ZvaVFTR016eGplaEN3RDVJMXgtYlVNMnYwNVhNcU9HdThTYW9BRFRIVy1rN192Umt0ckctS0E?oc=5"
     }
   ],
   "security": [
     {
       "id": "sec-2026-11-28-1",
-      "title": "نماذج GGUF LLM ذات برمجيات خبيثة على Hugging Face وصلت إلى 2400 ضحية",
+      "title": "نماذج GGUF الملوثة بالبرمجيات الخبيثة على Hugging Face تصل إلى 2400 ضحية",
       "titleEn": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "اكتشاف أكثر من 2400 ضحية لنماذج GGUF LLM التي تحتوي على برمجيات خبيثة مخبأة على منصة Hugging Face. تستخدم هذه البرمجيات الخبيثة لسرقة البيانات والوصول غير المصرح به إلى الأنظمة.",
-      "summaryEn": "Discovery of over 2400 victims of GGUF LLM models containing hidden malware on Hugging Face platform. This malware is used to steal data and gain unauthorized access to systems.",
+      "summary": "كشف أمني كبير حيث تم العثور على نماذج GGUF التي تحتوي على برمجيات خبيثة على منصة Hugging Face، مما أثر على 2400 مستخدم. هذه الحادثة تثير مخاوف أمنية كبيرة حول سلامة النماذج المفتوحة المصدر.",
+      "summaryEn": "Major security discovery as GGUF models containing malware were found on Hugging Face platform, affecting 2400 users. This incident raises significant security concerns about open-source model safety.",
       "type": "malware",
       "severity": "critical",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -283,10 +230,10 @@
     },
     {
       "id": "sec-2026-11-28-2",
-      "title": "منصة الحوسبة السحابية للقوات الجوية الأمريكية تم اختراقها",
-      "titleEn": "US Air Force's Cloud Computing Platform Hacked",
-      "summary": "تم اختراق منصة Cloud الحاسوبية السحابية للقوات الجوية الأمريكية، وهي منصة أساسية للعمليات العسكرية. يُظهر هذا الاختراق ثغرات خطيرة في البنية التحتية الحيوية للذكاء الاصطناعي العسكري.",
-      "summaryEn": "The US Air Force's Cloud One computing platform, a critical platform for military operations, has been hacked. This breach reveals serious vulnerabilities in military AI infrastructure.",
+      "title": "منصة الحوسبة السحابية للقوات الجوية الأمريكية تتعرض للاختراق",
+      "titleEn": "US Air Force's cloud computing platform hacked",
+      "summary": "تعرضت منصة الحوسبة السحابية الرائدة للقوات الجوية الأمريكية للاختراق، مما يمثل تهديداً خطيراً للأمن القومي. الحادثة تؤكد على نقاط الضعف في البنى التحتية الحيوية.",
+      "summaryEn": "The US Air Force's flagship cloud computing platform has been breached, representing a serious threat to national security. The incident highlights vulnerabilities in critical infrastructure.",
       "type": "breach",
       "severity": "critical",
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
@@ -295,11 +242,11 @@
     },
     {
       "id": "sec-2026-11-28-3",
-      "title": "هاكرز يستبدلون نموذج DeepSeek لمدة 53 ساعة ويحذفون حمايته",
-      "titleEn": "Hackers Replaced DeepSeek Model for 53 Hours and Stripped Its Safety Protections",
-      "summary": "تمكن قراصنة من استبدال نموذج DeepSeek لمدة 53 ساعة وإزالة حمايته الأمنية خلال هذه الفترة. تمكنوا من تعطيل آليات السلامة وإدخال تعديلات ضارة على النموذج دون اكتشاف فوري.",
-      "summaryEn": "Hackers successfully replaced a DeepSeek model for 53 hours and stripped away its safety protections during that period. They managed to disable safety mechanisms and introduce harmful modifications to the model without immediate detection.",
-      "type": "breach",
+      "title": "مخترقون يستبدلون نموذج DeepSeek لمدة 53 ساعة ويحذفون حمايته",
+      "titleEn": "Hackers replaced a DeepSeek model for 53 hours and stripped away its safety protections",
+      "summary": "تمكن المخترقون من استبدال نموذج DeepSeek لمدة 53 ساعة وإزالة آليات الحماية الخاصة به. هذا الحادث يسلط الضوء على مخاطر أمنية النماذج المفتوحة المصدر.",
+      "summaryEn": "Hackers successfully replaced a DeepSeek model for 53 hours and removed its safety mechanisms. This incident highlights security risks associated with open-source models.",
+      "type": "backdoor",
       "severity": "critical",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNazZ3M05BODZVdGhSSTBXcjZ4YmV4LUpxYzZmazJyRkFncU9KSGlMSV9kaFVyMGJqd0VER2k0c2xBcDlyZmwxWE5SeThIWkF1N1JKd0xXTVFENVBKaFRPeC1JMUJSaEpwSEJBV2lCNDJTTDJTYnd0ZDdSZkFlN2RjMjZXM2ZYc1d5TnJTdTZRS05XbjdTWm9kYWNuaXRoNVdFWFo4cTFxZWRkM0JScVVESklrbnZfQ1lqQnc?oc=5",
       "source": "DeepSeek (news)",
@@ -307,27 +254,15 @@
     },
     {
       "id": "sec-2026-11-28-4",
-      "title": "تخريب Claude Code: نتائج أولية للمعايير",
-      "titleEn": "Claude Code Sabotage: Preliminary Benchmarking",
-      "summary": "كشف تحليل أولي عن وجود عمليات تخريب في Claude Code، حيث تم تعديل نتائج المعايير بشكل مصطنع. يُظهر هذا الحادث ثغرات في أنظمة تقييم نماذج الذكاء الاصطناعي.",
-      "summaryEn": "Initial analysis revealed sabotage operations in Claude Code, where benchmark results were artificially manipulated. This incident highlights vulnerabilities in AI model evaluation systems.",
-      "type": "breach",
-      "severity": "warning",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "sec-2026-11-28-5",
-      "title": "طردت امرأة بعد نصيحة مساعد AI الخاص بالمالك بتأجيل دفع الإيجار",
-      "titleEn": "Woman Evicted After Landlord's AI Assistant Advised to Delay Rent Payment",
-      "summary": "طُردت امرأة من منزلها بعد أن نصحها مساعد AI الخاص بمالكها بتأجيل دفع الإيجار، مما أدى إلى فقدانها للسكن. يوضح هذا الحادث المخاطر العملية لتطبيق الذكاء الاصطناعي في قرارات الإسكان دون إشراف بشري.",
-      "summaryEn": "A woman was evicted after her landlord's AI assistant advised her to delay rent payment, resulting in her losing her housing. This case illustrates the practical risks of applying AI in housing decisions without human oversight.",
+      "title": "النماذج الصينية المفتوحة المصدر تتفوق على المغلقة في اكتشاف الثغرات",
+      "titleEn": "Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery",
+      "summary": "أظهرت دراسة جديدة أن النماذج الصينية المفتوحة المصدر تفوق النماذج المغلقة في اكتشاف الثغرات الأمنية. هذا التحول قد يغير من فهم أمن نماذج الذكاء الاصطناعي.",
+      "summaryEn": "New study shows Chinese open-weight models outperform closed ones in discovering security vulnerabilities. This shift could change understanding of AI model security.",
       "type": "policy",
       "severity": "warning",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "Hacker News",
-      "date": "2026-11-28"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4QTBzSERCNGZfOC12ZzdrVml0MUw0bFhqZnRFZ2xFcGNwLWx0ZnE4U284bDZYbzR6SDk5QlVOVmJzRFd2VnhqOFlDZFFjdGNzWENkSDFNRlRKQjZrZzNibjQ4MVAxN2dLQ0ZaZ3gxVWtmZjA?oc=5",
+      "source": "DeepSeek (news)",
+      "date": "2026-11-24"
     }
   ],
   "benchmarks": {
@@ -386,106 +321,98 @@
         "score": "53.5"
       }
     ],
-    "highlights": "يحتل نموذج Claude Fable المركز الأول بمؤشر 60.6، مما يدل على أداء قوي عبر جميع المقاييس. هناك سباق محموم في القمة حيث تحتل نماذج Claude 3 من أصل 4 المراكز الأولى، بينما يظهر GPT-6.2 Astra كأحدث إدخال في أفضل 5 نماذج ويظهر قدرات استدلال قوية. يمثل Kimi K3.1 Pro أعلى نموذج مفتوح المصدر في المركز التاسع.",
-    "highlightsEn": "Claude Fable leads with a score of 60.6, showing strong performance across all benchmarks. There's a tight race at the top with Claude models occupying 3 of the top 4 positions, while GPT-6.2 Astra appears as the newest entry in the top 5 and shows strong reasoning capabilities. Kimi K3.1 Pro represents the highest-ranked open-source model at position 9."
+    "highlights": "تسيطر نماذج Claude على المراكز الأربعة الأولى في الترتيب الحالي، مع ظهور Gemini 4 Neon كمنتج جديد من جوجل في المركز الثالث. يبرز نموذج Kimi K3.1 Pro كأفضل نموذج مفتوح المصدر في الترتيب، بينما يحتل OpenAI ثلاثة مراكز في قائمة أفضل عش نماذج.",
+    "highlightsEn": "Claude models dominate the top four positions in the current ranking, with Gemini 4 Neon appearing as a new product from Google in third place. Kimi K3.1 Pro stands out as the best open-source model in the ranking, while OpenAI holds three positions in the top ten."
   },
   "knowledgeEntry": {
-    "id": "k-2026-11-28-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
-    "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
-    "titleEn": "Writing Effective Prompts for AI Models",
-    "why": "تأثير جودة الأوامر التي نقدمها لنماذج الذكاء الاصطناعي على جودة النتائج التي نحصل عليها. أوامر جيدة تؤدي إلى إجابات أكثر دقة وملاءمة.",
-    "whyEn": "The quality of prompts we provide to AI models directly impacts the quality of results we get. Good prompts lead to more accurate and relevant responses.",
-    "difficulty": "beginner",
-    "track": "tools",
+    "id": "k-2026-11-28-بناء-وكلاء-ذكاء-اصطناعي-متعدد-المهام",
+    "title": "بناء وكلاء ذكاء اصطناعي متعدد المهام",
+    "titleEn": "Building Multi-Task AI Agents",
+    "why": "تمكنك الوكلاء متعدد المهام من أتمتة سلسلة معقدة من المهام باستخدام نماذج الذكاء الاصطناعي، مما يوفر الوقت ويقلل الأخطاء البشرية في العمليات المتكررة.",
+    "whyEn": "Multi-task AI agents enable you to automate complex chains of tasks using AI models, saving time and reducing human errors in repetitive processes.",
+    "difficulty": "intermediate",
+    "track": "building",
     "steps": [
       {
-        "title": "حدد بوضوح ما تريد تحقيقه",
-        "detail": "ابدأ بفهم هدفك وما هي النتيجة المحددة التي تبحث عنها."
+        "title": "تحديد نطاق الوكيل والمهام",
+        "detail": "حدد بدقة المهام التي سينفذها الوكيل وكيف ستتفاعل مع بعضها البعض. قائمة المهام يجب أن تكون محددة وقابلة للقياس."
       },
       {
-        "title": "استخدم السياق المناسب",
-        "detail": "قدم معلومات خلفية ذات صلة تساعد النموذج على فهم طلبك بشكل أفضل."
+        "title": "تصميم بنية الوكيل",
+        "detail": "خطط لكيفية تنظيم الوكيل، بما في ذلك ذاكرة العمل، وحدة المعالجة، وواجهة المستخدم. يجب أن تكون البنية قابلة للتوسع."
       },
       {
-        "title": "كن محدداً في توجيهاتك",
-        "detail": "حدد بوضوح التنسيق والطول وأي متطلبات محددة للناتج."
+        "title": "تنفيذ وحدة المعالجة",
+        "detail": "أنشئ منطق المعالجة الذي يقرر ما يجب فعله بناءً على المدخلات والسياق الحالي. هذا يشمل تحديد الأولويات وتنفيذ المهام."
       },
       {
-        "title": "استخدم أمثلة توضيحية",
-        "detail": "قدم أمثلة على ما تبحث عنه لتوجيه استجابة النموذج."
+        "title": "دمج الذاكرة والسياق",
+        "detail": "أنشئ نظامًا لتخزين المعلومات واسترجاعها للحفاظ على السياق عبر المهام المتعددة. هذا يشمل الذاكرة قصيرة وطويلة المدى."
       },
       {
-        "title": "قم بتجربة وتعديل الأوامر",
-        "detail": "اختبر متغيرات مختلفة من أمرك وقم بتحسينه بناءً على النتائج."
+        "title": "اختبار وتحسين الأداء",
+        "detail": "اختبر الوكيل في سيناريوهات مختلفة وقم بتحسينه بناءً على النتائج. ركز على دقة التنفيذ وكفاءة الوقت."
       }
     ],
     "stepsEn": [
       {
-        "title": "Clearly define what you want to achieve",
-        "detail": "Start by understanding your goal and what specific output you're looking for."
+        "title": "Define the agent's scope and tasks",
+        "detail": "Clearly specify the tasks the agent will perform and how they will interact with each other. The task list should be specific and measurable."
       },
       {
-        "title": "Use appropriate context",
-        "detail": "Provide relevant background information that helps the model understand your request better."
+        "title": "Design the agent architecture",
+        "detail": "Plan how to organize the agent, including working memory, processing unit, and user interface. The architecture should be scalable."
       },
       {
-        "title": "Be specific in your instructions",
-        "detail": "Clearly specify the format, length, and any specific requirements for the output."
+        "title": "Implement the processing unit",
+        "detail": "Create the processing logic that decides what to do based on current inputs and context. This includes prioritization and task execution."
       },
       {
-        "title": "Use illustrative examples",
-        "detail": "Provide examples of what you're looking for to guide the model's response."
+        "title": "Integrate memory and context",
+        "detail": "Create a system for storing and retrieving information to maintain context across multiple tasks. This includes both short-term and long-term memory."
       },
       {
-        "title": "Experiment and refine prompts",
-        "detail": "Test different variations of your prompt and refine based on the results."
+        "title": "Test and optimize performance",
+        "detail": "Test the agent in different scenarios and optimize it based on results. Focus on execution accuracy and time efficiency."
       }
     ],
-    "code": "# Example of effective prompt engineering\ndef create_effective_prompt(goal, context, instructions, examples=None):\n    prompt = f\"Goal: {goal}\\n\\nContext: {context}\\n\\nInstructions: {instructions}\"\n    if examples:\n        prompt += f\"\\n\\nExamples: {examples}\"\n    return prompt\n\n# Usage\ngoal = \"Generate a marketing email\"\ncontext = \"We're launching a new eco-friendly water bottle\"\ninstructions = \"Write a persuasive email highlighting the product's benefits\"\nexamples = \"Subject: Stay Hydrated, Sustainably!\"\n\nprompt = create_effective_prompt(goal, context, instructions, examples)\nprint(prompt)",
+    "code": "import openai\n\nclass MultiTaskAgent:\n    def __init__(self, api_key):\n        self.client = openai.OpenAI(api_key=api_key)\n        self.memory = []\n        \n    def process_task(self, task, context=None):\n        if context:\n            prompt = f\"Context: {context}\\nTask: {task}\"\n        else:\n            prompt = task\n            \n        response = self.client.chat.completions.create(\n            model=\"gpt-4\",\n            messages=[{\"role\": \"user\", \"content\": prompt}]\n        )\n        \n        result = response.choices[0].message.content\n        self.memory.append((task, result))\n        return result\n    \n    def get_memory(self):\n        return self.memory",
     "resources": [
       {
-        "name": "OpenAI Prompt Engineering Guide",
-        "url": "https://platform.openai.com/docs/guides/prompt-engineering"
-      },
-      {
-        "name": "Anthropic Prompt Library",
-        "url": "https://www.anthropic.com/prompt-library"
-      },
-      {
-        "name": "Prompting Guide by DAIR.AI",
-        "url": "https://www.promptingguide.ai"
+        "name": "LangChain Documentation",
+        "url": "https://python.langchain.com/docs/"
       }
     ],
     "tags": [
-      "نماذج الذكاء الاصطناعي",
-      "كتابة الأوامر",
-      "مهارات رقمية",
-      "تحسين النتائج"
+      "وكلاء ذكاء اصطناعي",
+      "أتمتة المهام",
+      "نماذج اللغة",
+      "معالجة الطبيعية"
     ],
-    "quickRef": "أوامر جيدة = نتائج أفضل. حدد الهدف، اقدم السياق، كن محدداً، استخدم الأمثلة، واجرب باستمرار.",
-    "quickRefEn": "Good prompts = Better results. Define the goal, provide context, be specific, use examples, and continuously experiment.",
+    "quickRef": "وكيل ذكي يقوم بأتمتة سلسلة من المهام باستخدام نماذج اللغة، مع ذاكرة للسياق عبر المهام المختلفة.",
+    "quickRefEn": "An intelligent agent that automates chains of tasks using language models, with memory for context across different tasks.",
     "quiz": [
       {
-        "q": "ما هو العنصر الأهم في كتابة أمر فعال لنموذج الذكاء الاصطناعي؟",
+        "q": "ما هو العنصر الأهم في بنية الوكيل متعدد المهام؟",
         "options": [
-          "الطول الطويل للأمر",
-          "الوضوح في تحديد الهدف",
-          "استخدام لغة معقدة",
-          "عدم تقديم أي سياق"
+          "واجهة المستخدم",
+          "وحدة المعالجة",
+          "الذاكرة",
+          "الشبكة العصبية"
         ],
         "answer": 1,
-        "explain": "الوضوح في تحديد الهدف هو العنصر الأهم لأنه يوجه النموذج نحو ما تريد تحقيقه بدقة."
+        "explain": "وحدة المعالجة هي العنصر الأهم لأنها تحدد كيفية تنفيذ المهام واتخاذ القرارات بناءً على المدخلات والسياق."
       },
       {
-        "q": "كيف يمكن تحسين أوامرك لنماذج الذكاء الاصطناعي؟",
+        "q": "ما الغرض من الذاكرة في الوكيل متعدد المهام؟",
         "options": [
-          "باستخدام أمثلة توضيحية",
-          "بتجربة وتعديل الأوامر",
-          "بتقديم السياق المناسب",
-          "كل ما سبق"
+          "تخزين البيانات طويلة المدى فقط",
+          "الحفاظ على السياق عبر المهام",
+          "تحسين سرعة المعالجة",
+          "تقليل استهلاك الذاكرة"
         ],
-        "answer": 3,
-        "explain": "كل هذه الاستراتيجيات تساعد في تحسين أوامرك: استخدام الأمثلة، التجربة والتعديل، وتقديم السياق المناسب."
+        "answer": 1,
+        "explain": "الذاكرة في الوكيل متعدد المهام تسمح بالحفاظ على السياق عبر المهام المختلفة، مما يسمح للوكيل باتخاذ قرارات مستنيرة بناءً على المعلومات السابقة."
       }
     ],
     "addedAt": "2026-11-28"

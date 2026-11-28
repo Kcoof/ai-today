@@ -1,6 +1,99 @@
 {
   "entries": [
     {
+      "id": "k-2026-11-28-بناء-وكلاء-ذكاء-اصطناعي-متعدد-المهام",
+      "title": "بناء وكلاء ذكاء اصطناعي متعدد المهام",
+      "titleEn": "Building Multi-Task AI Agents",
+      "why": "تمكنك الوكلاء متعدد المهام من أتمتة سلسلة معقدة من المهام باستخدام نماذج الذكاء الاصطناعي، مما يوفر الوقت ويقلل الأخطاء البشرية في العمليات المتكررة.",
+      "whyEn": "Multi-task AI agents enable you to automate complex chains of tasks using AI models, saving time and reducing human errors in repetitive processes.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "تحديد نطاق الوكيل والمهام",
+          "detail": "حدد بدقة المهام التي سينفذها الوكيل وكيف ستتفاعل مع بعضها البعض. قائمة المهام يجب أن تكون محددة وقابلة للقياس."
+        },
+        {
+          "title": "تصميم بنية الوكيل",
+          "detail": "خطط لكيفية تنظيم الوكيل، بما في ذلك ذاكرة العمل، وحدة المعالجة، وواجهة المستخدم. يجب أن تكون البنية قابلة للتوسع."
+        },
+        {
+          "title": "تنفيذ وحدة المعالجة",
+          "detail": "أنشئ منطق المعالجة الذي يقرر ما يجب فعله بناءً على المدخلات والسياق الحالي. هذا يشمل تحديد الأولويات وتنفيذ المهام."
+        },
+        {
+          "title": "دمج الذاكرة والسياق",
+          "detail": "أنشئ نظامًا لتخزين المعلومات واسترجاعها للحفاظ على السياق عبر المهام المتعددة. هذا يشمل الذاكرة قصيرة وطويلة المدى."
+        },
+        {
+          "title": "اختبار وتحسين الأداء",
+          "detail": "اختبر الوكيل في سيناريوهات مختلفة وقم بتحسينه بناءً على النتائج. ركز على دقة التنفيذ وكفاءة الوقت."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define the agent's scope and tasks",
+          "detail": "Clearly specify the tasks the agent will perform and how they will interact with each other. The task list should be specific and measurable."
+        },
+        {
+          "title": "Design the agent architecture",
+          "detail": "Plan how to organize the agent, including working memory, processing unit, and user interface. The architecture should be scalable."
+        },
+        {
+          "title": "Implement the processing unit",
+          "detail": "Create the processing logic that decides what to do based on current inputs and context. This includes prioritization and task execution."
+        },
+        {
+          "title": "Integrate memory and context",
+          "detail": "Create a system for storing and retrieving information to maintain context across multiple tasks. This includes both short-term and long-term memory."
+        },
+        {
+          "title": "Test and optimize performance",
+          "detail": "Test the agent in different scenarios and optimize it based on results. Focus on execution accuracy and time efficiency."
+        }
+      ],
+      "code": "import openai\n\nclass MultiTaskAgent:\n    def __init__(self, api_key):\n        self.client = openai.OpenAI(api_key=api_key)\n        self.memory = []\n        \n    def process_task(self, task, context=None):\n        if context:\n            prompt = f\"Context: {context}\\nTask: {task}\"\n        else:\n            prompt = task\n            \n        response = self.client.chat.completions.create(\n            model=\"gpt-4\",\n            messages=[{\"role\": \"user\", \"content\": prompt}]\n        )\n        \n        result = response.choices[0].message.content\n        self.memory.append((task, result))\n        return result\n    \n    def get_memory(self):\n        return self.memory",
+      "resources": [
+        {
+          "name": "LangChain Documentation",
+          "url": "https://python.langchain.com/docs/"
+        }
+      ],
+      "tags": [
+        "وكلاء ذكاء اصطناعي",
+        "أتمتة المهام",
+        "نماذج اللغة",
+        "معالجة الطبيعية"
+      ],
+      "quickRef": "وكيل ذكي يقوم بأتمتة سلسلة من المهام باستخدام نماذج اللغة، مع ذاكرة للسياق عبر المهام المختلفة.",
+      "quickRefEn": "An intelligent agent that automates chains of tasks using language models, with memory for context across different tasks.",
+      "quiz": [
+        {
+          "q": "ما هو العنصر الأهم في بنية الوكيل متعدد المهام؟",
+          "options": [
+            "واجهة المستخدم",
+            "وحدة المعالجة",
+            "الذاكرة",
+            "الشبكة العصبية"
+          ],
+          "answer": 1,
+          "explain": "وحدة المعالجة هي العنصر الأهم لأنها تحدد كيفية تنفيذ المهام واتخاذ القرارات بناءً على المدخلات والسياق."
+        },
+        {
+          "q": "ما الغرض من الذاكرة في الوكيل متعدد المهام؟",
+          "options": [
+            "تخزين البيانات طويلة المدى فقط",
+            "الحفاظ على السياق عبر المهام",
+            "تحسين سرعة المعالجة",
+            "تقليل استهلاك الذاكرة"
+          ],
+          "answer": 1,
+          "explain": "الذاكرة في الوكيل متعدد المهام تسمح بالحفاظ على السياق عبر المهام المختلفة، مما يسمح للوكيل باتخاذ قرارات مستنيرة بناءً على المعلومات السابقة."
+        }
+      ],
+      "addedAt": "2026-11-28"
+    },
+    {
       "id": "k-2026-11-28-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
       "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
       "titleEn": "Writing Effective Prompts for AI Models",
