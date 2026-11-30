@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-11-30-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
+      "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
+      "titleEn": "Improving Models Using Reinforcement Learning Techniques",
+      "why": "التعلم المعزز يسمح للنماذج بتحسين أدائها بشكل مستمر من خلال التجربة والخطأ، مما يؤدي إلى نتائج أكثر دقة وكفاءة في المهام المعقدة.",
+      "whyEn": "Reinforcement learning enables models to continuously improve their performance through trial and error, leading to more accurate and efficient results in complex tasks.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "فهم أساسيات التعلم المعزز",
+          "detail": "تعلم المفاهيم الأساسية مثل الوكيل، البيئة، المكافآت، والاستراتيجيات."
+        },
+        {
+          "title": "إعداد البيئة والوكيل",
+          "detail": "تطوير بيئة المحاكاة وتحديد سلوك الوكيل الأولي."
+        },
+        {
+          "title": "اختيار خوارزمية التعلم المناسبة",
+          "detail": "اختيار بين Q-learning, Policy Gradients, أو Actor-Critic بناءً على طبيعة المهمة."
+        },
+        {
+          "title": "تدريب النموذج",
+          "detail": "تشغيل حلقات التعلم حيث يتعلم الوكيل من التجارب ويحسن استراتيجيته."
+        },
+        {
+          "title": "تقييم الأداء",
+          "detail": "اختبار النموذج على سيناريوهات جديدة وتقييم فعاليته."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understanding Reinforcement Learning Basics",
+          "detail": "Learn core concepts like agent, environment, rewards, and strategies."
+        },
+        {
+          "title": "Setting Up Environment and Agent",
+          "detail": "Develop the simulation environment and define initial agent behavior."
+        },
+        {
+          "title": "Choosing the Right Learning Algorithm",
+          "detail": "Select between Q-learning, Policy Gradients, or Actor-Critic based on task nature."
+        },
+        {
+          "title": "Training the Model",
+          "detail": "Run learning loops where the agent learns from experiences and improves its strategy."
+        },
+        {
+          "title": "Evaluating Performance",
+          "detail": "Test the model on new scenarios and evaluate its effectiveness."
+        }
+      ],
+      "code": "import numpy as np\n\n# Q-learning implementation\nQ = np.zeros((state_space, action_space))\nlearning_rate = 0.1\ndiscount_factor = 0.9\nepsilon = 0.1\n\ndef choose_action(state):\n    if np.random.uniform(0, 1) < epsilon:\n        return np.random.choice(action_space)\n    else:\n        return np.argmax(Q[state])\n\ndef update_q(state, action, reward, next_state):\n    Q[state, action] = Q[state, action] + learning_rate * (\n        reward + discount_factor * np.max(Q[next_state]) - Q[state, action]\n    )",
+      "resources": [
+        {
+          "name": "Reinforcement Learning: An Introduction",
+          "url": "http://incompleteideas.net/book/RLbook2020.pdf"
+        },
+        {
+          "name": "OpenAI Spinning Up",
+          "url": "https://spinningup.openai.com/en/latest/"
+        },
+        {
+          "name": "DeepMind Reinforcement Learning Course",
+          "url": "https://www.deepmind.com/courses/introduction-to-reinforcement-learning"
+        }
+      ],
+      "tags": [
+        "التعلم المعزز",
+        "تحسين النماذج",
+        "ذكاء اصطناعي",
+        "RL"
+      ],
+      "quickRef": "التعلم المعزز: تقنية تدريب النماذج من خلال المكافآت والعقوبات لتحسين الأداء المستمر.",
+      "quickRefEn": "Reinforcement Learning: Training models through rewards and penalties to continuously improve performance.",
+      "quiz": [
+        {
+          "q": "ما هو المكون الأساسي في التعلم المعزز؟",
+          "options": [
+            "البيانات المسبقة",
+            "الوكيل والبيئة والمكافآت",
+            "الشبكات العصبية",
+            "خوارزميات التجميع"
+          ],
+          "answer": 1,
+          "explain": "الوكيل والبيئة والمكافآت هي المكونات الأساسية في التعلم المعزز، حيث يتفاعل الوكيل مع البيئة ويحصل على مكافآت أو عقوبات بناءً على أفعاله."
+        },
+        {
+          "q": "ما هي الفائدة الرئيسية لاستخدام التعلم المعزز في تحسين نماذج الذكاء الاصطناعي؟",
+          "options": [
+            "تقليل الحاجة إلى البيانات المُوسَمة",
+            "زيادة سرعة التدريب",
+            "تحسين الأداء من خلال التجربة والخطأ",
+            "تقليل تعقيد النموذج"
+          ],
+          "answer": 2,
+          "explain": "التعلم المعزز يسمح للنموذج بتحسين أدائه من خلال التجربة والخطأ، حيث يتعلم من النتائج ويحصل على مكافآت أو عقوبات بناءً على فعاليته في أداء المهام."
+        },
+        {
+          "q": "أي من الخوارزميات التالية هي مثال على خوارزميات التعلم المعزز؟",
+          "options": [
+            "خوارزمية K-means",
+            "خوارزمية Q-learning",
+            "خوارزمية Random Forest",
+            "خوارزمية Gradient Descent"
+          ],
+          "answer": 1,
+          "explain": "Q-learning هي خوارزمية تعلم معزز تستخدم لتحديد أفضل إجراءات في بيئات غير مؤكدة، بينما الخيارات الأخرى هي خوارزميات تعلم غير خاضع للإشراف أو خوارزميات تحسين."
+        }
+      ],
+      "addedAt": "2026-11-30"
+    },
+    {
       "id": "k-2026-11-28-بناء-وكلاء-ذكاء-اصطناعي-متعدد-المهام",
       "title": "بناء وكلاء ذكاء اصطناعي متعدد المهام",
       "titleEn": "Building Multi-Task AI Agents",
