@@ -1,6 +1,119 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-01-تشغيل-النماذج-المحلية-بكفاءة",
+      "title": "تشغيل النماذج المحلية بكفاءة",
+      "titleEn": "Running Local Models Efficiently",
+      "why": "مع تطور نماذج الذكاء الاصطناعي الكبيرة، أصبح من المهم تشغيلها محلياً على أجهزة المستخدمين لضمان الخصوصية والاستقلالية. تعلم كيفية تشغيل هذه النماذج بكفاءة يوفر الموارد ويسرع من الاستجابة.",
+      "whyEn": "As large AI models evolve, running them locally on user devices has become crucial for ensuring privacy and autonomy. Learning how to run these models efficiently saves resources and speeds up response times.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "اختيار النموذج المناسب",
+          "detail": "حدد نموذجاً محلياً يتوافق مع مواصفات جهازك. النماذج الصغيرة مثل Phi-3 أو Mistral 7B مثالية للأجهزة ذات الموارد المحدودة."
+        },
+        {
+          "title": "تثبيت بيئة التشغيل",
+          "detail": "قم بتثبيت مكتبات مثل llama.cpp أو Ollama التي تم تصميمها خصيصاً لتشغيل النماذج المحلية بكفاءة. تأكد من توافقها مع نظام التشغيل لديك."
+        },
+        {
+          "title": "تحسين استخدام الذاكرة",
+          "detail": "استخدم تقنيات مثل التكميل (quantization) لتقليل حجم النموذج دون التأثير بشكل كبير على أدائه. قم بتقليل الدقة (مثل من 32-bit إلى 4-bit) عند الإمكان."
+        },
+        {
+          "title": "إدارة موارد المعالج",
+          "detail": "استخدم خيوط المعالج المتعددة (CPU threads) بكفاءة. قم بتقييم عدد الخيوط المثلى لجهازك لتقليل زمن الاستجابة مع الحفاظ على استخدام معقول للمعالج."
+        },
+        {
+          "title": "تنفيذ التخزين المؤقت",
+          "detail": "أنشئ نظام تخزين مؤقت (caching) للنتائج المتكررة. هذا يسرع من الاستجابة للطلبات الشائعة ويقلل من الحاجة إلى معالجة نفس البيانات مراراً وتكراراً."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Choose the appropriate model",
+          "detail": "Select a local model that matches your device specifications. Small models like Phi-3 or Mistral 7B are ideal for devices with limited resources."
+        },
+        {
+          "title": "Install the runtime environment",
+          "detail": "Install libraries like llama.cpp or Ollama that are specifically designed to run local models efficiently. Ensure compatibility with your operating system."
+        },
+        {
+          "title": "Optimize memory usage",
+          "detail": "Use techniques like quantization to reduce the model size without significantly impacting performance. Reduce precision (from 32-bit to 4-bit) when possible."
+        },
+        {
+          "title": "Manage CPU resources",
+          "detail": "Use multiple CPU threads efficiently. Evaluate the optimal number of threads for your device to reduce response time while maintaining reasonable CPU usage."
+        },
+        {
+          "title": "Implement caching",
+          "detail": "Create a caching system for repeated results. This speeds up response to common requests and reduces the need to process the same data repeatedly."
+        }
+      ],
+      "code": "import torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel_name = \"microsoft/Phi-3-mini-4k-instruct\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_name,\n    device_map=\"auto\",\n    torch_dtype=torch.float16,\n    load_in_4bit=True\n)\n\nprompt = \"Explain quantum computing in simple terms\"\ninputs = tokenizer(prompt, return_tensors=\"pt\")\noutputs = model.generate(**inputs, max_length=200)\nprint(tokenizer.decode(outputs[0]))",
+      "resources": [
+        {
+          "name": "Ollama",
+          "url": "https://ollama.com/"
+        },
+        {
+          "name": "llama.cpp",
+          "url": "https://github.com/ggerganov/llama.cpp"
+        },
+        {
+          "name": "Hugging Face documentation",
+          "url": "https://huggingface.co/docs/transformers/main/en/index"
+        }
+      ],
+      "tags": [
+        "نماذج محلية",
+        "كفاءة",
+        "تكميل",
+        "ذاكرة",
+        "تخزين مؤقت"
+      ],
+      "quickRef": "اختر نموذجاً صغيراً، استخدم التكميل، خذ خيوط المعالج في الاعتبار، طبق التخزين المؤقت",
+      "quickRefEn": "Choose a small model, use quantization, consider CPU threads, implement caching",
+      "quiz": [
+        {
+          "q": "ما هي تقنية التكميل (quantization) المستخدمة لتشغيل النماذج المحلية بكفاءة؟",
+          "options": [
+            "تقليل عدد طبقات النموذج",
+            "تقليل دقة الأرقام المستخدمة في النموذج",
+            "تقليل حجم المدخلات",
+            "زيادة عدد الخيوط"
+          ],
+          "answer": 1,
+          "explain": "التكميل (quantization) هي تقنية تقلل من دقة الأرقام المستخدمة في النموذج (مثل الانتقال من 32-bit إلى 4-bit) مما يقلل من حجم النموذج ويحسن من سرعته دون التأثير بشكل كبير على أدائه."
+        },
+        {
+          "q": "ما هو المكتبة المخصصة لتشغيل النماذج المحلية بكفاءة على الأجهزة ذات الموارد المحدودة؟",
+          "options": [
+            "TensorFlow",
+            "llama.cpp",
+            "PyTorch",
+            "Keras"
+          ],
+          "answer": 1,
+          "explain": "llama.cpp هي مكتبة مخصصة لتشغيل النماذج المحلية بكفاءة، خاصة على الأجهزة ذات الموارد المحدودة. تم تصميمها لتوزيع الذاكرة والمعالجة بشكل فعال."
+        },
+        {
+          "q": "ما هو الفائدة الرئيسية من استخدام التخزين المؤقت (caching) عند تشغيل النماذج المحلية؟",
+          "options": [
+            "زيادة دقة النموذج",
+            "تقليل استهلاك الطاقة",
+            "تسريع الاستجابة للطلبات المتكررة",
+            "زيادة حجم النموذج"
+          ],
+          "answer": 2,
+          "explain": "التخزين المؤقت (caching) يساعد على تسريع الاستجابة للطلبات المتكررة من خلال حفظ النتائج مسبقاً، مما يقلل من الحاجة إلى معالجة نفس البيانات مراراً وتكراراً."
+        }
+      ],
+      "addedAt": "2026-12-01"
+    },
+    {
       "id": "k-2026-11-30-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
       "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
       "titleEn": "Improving Models Using Reinforcement Learning Techniques",
