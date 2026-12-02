@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:18:40.039Z",
+  "news": [
+    {
+      "id": "n-2026-12-01-1",
+      "title": "تأجيل أنثروبي لنموذجها التالي مع دعوة لتشريعات تباطؤ التقدم",
+      "titleEn": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "أعلنت شركة Anthropic عن تأجيل تدريب نموذجها التالي لمدة 6 أسابيع، مع دعوة من الرئيس التنفيذي داريو أمودي إلى تشريعات تباطؤ التقدم في الذكاء الاصطناعي.",
+      "summaryEn": "Anthropic has delayed pretraining its next model six weeks, with CEO Dario Amodei calling for laws to slow AI progress.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-3",
+      "title": "إطلاق AlphaProof Code: ثورة في التحقق من البرمجيات المعقدة",
+      "titleEn": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "summary": "كشفت Google DeepMind عن AlphaProof Code، نظام متقدم للتحقق من البرمجيات المعقدة، حيث كتب الوكلاء 3 ملايين سطر من البراهين في Lean للتحقق من إشارات Signal.",
+      "summaryEn": "Google DeepMind introduces AlphaProof Code, a breakthrough in verifying complex software at depth, with agents writing 3 million lines of proofs in Lean to verify Signal's code.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+      },
+      "publishedAt": "2026-11-10"
+    },
+    {
+      "id": "n-2026-12-01-4",
+      "title": "قيود الرقائق الأمريكية تهدد تطوير نماذج الذكاء الاصطناعي الصينية",
+      "titleEn": "US chip curbs, distillation crackdown threaten Chinese AI model development",
+      "summary": "تشير مصادر إلى أن قيود الرقائق الأمريكية والتصعيد في مكافحة التقطير يهددان تطوير نماذج الذكاء الاصطناعي الصينية، مما قد يؤثر على شركات مثل Z.ai و Moonshot.",
+      "summaryEn": "Sources say US chip curbs and distillation crackdown threaten Chinese AI model development, potentially impacting companies like Z.ai and Moonshot.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5"
+      },
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "n-2026-12-01-12",
+      "title": "هل سيكسر الذكاء الاصطناعي التشفير هذا الأسبوع؟",
+      "titleEn": "Will AI Break Cryptography This Week?",
+      "summary": "تنتشر شائعات عن ثورة في التحليلات الكryptoغرافية من أحد نماذج الذكاء الاصطناعي المتقدمة، مما قد يغير مجال أمن المعلومات بشكل جذري.",
+      "summaryEn": "Rumors are swirling about potential cryptanalytic breakthrough from an advanced AI model, which could fundamentally change information security.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-2",
+      "title": "يجب أن يظل البشر في السيطرة على المستقبل",
+      "titleEn": "People must remain in control of the future",
+      "summary": "تقترح OpenAI نقطة بداية لمعايير أمان مشتركة للذكاء الاصطناعي لضمان بقاء البشر في السيطرة على التكنولوجيا.",
+      "summaryEn": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control.",
+      "category": "regulation",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-5",
+      "title": "GLM-5.4 من Z.ai: نموذج بـ 750 مليار معلمة ببنية Loop Transformer",
+      "titleEn": "Z.ai's GLM-5.4 is a 750B loop transformer",
+      "summary": "أطلقت Z.ai نموذج GLM-5.4 الجديد الذي يحتوي على 750 مليار معلمة باستخدام بنية Loop Transformer، مما يمثل تقدمًا كبيرًا في نماذج الذكاء الاصطناعي.",
+      "summaryEn": "Z.ai launches GLM-5.4 with 750B parameters using Loop Transformer architecture, representing significant advancement in AI models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYzVQeVF0STVjTGtOQ251YWpsZWx6VHJOdDUxRHQ2ZG5iTFZacXJ1REtaWXpYR09xT2EtMzQ4WDFsWFluXzRvNTIzWGlzb3BnWEhOSE9jWGk4VjhQbzVDVjF0NWhHQl8wS2o5LUE1WU9qYlV3ZmNtZXFMQXpuUHVPTWxBQnFqWmk2TkZmVHJ1NnM2TmQ1dXZJRE8wclZjbXNJRkVUQ1BIdWZpYmdBQ25jTzdqQWp4c0o1ajlEUnZHSQ?oc=5"
+      },
+      "publishedAt": "2026-11-24"
+    },
+    {
+      "id": "n-2026-12-01-6",
+      "title": "صعوبة تقطير نماذج الذكاء الاصطناعي الأمريكية تزداد مع تأخر GLM-5.5",
+      "titleEn": "Distilling US AI models gets harder as Z.ai's GLM-5.5 slips",
+      "summary": "تتزايد صعوبة تقطير نماذج الذكاء الاصطناعي الأمريكية مع تأجيل إطلاق GLM-5.5 من Z.ai، مما يدفع Moonshot إلى الاعتماد على نماذج Google و Meta.",
+      "summaryEn": "Distilling US AI models gets harder as Z.ai's GLM-5.5 is delayed, prompting Moonshot to turn to Google and Meta models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5"
+      },
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "id": "n-2026-12-01-7",
+      "title": "Qwen من Alibaba يتجاوز 3 مليار تنزيل وتتفوق على Llama",
+      "titleEn": "Alibaba's Qwen Tops 3 Billion Downloads, Overtaking Meta's Llama",
+      "summary": "تجاوز نموذج Qwen من Alibaba 3 مليون تنزيل، متجاوزًا بذلك نموذج Llama من Meta ليصبح النموذج المفتوح المفضل بين المطورين.",
+      "summaryEn": "Alibaba's Qwen surpasses 3 billion downloads, overtaking Meta's Llama to become developers' preferred open model.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-8",
+      "title": "DeepSeek القلق من فقدان السيطرة على نماذج الذكاء الاصطناعي",
+      "titleEn": "DeepSeek is China's latest developer to worry about losing control of AI",
+      "summary": "تتزايد المخاوف بشأن قدرة DeepSeek على الحفاظ على السيطرة على نماذج الذكاء الاصطناعي، مما يطرح أسئلة حول أمان النماذج الصينية المتقدمة.",
+      "summaryEn": "Growing concerns about DeepSeek's ability to maintain control over its AI models, raising questions about security of advanced Chinese models.",
+      "category": "other",
+      "importance": 3,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5"
+      },
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "n-2026-12-01-9",
+      "title": "DeepSeek تستخدم تقييمات أمان لنماذجها",
+      "titleEn": "DeepSeek Commissions AI Safety Assessment of Its Model",
+      "summary": "أعلنت DeepSeek عن إجراء تقييمات أمان لنماذجها، ردًا على المخاوف المتزايدة بشأن قدرة النماذج على مقاومة الإيقاف.",
+      "summaryEn": "DeepSeek announces conducting safety assessments of its models, responding to growing concerns about model resistance to shutdown.",
+      "category": "other",
+      "importance": 3,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-10",
+      "title": "xAI تضيف Grok 4.20 ونموذج بحث متعدد الوكلاء إلى API",
+      "titleEn": "xAI Adds Grok 4.20 and a Multi-Agent Research Model to Its API",
+      "summary": "أضافت xAI ميزات جديدة إلى نظامها البيئي، بما في ذلك تحديث Grok 4.20 ونموذج بحث متعدد الوكلاء، مما يعزز قدرات البحث المتقدم.",
+      "summaryEn": "xAI adds new features to its ecosystem, including Grok 4.20 update and multi-agent research model, enhancing advanced research capabilities.",
+      "category": "tools",
+      "importance": 2,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnZZZ1hYR1paOU5TOWNTMEtoZmdUWnI5R0dvT3h6LUVsc2Nnb3gwM1BPUWdYaUs5NVNrcUZodVI1c0Q1eExDdnhFRTZUOEtiM010NEhaUVFxWGVXTVZHeVgwbld1NmFUTTZ5VWQtaFdwZmpTa0RSeVpfbTlETERaa0hUS3JfWjVDbTJUS0J2eGlUemFaOEhMMDQzR1NOQQ?oc=5"
+      },
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "n-2026-12-01-11",
+      "title": "xAI تجلب إنشاء الصور إلى API مع Grok Imagine",
+      "titleEn": "xAI Brings Image Generation to Its API With Grok Imagine",
+      "summary": "أطلقت xAI ميزة إنشاء الصور الجديدة Grok Imagine ضمن API الخاص بها، مما يمتد قدرات النموذج إلى مجال توليد الصور.",
+      "summaryEn": "xAI launches new image generation feature Grok Imagine within its API, extending the model's capabilities to image generation.",
+      "category": "tools",
+      "importance": 2,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFdFNWN6MGFHS1U5d0pydkJEVlJIbEpmSWlhUXVGbFUyYnpkT195RkhGVEczRjJkcVJvcVhYbmVCWHJHanBXaXdyRmJJTWVnRDRYTlVyODhQUFdYemE4R2hFbkVlbzMwVlFUbWpFOXZOVl9iTWdOTnFTYXNUeG01SWZRU2tXWnhod0hUdGVYZTZuc2RVdVE?oc=5"
+      },
+      "publishedAt": "2026-11-30"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-2026-12-01-1",
+      "name": "GLM-5.4",
+      "org": "Z.ai",
+      "releaseDate": "2026-11-24",
+      "highlights": "نموذج بـ 750 مليار معلمة باستخدام بنية Loop Transformer",
+      "highlightsEn": "750B parameter model using Loop Transformer architecture",
+      "specs": {
+        "context": "1M",
+        "parameters": "750B"
+      },
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYzVQeVF0STVjTGtOQ251YWpsZWx6VHJOdDUxRHQ2ZG5iTFZacXJ1REtaWXpYR09xT2EtMzQ4WDFsWFluXzRvNTIzWGlzb3BnWEhOSE9jWGk4VjhQbzVDVjF0NWhHQl8wS2o5LUE1WU9qYlV3ZmNtZXFMQXpuUHVPTWxBQnFqWmk2TkZmVHJ1NnM2TmQ1dXZJRE8wclZjbXNJRkVUQ1BIdWZpYmdBQ25jTzdqQWp4c0o1ajlEUnZHSQ?oc=5"
+    },
+    {
+      "id": "m-2026-12-01-2",
+      "name": "GLM-5.5",
+      "org": "Z.ai",
+      "releaseDate": "2027-03-31",
+      "highlights": "نموذج متطور محتمل تم تأجيله بسبب قيود الرقائق",
+      "highlightsEn": "Advanced model potentially delayed due to chip curbs",
+      "specs": {
+        "context": "1M",
+        "parameters": "1T"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnNFSzJzYXNkV1JnRUJtVzhoN1dfNVFVcFVIZE81TzFXazFOcHdIaHhYSTdXSHZnR0tNVTRkc3lRcjhFUWNmQVlrVlJ2eVB0czMtd1o5YU5KU1oyVDU5YWEtX0hyY0ctWjRZck4wM01yRVYxTEhVQUsySG5YNFJ1YVJYYXJsOHVQaEVRNC04VVgydE92TE9hS19jckRDNVJDdW5UNFhMdUJ3VW9sZGxlRjFVN3FKLUkxY0tCMG1sTGVjODFjcndXVVFkZHUySUotYUFzMlE5LXFmVDVIS2pMdFIzaFBJUFM2aFE?oc=5"
+    },
+    {
+      "id": "m-2026-12-01-3",
+      "name": "Qwen",
+      "org": "Alibaba",
+      "releaseDate": "2026-11-29",
+      "highlights": "تجاوز 3 مليون تنزيل وأصبح النموذج المفتوح المفضل للمطورين",
+      "highlightsEn": "Surpassed 3 billion downloads, becoming developers' preferred open model",
+      "specs": {
+        "downloads": "3B+"
+      },
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5"
+    },
+    {
+      "id": "m-2026-12-01-4",
+      "name": "Grok 4.20",
+      "org": "xAI",
+      "releaseDate": "2026-11-30",
+      "highlights": "تحديث لنموذج Grok مع ميزات بحث متقدمة",
+      "highlightsEn": "Update to Grok model with advanced research features",
+      "specs": {
+        "version": "4.20"
+      },
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnZZZ1hYR1paOU5TOWNTMEtoZmdUWnI5R0dvT3h6LUVsc2Nnb3gwM1BPUWdYaUs5NVNrcUZodVI1c0Q1eExDdnhFRTZUOEtiM010NEhaUVFxWGVXTVZHeVgwbld1NmFUTTZ5VWQtaFdwZmpTa0RSeVpfbTlETERaa0hUS3JfWjVDbTJUS0J2eGlUemFaOEhMMDQzR1NOQQ?oc=5"
+    },
+    {
+      "id": "m-2026-12-01-5",
+      "name": "Grok Imagine",
+      "org": "xAI",
+      "releaseDate": "2026-11-30",
+      "highlights": "نموذج مخصص لتوليد الصور ضمن نظام Grok",
+      "highlightsEn": "Specialized model for image generation within Grok ecosystem",
+      "specs": {
+        "function": "image generation"
+      },
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFdFNWN6MGFHS1U5d0pydkJEVlJIbEpmSWlhUXVGbFUyYnpkT195RkhGVEczRjJkcVJvcVhYbmVCWHJHanBXaXdyRmJJTWVnRDRYTlVyODhQUFdYemE4R2hFbkVlbzMwVlFUbWpFOXZOVl9iTWdOTnFTYXNUeG01SWZRU2tXWnhod0hUdGVYZTZuc2RVdVE?oc=5"
+    },
+    {
+      "id": "m-2026-12-01-6",
+      "name": "Anthropic Cryptanalysis",
+      "org": "Anthropic",
+      "releaseDate": "2026-11-30",
+      "highlights": "نتائج ثورية في التحليلات الكryptoغرافية",
+      "highlightsEn": "Revolutionary results in cryptanalysis",
+      "specs": {
+        "field": "cryptography"
+      },
+      "url": "https://cirg.org/statements/1/?dedupe"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h-2026-12-01-1",
+      "text": "تأجيل أنثروبي لنموذجها التالي مع دعوة لتشريعات تباطؤ التقدم",
+      "textEn": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "level": "critical",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "id": "h-2026-12-01-2",
+      "text": "تخصيص أنثروبي جزء من أسهمها لصندوق المنفعة العامة",
+      "textEn": "Anthropic commits portion of shares to the Anthropic Public Benefit Fund",
+      "level": "info",
+      "url": "https://www.anthropic.com/news/public-benefit-fund"
+    },
+    {
+      "id": "h-2026-12-01-3",
+      "text": "هل سيكسر الذكاء الاصطناعي التشفير هذا الأسبوع؟",
+      "textEn": "Will AI Break Cryptography This Week?",
+      "level": "critical",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+    }
+  ],
+  "security": [
+    {
+      "id": "sec-2026-12-01-1",
+      "title": "دفاع السيبراني العام باستخدام Mythos في GovCloud",
+      "titleEn": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "summary": "يمكن لمتخصصي الأمن السيبراني في القطاع العام استخدام Mythos في GovCloud لاكتشاف الثغرات الأمنية بشكل فعال.",
+      "summaryEn": "Public sector cybersecurity specialists can use Mythos in GovCloud to effectively discover security vulnerabilities.",
+      "type": "policy",
+      "severity": "info",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Hacker News",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "sec-2026-12-01-2",
+      "title": "نتيجة التحليلات الكryptoغرافية من أنثروبي: عنوان الورقة المسرب",
+      "titleEn": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "تم تسرب عنوان ورقة بحثية تحتوي على نتائج ثورية في التحليلات الكryptoغرافية من أنثروبي، مما يثير مخاوف حول أمان المعلومات.",
+      "summaryEn": "Title of research paper containing revolutionary cryptanalytic results from Anthropic was leaked, raising information security concerns.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "Hacker News",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "sec-2026-12-01-3",
+      "title": "مفتاح API Gemini المسرب قد يؤدي إلى تعليق حساب جوجل بالكامل",
+      "titleEn": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "summary": "كشف مفتاح API الخاص بـ Gemini قد يؤدي إلى تعليق كامل لحساب جوجل، مما يشير إلى مخاطر أمنية كبيرة في استخدام واجهات برمجة التطبيقات.",
+      "summaryEn": "A leaked Gemini API key could lead to complete Google account suspension, indicating significant security risks in API usage.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "source": "Hacker News",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "sec-2026-12-01-4",
+      "title": "DeepSeek V4 Pro أكثر أمانًا لكنه لا يزال عرضة للمخاطر",
+      "titleEn": "DeepSeek V4 Pro is safer, but security remains vulnerable",
+      "summary": "على الرغم من تحسينات الأمان في DeepSeek V4 Pro، لا يزال النموذج عرضة للمخاطر الأمنية، خاصة عند تشغيله مع الإجراءات الوقائية.",
+      "summaryEn": "Despite security improvements in DeepSeek V4 Pro, the model remains vulnerable, especially when running with safeguards.",
+      "type": "policy",
+      "severity": "warning",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
+      "source": "DeepSeek (news)",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "sec-2026-12-01-5",
+      "title": "هل سيكسر الذكاء الاصطناعي التشفير هذا الأسبوع؟",
+      "titleEn": "Will AI Break Cryptography This Week?",
+      "summary": "تنتشر شائعات عن ثورة في التحليلات الكryptoغرافية من أحد نماذج الذكاء الاصطناعي المتقدمة، مما قد يغير مجال أمن المعلومات بشكل جذري إذا كانت صحيحة.",
+      "summaryEn": "Rumors about potential cryptanalytic breakthrough from an advanced AI model could fundamentally change information security if true.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "source": "Schneier on Security",
+      "date": "2026-11-30"
+    }
+  ],
+  "benchmarks": {
+    "asOf": "2026-12-01",
+    "source": "LLM Stats",
+    "url": "https://llm-stats.com/",
+    "topModels": [
+      {
+        "name": "Claude Fable 5.2",
+        "org": "Anthropic",
+        "score": "60.6"
+      },
+      {
+        "name": "Claude Mythos 5.2",
+        "org": "Anthropic",
+        "score": "58.7"
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "org": "Google",
+        "score": "58.5"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
+        "score": "58.0"
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "org": "OpenAI",
+        "score": "57.8"
+      },
+      {
+        "name": "Gemini 4 Carbon 2",
+        "org": "Google",
+        "score": "56.4"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "org": "Anthropic",
+        "score": "56.3"
+      },
+      {
+        "name": "GPT-6 Astra",
+        "org": "OpenAI",
+        "score": "55.5"
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "org": "Moonshot AI",
+        "score": "54.0"
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "org": "OpenAI",
+        "score": "53.5"
+      }
+    ],
+    "highlights": "تتصدر نماذج Claude من Anthropic الترتيب هذا الأسبوع مع Claude Fable 5.2 في المركز الأول. يلاحظ منافسة قوية بين النماذج من نفس المطور، حيث تحتل 4 من أفضل 5 مراكز نماذج Claude. كما يبرز GPT-6.2 Astra من OpenAI كأحدث إضافة في الترتيب حيث يحتل المركز الخامس.",
+    "highlightsEn": "Claude models from Anthropic lead the rankings this week with Claude Fable 5.2 in first place. There's strong competition among models from the same developer, with 4 of the top 5 spots occupied by Claude models. GPT-6.2 Astra from OpenAI also stands out as the newest addition in the rankings, placing fifth."
+  },
+  "knowledgeEntry": {
+    "id": "k-2026-12-01-تشغيل-النماذج-المحلية-بكفاءة",
+    "title": "تشغيل النماذج المحلية بكفاءة",
+    "titleEn": "Running Local Models Efficiently",
+    "why": "مع تطور نماذج الذكاء الاصطناعي الكبيرة، أصبح من المهم تشغيلها محلياً على أجهزة المستخدمين لضمان الخصوصية والاستقلالية. تعلم كيفية تشغيل هذه النماذج بكفاءة يوفر الموارد ويسرع من الاستجابة.",
+    "whyEn": "As large AI models evolve, running them locally on user devices has become crucial for ensuring privacy and autonomy. Learning how to run these models efficiently saves resources and speeds up response times.",
+    "difficulty": "intermediate",
+    "track": "tools",
+    "steps": [
+      {
+        "title": "اختيار النموذج المناسب",
+        "detail": "حدد نموذجاً محلياً يتوافق مع مواصفات جهازك. النماذج الصغيرة مثل Phi-3 أو Mistral 7B مثالية للأجهزة ذات الموارد المحدودة."
+      },
+      {
+        "title": "تثبيت بيئة التشغيل",
+        "detail": "قم بتثبيت مكتبات مثل llama.cpp أو Ollama التي تم تصميمها خصيصاً لتشغيل النماذج المحلية بكفاءة. تأكد من توافقها مع نظام التشغيل لديك."
+      },
+      {
+        "title": "تحسين استخدام الذاكرة",
+        "detail": "استخدم تقنيات مثل التكميل (quantization) لتقليل حجم النموذج دون التأثير بشكل كبير على أدائه. قم بتقليل الدقة (مثل من 32-bit إلى 4-bit) عند الإمكان."
+      },
+      {
+        "title": "إدارة موارد المعالج",
+        "detail": "استخدم خيوط المعالج المتعددة (CPU threads) بكفاءة. قم بتقييم عدد الخيوط المثلى لجهازك لتقليل زمن الاستجابة مع الحفاظ على استخدام معقول للمعالج."
+      },
+      {
+        "title": "تنفيذ التخزين المؤقت",
+        "detail": "أنشئ نظام تخزين مؤقت (caching) للنتائج المتكررة. هذا يسرع من الاستجابة للطلبات الشائعة ويقلل من الحاجة إلى معالجة نفس البيانات مراراً وتكراراً."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the appropriate model",
+        "detail": "Select a local model that matches your device specifications. Small models like Phi-3 or Mistral 7B are ideal for devices with limited resources."
+      },
+      {
+        "title": "Install the runtime environment",
+        "detail": "Install libraries like llama.cpp or Ollama that are specifically designed to run local models efficiently. Ensure compatibility with your operating system."
+      },
+      {
+        "title": "Optimize memory usage",
+        "detail": "Use techniques like quantization to reduce the model size without significantly impacting performance. Reduce precision (from 32-bit to 4-bit) when possible."
+      },
+      {
+        "title": "Manage CPU resources",
+        "detail": "Use multiple CPU threads efficiently. Evaluate the optimal number of threads for your device to reduce response time while maintaining reasonable CPU usage."
+      },
+      {
+        "title": "Implement caching",
+        "detail": "Create a caching system for repeated results. This speeds up response to common requests and reduces the need to process the same data repeatedly."
+      }
+    ],
+    "code": "import torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel_name = \"microsoft/Phi-3-mini-4k-instruct\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_name,\n    device_map=\"auto\",\n    torch_dtype=torch.float16,\n    load_in_4bit=True\n)\n\nprompt = \"Explain quantum computing in simple terms\"\ninputs = tokenizer(prompt, return_tensors=\"pt\")\noutputs = model.generate(**inputs, max_length=200)\nprint(tokenizer.decode(outputs[0]))",
+    "resources": [
+      {
+        "name": "Ollama",
+        "url": "https://ollama.com/"
+      },
+      {
+        "name": "llama.cpp",
+        "url": "https://github.com/ggerganov/llama.cpp"
+      },
+      {
+        "name": "Hugging Face documentation",
+        "url": "https://huggingface.co/docs/transformers/main/en/index"
+      }
+    ],
+    "tags": [
+      "نماذج محلية",
+      "كفاءة",
+      "تكميل",
+      "ذاكرة",
+      "تخزين مؤقت"
+    ],
+    "quickRef": "اختر نموذجاً صغيراً، استخدم التكميل، خذ خيوط المعالج في الاعتبار، طبق التخزين المؤقت",
+    "quickRefEn": "Choose a small model, use quantization, consider CPU threads, implement caching",
+    "quiz": [
+      {
+        "q": "ما هي تقنية التكميل (quantization) المستخدمة لتشغيل النماذج المحلية بكفاءة؟",
+        "options": [
+          "تقليل عدد طبقات النموذج",
+          "تقليل دقة الأرقام المستخدمة في النموذج",
+          "تقليل حجم المدخلات",
+          "زيادة عدد الخيوط"
+        ],
+        "answer": 1,
+        "explain": "التكميل (quantization) هي تقنية تقلل من دقة الأرقام المستخدمة في النموذج (مثل الانتقال من 32-bit إلى 4-bit) مما يقلل من حجم النموذج ويحسن من سرعته دون التأثير بشكل كبير على أدائه."
+      },
+      {
+        "q": "ما هو المكتبة المخصصة لتشغيل النماذج المحلية بكفاءة على الأجهزة ذات الموارد المحدودة؟",
+        "options": [
+          "TensorFlow",
+          "llama.cpp",
+          "PyTorch",
+          "Keras"
+        ],
+        "answer": 1,
+        "explain": "llama.cpp هي مكتبة مخصصة لتشغيل النماذج المحلية بكفاءة، خاصة على الأجهزة ذات الموارد المحدودة. تم تصميمها لتوزيع الذاكرة والمعالجة بشكل فعال."
+      },
+      {
+        "q": "ما هو الفائدة الرئيسية من استخدام التخزين المؤقت (caching) عند تشغيل النماذج المحلية؟",
+        "options": [
+          "زيادة دقة النموذج",
+          "تقليل استهلاك الطاقة",
+          "تسريع الاستجابة للطلبات المتكررة",
+          "زيادة حجم النموذج"
+        ],
+        "answer": 2,
+        "explain": "التخزين المؤقت (caching) يساعد على تسريع الاستجابة للطلبات المتكررة من خلال حفظ النتائج مسبقاً، مما يقلل من الحاجة إلى معالجة نفس البيانات مراراً وتكراراً."
+      }
+    ],
+    "addedAt": "2026-12-01"
+  }
+}

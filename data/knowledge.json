@@ -1,6 +1,126 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-02-تنفيذ-قواعد-البيانات-المتجهة-لتطبيقات-الذكاء-الاصط",
+      "title": "تنفيذ قواعد البيانات المتجهة لتطبيقات الذكاء الاصطناعي",
+      "titleEn": "Implementing Vector Databases for AI Applications",
+      "why": "تعتبر قواعد البيانات المتجهة أساسية لتخزين واسترجاع المعلومات في نماذج الذكاء الاصناعي الحديثة، خاصة في مهام البحث المعتمد على التشابه والاستدلال السياقي.",
+      "whyEn": "Vector databases are essential for storing and retrieving information in modern AI models, particularly for similarity-based search and contextual reasoning tasks.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "فهم المفاهيم الأساسية",
+          "detail": "تعلم عن التضمين (Embeddings) وكيفية تحويل النصوص إلى متجهات رقمية تمثل المعنى الدلالي. افهم خصائص الفضاء المتعدد الأبعاد وكيفية قياس التشابه بين المتجهات."
+        },
+        {
+          "title": "اختيار قاعدة البيانات المناسبة",
+          "detail": "قارن بين خيارات مثل Pinecone, Weaviate, Milvus, و FASS بناءً على احتياجات المشروع. ضع في الاعتبار حجم البيانات، متطلبات الأداء، والتكلفة."
+        },
+        {
+          "title": "إعداد البيئة",
+          "detail": "ثبّت مكتبات قاعدة البيانات المتجهة ومكتبات معالجة اللغة الطبيعية مثل OpenAI embeddings أو Sentence Transformers. تأكد من توافق الإصدارات."
+        },
+        {
+          "title": "إنشاء التضمينات",
+          "detail": "استخدم نماذج متخصصة لتحويل النصوص إلى متجهات. اختبر جودة التضمينات لمجالك المحدد واعتبر استخدام نماذج مُدرّبة على بيانات متخصصة إذا كانت متاحة."
+        },
+        {
+          "title": "بناء البنية التحتية",
+          "detail": "أنشئ قاعدة البيانات وحدد الهياكل اللازمة للفهرسة والاستعلام. قم بتهيئة المعلمات مثل أبعاد المتجهات، خوارزميات القياس، وإعدادات الفهرسة."
+        },
+        {
+          "title": "التكامل مع التطبيقات",
+          "detail": "طور واجهات برمجية للتفاعل مع قاعدة البيانات المتجهة. طبق استعلامات التشابه والترشيح. قم بدمج النتائج مع واجهات المستخدم أو أنظمة أخرى."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understand Basic Concepts",
+          "detail": "Learn about embeddings and how to convert text into numerical vectors representing semantic meaning. Understand properties of multi-dimensional space and how to measure similarity between vectors."
+        },
+        {
+          "title": "Choose the Right Database",
+          "detail": "Compare options like Pinecone, Weaviate, Milvus, and FASS based on project requirements. Consider data volume, performance needs, and cost."
+        },
+        {
+          "title": "Set Up the Environment",
+          "detail": "Install vector database libraries and NLP libraries like OpenAI embeddings or Sentence Transformers. Ensure version compatibility."
+        },
+        {
+          "title": "Create Embeddings",
+          "detail": "Use specialized models to convert text into vectors. Test embedding quality for your specific domain and consider using domain-specific trained models if available."
+        },
+        {
+          "title": "Build the Infrastructure",
+          "detail": "Create the database and define necessary structures for indexing and querying. Initialize parameters like vector dimensions, similarity metrics, and indexing settings."
+        },
+        {
+          "title": "Integrate with Applications",
+          "detail": "Develop APIs to interact with the vector database. Implement similarity queries and filtering. Integrate results with user interfaces or other systems."
+        }
+      ],
+      "code": "import pinecone\nfrom sentence_transformers import SentenceTransformer\n\n# Initialize Pinecone\npinecone.init(api_key='YOUR_API_KEY', environment='YOUR_ENVIRONMENT')\nindex_name = 'ai-applications'\n\n# Create index if it doesn't exist\nif index_name not in pinecone.list_indexes():\n    pinecone.create_index(name=index_name, dimension=384)\n\n# Connect to index\nindex = pinecone.Index(index_name)\n\n# Load embedding model\nmodel = SentenceTransformer('all-MiniLM-L6-v2')\n\n# Create embeddings for sample texts\ntexts = ['Vector databases store embeddings', 'AI applications use similarity search']\nembeddings = model.encode(texts)\n\n# Upsert to Pinecone\nindex.upsert(vectors=[\n    ('id1', embeddings[0], {'text': texts[0]}),\n    ('id2', embeddings[1], {'text': texts[1]})\n])\n\n# Query for similar vectors\nquery = 'How do vector databases work?'\nquery_embedding = model.encode(query)\nresults = index.query(query_embedding, top_k=2)\nprint(results)",
+      "resources": [
+        {
+          "name": "Pinecone Documentation",
+          "url": "https://docs.pinecone.io/"
+        },
+        {
+          "name": "Weaviate Documentation",
+          "url": "https://weaviate.io/developers/weaviate"
+        },
+        {
+          "name": "Vector Database Benchmark",
+          "url": "https://github.com/zilliztech/VectorDBBench"
+        }
+      ],
+      "tags": [
+        "قواعد بيانات",
+        "تضمين",
+        "بحث تشابه",
+        "تطبيقات ذكاء اصطناعي"
+      ],
+      "quickRef": "قواعد البيانات المتجهة تخزن البيانات كمتجهات رقمية للبحث المعتمد على التشابه بدلاً من المطابقة التقليدية.",
+      "quickRefEn": "Vector databases store data as numerical vectors for similarity-based search instead of traditional matching.",
+      "quiz": [
+        {
+          "q": "ما هي الوظيفة الأساسية لقواعد البيانات المتجهة في تطبيقات الذكاء الاصطناعي؟",
+          "options": [
+            "تخزين البيانات التقليدية في جداول",
+            "البحث عن التشابه بين البيانات بناءً على المعنى",
+            "تنفيذ العمليات الحسابية المعقدة",
+            "تحسين أداء الخوادم"
+          ],
+          "answer": 1,
+          "explain": "تستخدم قواعد البيانات المتجهة البحث عن التشابه بين البيانات بناءً على المعنى الدلالي، وليس فقط المطابقة القياسية."
+        },
+        {
+          "q": "ما هي الأداة الأكثر شيوعاً لإنشاء التضمينات (Embeddings) للنصوص؟",
+          "options": [
+            "Pandas",
+            "Sentence Transformers",
+            "NumPy",
+            "SQL"
+          ],
+          "answer": 1,
+          "explain": "Sentence Transformers هي مكتبة متخصصة لإنشاء التضمينات للنصوص، وهي تستخدم نماذج مُدرّبة مسبقاً لتحويل النصوص إلى متجهات رقمية."
+        },
+        {
+          "q": "ما هي الخوارزمية الأكثر شيوعاً لقياس التشابه بين المتجهات في قواعد البيانات المتجهة؟",
+          "options": [
+            "خوارزمية البحث الشامل",
+            "مقارنة القيم المطلقة",
+            "مؤشر التشابه الكوسيني",
+            "فرز الأحجام"
+          ],
+          "answer": 2,
+          "explain": "مؤشر التشابه الكوسيني (Cosine Similarity) هو الخوارزمية الأكثر شيوعاً لقياس التشابه بين المتجهات في قواعد البيانات المتجهة، حيث يقيس زاوية المتجهات في الفضاء المتعدد الأبعاد."
+        }
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
       "id": "k-2026-12-01-تشغيل-النماذج-المحلية-بكفاءة",
       "title": "تشغيل النماذج المحلية بكفاءة",
       "titleEn": "Running Local Models Efficiently",
