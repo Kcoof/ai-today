@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-03-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
+      "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
+      "titleEn": "Improving Models with Reinforcement Learning Techniques",
+      "why": "يساعد التعلم المعزز نماذج الذكاء الاصطناعي على اتخاذ قرارات أفضل في بيئات معقدة من خلال مكافئة الإجراءات الجيدة وتعزيزها.",
+      "whyEn": "Reinforcement learning helps AI models make better decisions in complex environments by rewarding and reinforcing good actions.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "فهم أساسيات التعلم المعزز",
+          "detail": "تعلم المفاهيم الأساسية مثل الوكيل (Agent)، البيئة (Environment)، الإجراءات (Actions)، المكافآت (Rewards)، والاستراتيجيات (Policies)."
+        },
+        {
+          "title": "اخيار خوارزمية التعلم المعزز المناسبة",
+          "detail": "اخيار خوارزمية مثل Q-learning أو Deep Q-Networks (DQN) بناءً على طبيعة المشكلة التي تحاول حلها."
+        },
+        {
+          "title": "تصميم نظام المكافآت",
+          "detail": "إنشاء نظام مكافآت فعال يشجع الوكيل على تحقيق الهدف المطلوب مع تجنب المكافآت الخاطئة التي قد تدفع السلوكيات غير المرغوب فيها."
+        },
+        {
+          "title": "تنفيذ وتدريب النموذج",
+          "detail": "بناء بيئة المحاكاة وتنفيذ خوارزمية التعلم المعزز مع تدريب النموذج بشكل متكرر لتحسين أدائه بمرور الوقت."
+        },
+        {
+          "title": "تقييم وتحسين النموذج",
+          "detail": "اختبار النموذج في سيناريوهات مختلفة وتحسينه من خلال ضبط المعلمات وتعديل استراتيجية المكافآت."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understand reinforcement learning basics",
+          "detail": "Learn fundamental concepts like Agent, Environment, Actions, Rewards, and Policies."
+        },
+        {
+          "title": "Choose the appropriate RL algorithm",
+          "detail": "Select an algorithm like Q-learning or Deep Q-Networks (DQN) based on the nature of your problem."
+        },
+        {
+          "title": "Design the reward system",
+          "detail": "Create an effective reward system that encourages the agent to achieve the desired goal while avoiding misleading rewards that might lead to undesired behaviors."
+        },
+        {
+          "title": "Implement and train the model",
+          "detail": "Build the simulation environment and implement the RL algorithm, training the model iteratively to improve its performance over time."
+        },
+        {
+          "title": "Evaluate and improve the model",
+          "detail": "Test the model in various scenarios and improve it by tuning parameters and adjusting the reward strategy."
+        }
+      ],
+      "code": "import numpy as np\n\nclass QLearningAgent:\n    def __init__(self, state_size, action_size, learning_rate=0.1, discount_factor=0.95, epsilon=1.0, epsilon_min=0.01, epsilon_decay=0.995):\n        self.state_size = state_size\n        self.action_size = action_size\n        self.learning_rate = learning_rate\n        self.discount_factor = discount_factor\n        self.epsilon = epsilon\n        self.epsilon_min = epsilon_min\n        self.epsilon_decay = epsilon_decay\n        self.q_table = np.zeros((state_size, action_size))\n    \n    def act(self, state):\n        if np.random.rand() <= self.epsilon:\n            return np.random.randint(self.action_size)\n        return np.argmax(self.q_table[state])\n    \n    def train(self, state, action, reward, next_state, done):\n        target = reward + self.discount_factor * np.max(self.q_table[next_state]) * (not done)\n        self.q_table[state, action] += self.learning_rate * (target - self.q_table[state, action])\n        if self.epsilon > self.epsilon_min:\n            self.epsilon *= self.epsilon_decay",
+      "resources": [
+        {
+          "name": "Reinforcement Learning: An Introduction",
+          "url": "http://incompleteideas.net/book/RLbook2020.pdf"
+        },
+        {
+          "name": "OpenAI Spinning Up",
+          "url": "https://spinningup.openai.com/en/latest/"
+        },
+        {
+          "name": "DeepMind RL Course",
+          "url": "https://www.deepmind.com/courses/deepmind-rl-course"
+        }
+      ],
+      "tags": [
+        "التعلم المعزز",
+        "نماذج اتخاذ القرار",
+        "Q-learning",
+        "Deep Reinforcement Learning"
+      ],
+      "quickRef": "التعلم المعزز يعتمد على تجربة الإجراءات وتعظيم المكافآت، ويتضمن تصميم الوكيل، البيئة، ونظام المكافآت المناسب.",
+      "quickRefEn": "Reinforcement learning relies on trying actions and maximizing rewards, involving designing the agent, environment, and appropriate reward system.",
+      "quiz": [
+        {
+          "q": "ما هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات التي يجب اتخاذها؟",
+          "options": [
+            "البيئة",
+            "الوكيل",
+            "المكافآت",
+            "الاستراتيجيات"
+          ],
+          "answer": 1,
+          "explain": "الوكيل (Agent) هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات التي يجب اتخاذها بناءً على حالته واستراتيجيته."
+        },
+        {
+          "q": "ما هو الغرض من استخدام Epsilon-greedy في خوارزميات التعلم المعزز؟",
+          "options": [
+            "تقليل تكاليف التدريب",
+            "توازن بين استكشاف واستغلال",
+            "زيادة دقة النموذج",
+            "تسريع عملية التعلم"
+          ],
+          "answer": 1,
+          "explain": "يستخدم Epsilon-greedy لتحقيق توازن بين استكشاف خيارات جديدة واستغلال المعرفة الحالية، مما يساعد الوكيل على تجنب الحلول المحلية المثلى."
+        },
+        {
+          "q": "ما هو دور عامل الخصم (discount factor) في التعلم المعزز؟",
+          "options": [
+            "تحديد سرعة التعلم",
+            "تحديد قيمة المكافآت المستقبلية",
+            "تحديد حجم المكافآت",
+            "تحديد عدد التكرارات"
+          ],
+          "answer": 1,
+          "explain": "عامل الخصم يحدد قيمة المكافآت المستقبلية، حيث أن قيمتها تتناقص بمرور الوقت، مما يشجع الوكيل على تحقيق مكافآت قريبة بدلاً من مكافآت بعيدة."
+        }
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
       "id": "k-2026-12-03-تقييم-نماذج-الذكاء-الاصطناعي",
       "title": "تقييم نماذج الذكاء الاصطناعي",
       "titleEn": "Evaluating AI Models",
