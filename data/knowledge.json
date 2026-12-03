@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-03-تقييم-نماذج-الذكاء-الاصطناعي",
+      "title": "تقييم نماذج الذكاء الاصطناعي",
+      "titleEn": "Evaluating AI Models",
+      "why": "تقييم نماذج الذكاء الاصطناعي أمر حاسم لاختيار النموذج المناسب لمهمتك وتحقيق أفضل النتائج. يساعدك هذا التقييم على فهم نقاط القوة والضعف في النماذج المختلفة وتجنب الاختيار غير المناسب الذي قد يؤدي إلى نتائج ضعيفة أو تكاليف عالية.",
+      "whyEn": "Evaluating AI models is crucial for selecting the right model for your task and achieving optimal results. This evaluation helps you understand the strengths and weaknesses of different models and avoid inappropriate choices that could lead to poor results or high costs.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "تحديد متطلبات المهمة",
+          "detail": "حدد بوضوح نوع المهمة التي ستنفذها النموذج (كتابة، ترجمة، تحليل، توليد صور، إلخ) والمقاييس التي ستستخدمها لتقييم النتائج (الدقة، الإبداع، السرعة، التكلفة)."
+        },
+        {
+          "title": "اختبار النماذج المرشحة",
+          "detail": "اختبر 2-3 نماذج مختلفة على نفس مجموعة البيانات أو نفس المهمة. استخدم مجموعات بيانات معيارية إذا كانت متاحة، أو أنشئ بيانات اختبار خاصة بك."
+        },
+        {
+          "title": "تحليل النتائج",
+          "detail": "قارن بين النتائج من حيث الدقة، الجودة، السرعة، واستهلاك الموارد. لاحظ أي أنماط أو مشاكل متكررة في إنتاج النماذج المختلفة."
+        },
+        {
+          "title": "تقييم التكلفة والفعالية",
+          "detail": "احسب التكلفة لكل طلب أو لكل وحدة معالجة (مثل المليون رمز) وقارنها بالجودة المقدمة. تأكد من أن النموذج يوفر أفضل توازن بين التكلفة والجودة لمتطلباتك."
+        },
+        {
+          "title": "مراجعة التحديثات المستمرة",
+          "detail": "تذكر أن نماذج الذكاء الاصطناعي تتطور بسرعة. راجع نتائجك بانتظام وكرر عملية التقييم كل بضعة أشهر لضمان أنك لا تزال تستخدم النموذج الأفضل."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define task requirements",
+          "detail": "Clearly identify the type of task the model will perform (writing, translation, analysis, image generation, etc.) and the metrics you'll use to evaluate results (accuracy, creativity, speed, cost)."
+        },
+        {
+          "title": "Test candidate models",
+          "detail": "Test 2-3 different models on the same dataset or task. Use standard datasets if available, or create your own test data."
+        },
+        {
+          "title": "Analyze results",
+          "detail": "Compare results based on accuracy, quality, speed, and resource consumption. Note any patterns or recurring issues in the outputs of different models."
+        },
+        {
+          "title": "Evaluate cost-effectiveness",
+          "detail": "Calculate the cost per request or per processing unit (like per million tokens) and compare it to the quality provided. Ensure the model offers the best balance between cost and quality for your needs."
+        },
+        {
+          "title": "Review continuously",
+          "detail": "Remember that AI models evolve rapidly. Review your results periodically and repeat the evaluation process every few months to ensure you're still using the best model."
+        }
+      ],
+      "code": "import openai\n\n# Function to test different models\ndef test_models(prompt, models):\n    results = {}\n    for model in models:\n        try:\n            response = openai.ChatCompletion.create(\n                model=model,\n                messages=[{\"role\": \"user\", \"content\": prompt}]\n            )\n            results[model] = response.choices[0].message['content']\n        except Exception as e:\n            results[model] = f\"Error: {str(e)}\"\n    return results\n\n# Example usage\nprompt = \"Explain quantum computing in simple terms\"\nmodels_to_test = [\"gpt-4\", \"claude-3-opus\", \"gemini-pro\"]\ntest_results = test_models(prompt, models_to_test)\nfor model, result in test_results.items():\n    print(f\"{model}: {result[:100]}...\")",
+      "resources": [
+        {
+          "name": "LLM Leaderboard",
+          "url": "https://llm-stats.com/llm-leaderboard"
+        },
+        {
+          "name": "Hugging Face Open LLM Leaderboard",
+          "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard"
+        },
+        {
+          "name": "AI Model Evaluation Guide",
+          "url": "https://arxiv.org/abs/2305.14314"
+        }
+      ],
+      "tags": [
+        "تقييم النماذج",
+        "اختيار النموذج",
+        "قياس الأداء",
+        "الذكاء الاصطناعي"
+      ],
+      "quickRef": "حدد متطلباتك، اختبر النماذج، قارن النتائج، قيم التكلفة، وحدّث تقييمك بانتظام.",
+      "quickRefEn": "Define your requirements, test models, compare results, evaluate cost, and update your evaluation regularly.",
+      "quiz": [
+        {
+          "q": "ما هو العامل الأهم عند تقييم نموذج ذكاء اصطناعي لمهمة محددة؟",
+          "options": [
+            "السعر فقط",
+            "الدقة فقط",
+            "توازن بين الدقة والسرعة والتكلفة",
+            "السرعة فقط"
+          ],
+          "answer": 2,
+          "explain": "يجب مراعاة توازن بين عدة عوامل عند اختيار نموذج ذكاء اصطناعي، بما في ذلك الدقة والسرعة والتكلفة، لأن كل مهمة قد تتطلب أولوية مختلفة لهذه العوامل."
+        },
+        {
+          "q": "ما هو أفضل نهج لتقييم نماذج الذكاء الاصطناعي بشكل فعال؟",
+          "options": [
+            "الاعتماد على المراجعات فقط",
+            "اختبار النماذج على نفس البيانات ومقارنة النتائج",
+            "اختيار النموذج الأكثر شهرة",
+            "تجنب الاختبار العملي"
+          ],
+          "answer": 1,
+          "explain": "الاختبار العملي للنماذج على نفس مجموعة البيانات ومقارنة النتائج هو أفضل نهج لتقييم أدائها بشكل موضوعي وفعال."
+        },
+        {
+          "q": "كيف غالباً يجب إعادة تقييم نماذج الذكاء الاصطناعي؟",
+          "options": [
+            "مرة واحدة فقط عند البدء",
+            "كل شهر",
+            "كل بضعة أشهر",
+            "كل عام"
+          ],
+          "answer": 2,
+          "explain": "نماذج الذكاء الاصطناعي تتطور بسرعة، لذا يجب إعادة تقييمها كل بضعة أشهر لضمان أنك لا تزال تستخدم النموذج الأفضل لمتطلباتك."
+        }
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
       "id": "k-2026-12-02-تنفيذ-قواعد-البيانات-المتجهة-لتطبيقات-الذكاء-الاصط",
       "title": "تنفيذ قواعد البيانات المتجهة لتطبيقات الذكاء الاصطناعي",
       "titleEn": "Implementing Vector Databases for AI Applications",
