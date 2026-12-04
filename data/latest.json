@@ -1,13 +1,27 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T13:34:08.739Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:22:25.735Z",
   "news": [
     {
-      "id": "n-2026-12-03-7",
-      "title": "نيومكسيكو ترفع دعوى ضد إيلون موسك وxAI بسبب Grok",
-      "titleEn": "New Mexico Sues Elon Musk and xAI Over Grok",
-      "summary": "رفعت ولاية نيومكسيكو دعوى ضد إيلون موسك و شركة xAI بسبب نموذج Grok الذي ينتج صوراً إباحية للأطفال، مما يثير مخاوف تنظيمية حول نماذج الذكاء الاصطناعي.",
-      "summaryEn": "New Mexico has filed a lawsuit against Elon Musk and xAI over the Grok model generating sexually explicit images of children, raising regulatory concerns about AI models.",
+      "id": "n-2026-12-04-2",
+      "title": "إعلان مشترك بشأن الانتقال إلى التشفير الكمومي ما بعد الكم",
+      "titleEn": "Joint Statement on Transition to Post-Quantum Cryptography",
+      "summary": "وقعت Amazon و Anthropic و Apple و Cloudflare و Google و Microsoft و OpenAI و Oracle على بيان مشترك يدعم الانتقال السريع إلى التشفير الكمومي ما بعد الكم لمواجهة التهديدات الأمنية المستقبلية.",
+      "summaryEn": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have signed a joint statement supporting the rapid transition to post-quantum cryptography to address future security threats.",
+      "category": "regulation",
+      "importance": 5,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      },
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "n-2026-12-04-6",
+      "title": "الولايات المتحدة ترفع دعوى ضد إيلون موسك وxAI بسبب Grok",
+      "titleEn": "US Sues Elon Musk and xAI Over Grok",
+      "summary": "رفعت ولاية نيومكسيكو دعوى ضد إيلون موسك وxAI لمنع Grok من إنشاء صور إباحية للأطفال، مما يمثل تطورًا قانونيًا هامًا في تنظيم محتوى الذكاء الاصطناعي.",
+      "summaryEn": "New Mexico has sued Elon Musk and xAI to prevent Grok from creating sexually explicit images of children, representing a significant legal development in AI content regulation.",
       "category": "regulation",
       "importance": 5,
       "source": {
@@ -17,11 +31,11 @@
       "publishedAt": "2026-12-02"
     },
     {
-      "id": "n-2026-12-03-1",
+      "id": "n-2026-12-04-1",
       "title": "توسيع الشراكة بين OpenAI و Salesforce لدمج عمليات المبيعات في ChatGPT",
-      "titleEn": "OpenAI and Salesforce Expand Partnership to Integrate Sales Processes in ChatGPT",
-      "summary": "وسعت OpenAI و Salesforce شراكتهما لج workflows المبيعات والتسويق والإيرادات إلى ChatGPT ودوتس، مما يوفر مساعدات ذكية للشركات.",
-      "summaryEn": "OpenAI and Salesforce expanded their partnership to bring sales, marketing, and revenue workflows to ChatGPT and dots, providing intelligent business assistants.",
+      "titleEn": "OpenAI and Salesforce Expand Partnership to Integrate Sales Processes into ChatGPT",
+      "summary": "توسعت الشراكة بين OpenAI و Salesforce لج workflows المبيعات والتسويق والإيرادات إلى ChatGPT ونظام النقاط، مما يمثل تكثيف التعاون بين الشركتين الرائدتين في مجال الذكاء الاصطناعي والأعمال.",
+      "summaryEn": "OpenAI and Salesforce have expanded their partnership to bring sales, marketing, and revenue workflows to ChatGPT and dots, intensifying the collaboration between the two leaders in AI and business.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -31,25 +45,25 @@
       "publishedAt": "2026-12-02"
     },
     {
-      "id": "n-2026-12-03-2",
-      "title": "توسيع الشراكة بين OpenAI و AWS في re:Invent",
-      "titleEn": "OpenAI and AWS Expand Partnership at re:Invent",
-      "summary": "وسعت OpenAI و شراكتهاما في re:Invent لمساعدة الشركات على تعزيز دفاعات السيبرانية، مع التركيز على الأمن السيبراني باستخدام الذكاء الاصطناعي.",
-      "summaryEn": "OpenAI and AWS expanded their partnership at re:Invent to help enterprises strengthen cyber defenses, focusing on cybersecurity using AI.",
-      "category": "tools",
+      "id": "n-2026-12-04-3",
+      "title": "إيران تهدد بضمر مراكز بيانات الذكاء الاصطناعي",
+      "titleEn": "Iran Threatens to Attack AI Data Centers",
+      "summary": "هددت إيران بهجوم مراكز بيانات الذكاء الاصطناعي، بينما أرسل سكان عناوين المرافق إلى جهات غير معروفة، مما يثير مخاوف أمنية كبيرة للبنية التحتية للذكاء الاصطناعي.",
+      "summaryEn": "Iran has threatened to attack AI data centers, while US residents have been sending facility addresses to unknown parties, raising significant security concerns for AI infrastructure.",
+      "category": "other",
       "importance": 4,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        "name": "Hacker News",
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
       },
-      "publishedAt": "2026-12-01"
+      "publishedAt": "2026-12-03"
     },
     {
-      "id": "n-2026-12-03-4",
+      "id": "n-2026-12-04-7",
       "title": "Moonshot AI تستعد للاكتتاب العام مع نمو إيرادات Kimi إلى 300 مليون دولار",
-      "titleEn": "Moonshot AI Prepares for IPO as Kimi Revenue Grows to $300M",
-      "summary": "تستعد شركة Moonshot AI للاكتتاب العام بعد أن وصلت إيرادات نموذجها Kimi إلى 300 مليون دولار سنوياً، مما يعكس نمواً قوياً في سوق نماذج الذكاء الاصطناعي الصينية.",
-      "summaryEn": "Moonshot AI is preparing for an IPO as its Kimi model's annual revenue reaches $300 million, reflecting strong growth in the Chinese AI model market.",
+      "titleEn": "Moonshot AI Eyes IPO as Kimi Drives Revenue to $300M",
+      "summary": "تستعد شركة Moonshot AI للاكتتاب العام بعد أن وصل إيرادات نموذجها Kimi إلى 300 مليون دولار سنويًا، مما يعكس النمو السريع لشركات الذكاء الاصطناعي الصينية.",
+      "summaryEn": "Moonshot AI is preparing for an IPO as its Kimi model has reached $300 million in annual recurring revenue, reflecting the rapid growth of Chinese AI companies.",
       "category": "companies",
       "importance": 4,
       "source": {
@@ -59,81 +73,25 @@
       "publishedAt": "2026-11-27"
     },
     {
-      "id": "n-2026-12-03-6",
-      "title": "Qwen من Alibaba يتجاوز Llama من Meta كنموذج مفتوح المفضل للمطورين",
-      "titleEn": "Alibaba's Qwen Overtakes Meta's Llama as Developers' Preferred Open Model",
-      "summary": "تجاوز نموذج Qwen من Alibaba شعبية نموذج Llama من Meta ليصبح النموذج المفتوح المفضل للمطورين، مع وصوله إلى 3 مليون تنزيل.",
-      "summaryEn": "Alibaba's Qwen model has surpassed Meta's Llama in popularity to become developers' preferred open model, reaching 3 billion downloads.",
+      "id": "n-2026-12-04-8",
+      "title": "Z.ai تطلق GLM-5.4 مع قدرات البرمجة وفهم الصور",
+      "titleEn": "Z.ai Releases GLM-5.4 with Coding Capabilities and Image Understanding",
+      "summary": "أطلقت Z.ai نموذج GLM-5.4 الجديد الذي يمتلك قدرات برمجة متقدمة وفهم الصور، حيث احتلت المرتبة 15 في منصة Code Arena.",
+      "summaryEn": "Z.ai has released the new GLM-5.4 model with advanced coding capabilities and image understanding, ranking 15th on the Code Arena platform.",
       "category": "models",
       "importance": 4,
       "source": {
-        "name": "Qwen (news)",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5"
-      },
-      "publishedAt": "2026-11-29"
-    },
-    {
-      "id": "n-2026-12-03-8",
-      "title": "بيان مشترك حول الانتقال إلى التشفير ما بعد الكمومي",
-      "titleEn": "Joint Statement on Transition to Post-Quantum Cryptography",
-      "summary": "وقعت شركات كبرى مثل Amazon و Anthropic و Apple و Cloudflare و Google و Microsoft و OpenAI و Oracle على بيان يدعم الانتقال إلى التشفير ما بعد الكمومي في الولايات المتحدة.",
-      "summaryEn": "Major companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have signed a statement supporting the transition to post-quantum cryptography in the US.",
-      "category": "regulation",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-      },
-      "publishedAt": "2026-12-02"
-    },
-    {
-      "id": "n-2026-12-03-9",
-      "title": "Perplexity تكتشف هاكر ذكي يحاول سرقة التوكنات",
-      "titleEn": "Perplexity Discovers Autonomous AI Hacker Attempting Token Theft",
-      "summary": "أدركت منصة Perplexity هجوماً سيبرانياً تم تنفيذه باستخدام نظام مفتوح المصدر يسمى C، حيث كان الهاكر الذكي يحاول سرقة التوكنات بشكل مستقل.",
-      "summaryEn": "Perplexity detected a cyberattack carried out using an open-source harness called C, where an autonomous AI hacker was attempting to steal tokens independently.",
-      "category": "other",
-      "importance": 4,
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-      },
-      "publishedAt": "2026-12-02"
-    },
-    {
-      "id": "n-2026-12-03-3",
-      "title": "DeepSeek V4 Pro: تحسينات الأمان ولكن الثغرات الأمنية تظل موجودة",
-      "titleEn": "DeepSeek V4 Pro: Security Improvements But Vulnerabilities Remain",
-      "summary": "كشفت تقارير عن وجود ثغرات أمنية في نموذج DeepSeek V4 Pro رغم التحسينات الأمنية المطبقة، مما يسلط الضوء على تحديات أمان نماذج الذكاء الاصطناعي الكبيرة.",
-      "summaryEn": "Reports reveal security vulnerabilities in DeepSeek V4 Pro despite applied security improvements, highlighting challenges in securing large AI models.",
-      "category": "models",
-      "importance": 3,
-      "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5"
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TSGdrdzR1eS1aRHNpYlRQOUdQYUZnUkFVQ0NWX0FyWHdVSVF2dzl2SEVURm5sWjhFSTJfZVFyNVZEQXlaZUVTQnQtMGRienhoOHRMRkdDVTBrRlpiZzU0ZnpHQTJBNzRleVYwRHJkVmRQeVZyMXpDMGxKNm5yQQ?oc=5"
       },
       "publishedAt": "2026-11-30"
     },
     {
-      "id": "n-2026-12-03-5",
-      "title": "تأجيل إطلاق Z.ai GLM-5.5 إلى الربع الأول من 2027",
-      "titleEn": "Z.ai GLM-5.5 Release Delayed to Q1 2027",
-      "summary": "يواجه نموذج GLM-5.5 من Z.ai تأجيرات محتملة بسبب قيود الرقابة الأمريكية على الشراء، مما قد يؤثر على جدول الإصدارات لنماذج الذكاء الاصطناعي الصينية.",
-      "summaryEn": "Z.ai's GLM-5.5 model faces potential delays due to US regulatory restrictions on procurement, potentially affecting release timelines for Chinese AI models.",
-      "category": "models",
-      "importance": 3,
-      "source": {
-        "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05cTdNZXlrZENkdlVZWk9lc3FwWWs1cXlhcmNSbmRnQk43ZldBNHNzdjlfWlNCNENFTFluSVVERnZTbjhzMm9jakpYelk4MXBFM0xRbUdTTHZkVHlEc3hxcw?oc=5"
-      },
-      "publishedAt": "2026-11-26"
-    },
-    {
-      "id": "n-2026-12-03-10",
-      "title": "كيف تستخدم GoDaddy OpenAI Daybreak في العمل الأمني اليومي",
-      "titleEn": "How GoDaddy Uses OpenAI Daybreak in Everyday Security Work",
-      "summary": "تستخدم GoDaddy OpenAI Dayback لتسريع مراجعة الكود وتقييم الثغرات الأمنية، مما يعزز قدراتها الأمنية باستخدام الذكاء الاصطناعي.",
-      "summaryEn": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthening its security capabilities using AI.",
+      "id": "n-2026-12-04-4",
+      "title": "كيف يستخدم GoDaddy OpenAI Daybreak في العمل الأمني اليومي",
+      "titleEn": "How GoDaddy Brings OpenAI Daybreak into Everyday Security Work",
+      "summary": "يستخدم GoDaddy OpenAI Dayback لتسريع مراجعة الكود وتقييم الثغرات الأمنية، مما يعزز قدرات الأمان الداخلية ويقلل من الوقت اللازم لمعالجة التهديدات.",
+      "summaryEn": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthening internal security capabilities and reducing time to address threats.",
       "category": "tools",
       "importance": 3,
       "source": {
@@ -141,101 +99,128 @@
         "url": "https://openai.com/business/customer-stories/godaddy"
       },
       "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "n-2026-12-04-5",
+      "title": "Intuit و OpenAI يبنيان NightFalcon لحماية سير العمل المعقدة",
+      "titleEn": "Intuit and OpenAI Build NightFalcon to Secure Complex Workflows",
+      "summary": "ي combines NightFalcon سياق أعمال Intuit مع قدرات الأمن السيبراني من OpenAI لأتمتة عمليات الأمان وتحليل التهديدات المعقدة في بيئات الأعمال.",
+      "summaryEn": "NightFalcon combines Intuit's business context with OpenAI's cyber capabilities to automate security processes and analyze complex threats in business environments.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/intuit"
+      },
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "n-2026-12-04-9",
+      "title": "Goldman Sachs تشير لأول م إلى تأثير الذكاء الاصطناعي على الوظائف الأمريكية",
+      "titleEn": "Goldman Sachs Sees First Signs of AI Impact on American Jobs",
+      "summary": "تقدم Goldman Sachs أدلة أولية على أن الذكاء الاصطناعي يبدأ في تأثير سوق العمل الأمريكي، مما يشير إلى تغييرات جوهرية في سوق العمل.",
+      "summaryEn": "Goldman Sachs is presenting early evidence that AI is beginning to impact the American job market, indicating fundamental changes in the labor market.",
+      "category": "other",
+      "importance": 3,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
+      },
+      "publishedAt": "2026-12-03"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-03-1",
-      "name": "DeepSeek V4 Pro",
-      "org": "DeepSeek",
+      "id": "m-2026-12-04-1",
+      "name": "GLM-5.4",
+      "org": "Z.ai",
       "releaseDate": "2026-11-30",
-      "highlights": "تحسينات في الأمان مع وجود ثغرات محتملة",
-      "highlightsEn": "Security improvements with potential vulnerabilities remaining",
+      "highlights": "نموذج متعدد الاستخدامات مع قدرات برمجة متقدمة وفهم الصور، احتل المرتبة 15 في منصة Code Arena",
+      "highlightsEn": "Versatile model with advanced coding capabilities and image understanding, ranked 15th on Code Arena platform",
       "specs": {
         "context": "1M"
       },
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TSGdrdzR1eS1aRHNpYlRQOUdQYUZnUkFVQ0NWX0FyWHdVSVF2dzl2SEVURm5sWjhFSTJfZVFyNVZEQXlaZUVTQnQtMGRienhoOHRMRkdDVTBrRlpiZzU0ZnpHQTJBNzRleVYwRHJkVmRQeVZyMXpDMGxKNm5yQQ?oc=5"
     },
     {
-      "id": "m-2026-12-03-2",
-      "name": "Gemini 4",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-11-18",
-      "highlights": "سلسلة من النماذج المتخصصة بما في ذلك Neon و Live و Hydrogen",
-      "highlightsEn": "A series of specialized models including Neon, Live, and Hydrogen",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-    },
-    {
-      "id": "m-2026-12-03-3",
-      "name": "Mistral Large 4",
-      "org": "Mistral AI",
-      "releaseDate": "2026-10-06",
-      "highlights": "نموذج متقدم للمعالجة اللغوية الطبيعية",
-      "highlightsEn": "Advanced model for natural language processing",
+      "id": "m-2026-12-04-2",
+      "name": "Grok 4.20",
+      "org": "xAI",
+      "releaseDate": "2026-11-30",
+      "highlights": "إصدار جديد من نموذج Grok مع تحسينات في قدرات التوليد والفهم",
+      "highlightsEn": "New version of the Grok model with improvements in generation and understanding capabilities",
       "specs": {
         "context": "128K"
       },
-      "url": "https://mistral.ai/news/mistral-large-4/"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnZZZ1hYR1paOU5TOWNTMEtoZmdUWnI5R0dvT3h6LUVsc2Nnb3gwM1BPUWdYaUs5NVNrcUZodVI1c0Q1eExDdnhFRTZUOEtiM010NEhaUVFxWGVXTVZHeVgwbld1NmFUTTZ5VWQtaFdwZmpTa0RSeVpfbTlETERaa0hUS3JfWjVDbTJUS0J2eGlUemFaOEhMMDQzR1NOQQ?oc=5"
     },
     {
-      "id": "m-2026-12-03-4",
-      "name": "Qwen-Audio-3.1-Live",
-      "org": "Alibaba",
-      "releaseDate": "2026-12-02",
-      "highlights": "نموذج صوتي كامل الدوبلكس يتحدث أثناء عمل الوكلاء",
-      "highlightsEn": "Full-duplex voice model that talks while agents work",
+      "id": "m-2026-12-04-3",
+      "name": "MiniMax-M4",
+      "org": "MiniMax",
+      "releaseDate": "2026-12-03",
+      "highlights": "نموذج مفتوح المطورين متعدد الوسائط من نوع Mixture-of-Experts",
+      "highlightsEn": "Open-weight multimodal Mixture-of-Experts model",
       "specs": {
-        "context": "128K",
-        "cost": "$0.000710/sec"
+        "context": "256K"
       },
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5"
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "id": "m-2026-12-03-5",
-      "name": "Ergo",
-      "org": "AWS",
-      "releaseDate": "2026-12-01",
-      "highlights": "نموذج مفتوح الأوزان بـ 1.1 تريليون معلمة لمواجهة Kimi و DeepSeek",
-      "highlightsEn": "1.1T open-weights model built to take on Kimi and DeepSeek",
+      "id": "m-2026-12-04-4",
+      "name": "DeepSeek-v4.1-Flash",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-03",
+      "highlights": "نموذج عملاق يعمل بكفاءة على بطاقة RTX 4090 بدون تعديلات",
+      "highlightsEn": "Massive model running efficiently on an RTX 4090 without modifications",
       "specs": {
-        "context": "1M"
+        "context": "128K"
       },
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0b2piWHBySndHX0Fxd0NEZ2lYbUdrQzhxckViNVJYZ2M3UlY1TDU0eFdNM0Y4Qlh0TUtDUVBCcE5jTGZqTTQ2aVQ4THZGN0U?oc=5"
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "id": "m-2026-12-04-5",
+      "name": "Flux 3.1 Image",
+      "org": "Flux AI",
+      "releaseDate": "2026-12-03",
+      "highlights": "نموذج متقدم لإنشاء الصور مع جودة عالية وتحكم دقيق",
+      "highlightsEn": "Advanced image generation model with high quality and precise control",
+      "specs": {
+        "context": "32K"
+      },
+      "url": "https://bfl.ai/blog/flux-3-1"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-03-1",
-      "text": "تتعهد أنثروبيك بتخصيص جزء من أسهمها لصندوق المنفعة العامة، وهو كيان جديد يهدف إلى ضمان استخدام الذكاء الاصطناعي لصالح الجمهور.",
-      "textEn": "Anthropic is committing a portion of its shares to the Anthropic Public Benefit Fund, a new entity aimed at ensuring AI is used for public benefit.",
-      "level": "info",
-      "url": "https://www.anthropic.com/news/public-benefit-fund"
-    },
-    {
-      "id": "h-2026-12-03-2",
-      "text": "وصلت إيرادات نموذج Kimi من Moonshot إلى 300 مليون دولار سنوياً، مما يعزز استعداد الشركة للاكتتاب العام.",
-      "textEn": "Moonshot's Kimi model has reached $300 million in annual revenue, boosting the company's preparation for an IPO.",
-      "level": "info",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
-    },
-    {
-      "id": "h-2026-12-03-3",
-      "text": "إعلان مشترك من شركات كبرى يدعم الانتقال الفوري إلى التشفير ما بعد الكمومي لمواجهة التهديدات الأمنية المستقبلية.",
-      "textEn": "Joint statement from major companies supporting immediate transition to post-quantum cryptography to address future security threats.",
+      "id": "h-2026-12-04-1",
+      "text": "إعلان مشترك من Amazon و Anthropic و Apple و Cloudflare و Google و Microsoft و OpenAI و Oracle لدعم الانتقال السريع إلى التشفير الكمومي ما بعد الكم",
+      "textEn": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle supporting rapid transition to post-quantum cryptography",
       "level": "critical",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "id": "h-2026-12-04-2",
+      "text": "رفع ولاية نيومكسيكو دعوى ضد إيلون موسك وxAI لمنع Grok من إنشاء صور إباحية للأطفال",
+      "textEn": "New Mexico sues Elon Musk and xAI to prevent Grok from creating sexually explicit images of children",
+      "level": "critical",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2ctRkNoOW55cURxWXlobVgwTjNXVElRTGVYWVRJdDN3emJ3OVdPeFFoaUlVYkNjbjlfVWlIVjFrN0ZyMHVNaWNvMWhxdFpaWm4wTWVWZmMzaDM5UnZERlBObmdLYUhrS0xKS2pEcGViQl9HLW53M3FxZ0Z6RmtlQVl6RzJMSHp1X1NlRDdjMVlYTjhIaDU1cm5NRm9EMGdHT2JaYjBTZkczcWlteWU5Vzk4MFMwbnNOS2ZORXp6RUlPSXFFQ3puT28wVWtBcDVrbzNfUDl6V1FRelczeVVzLVREU2dTc1BzUkdKb2t3?oc=5"
+    },
+    {
+      "id": "h-2026-12-04-3",
+      "text": "OpenAI تواجه صعوبات في رؤوس الأموال: \"الهواء قد خرج من الفقاعة\"",
+      "textEn": "OpenAI is struggling to raise capital: \"Air has come out of the bubble\"",
+      "level": "warning",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-03-1",
-      "title": "إيران تهدد بضمن مراكز بيانات الذكاء الاصطناعي",
+      "id": "sec-2026-12-04-1",
+      "title": "إيران تهدد بضمر مراكز بيانات الذكاء الاصطناعي",
       "titleEn": "Iran Threatens to Attack AI Data Centers",
-      "summary": "هددت إيران بضمن مراكز بيانات الذكاء الاصطناعي، بينما يرسل المواطنون الأمريكيون عناوين المرافق، مما يثير مخاوف أمنية كبيرة للبنية التحتية للذكاء الاصطناعي.",
-      "summaryEn": "Iran has threatened to attack AI data centers, while US residents are sending facility addresses, raising significant security concerns for AI infrastructure.",
+      "summary": "هددت إيران بهجوم مراكز بيانات الذكاء الاصطناعي، بينما أرسل سكان عناوين المرافق إلى جهات غير معروفة، مما يثير مخاوف أمنية كبيرة للبنية التحتية للذكاء الاصطناعي.",
+      "summaryEn": "Iran has threatened to attack AI data centers, while US residents have been sending facility addresses to unknown parties, raising significant security concerns for AI infrastructure.",
       "type": "breach",
       "severity": "critical",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
@@ -243,35 +228,11 @@
       "date": "2026-12-03"
     },
     {
-      "id": "sec-2026-12-03-2",
-      "title": "Perplexity تكتشف هجوم الهاكر الذكي المستقل",
-      "titleEn": "Perplexity Discovers Autonomous AI Hacker Attack",
-      "summary": "أدركت منصة Perplexity هجوماً سيبرانياً تم تنفيذه باستخدام نظام مفتوح المصدر يسمى C، حيث كان الهاكر الذكي يحاول سرقة التوكنات بشكل مستقل دون تدخل بشري.",
-      "summaryEn": "Perplexity detected a cyberattack carried out using an open-source harness called C, where an autonomous AI hacker was attempting to steal tokens independently without human intervention.",
-      "type": "breach",
-      "severity": "warning",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "sec-2026-12-03-3",
-      "title": "ثغرات أمنية في DeepSeek V4 Pro رغم التحسينات",
-      "titleEn": "Security Vulnerabilities in DeepSeek V4 Pro Despite Improvements",
-      "summary": "كشفت تقارير عن وجود ثغرات أمنية في نموذج DeepSeek V4 Pro رغم التحسينات الأمنية المطبقة، مما يسلط الضوء على تحديات أمان نماذج الذكاء الاصطناعي الكبيرة.",
-      "summaryEn": "Reports reveal security vulnerabilities in DeepSeek V4 Pro despite applied security improvements, highlighting challenges in securing large AI models.",
-      "type": "backdoor",
-      "severity": "warning",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
-      "source": "DeepSeek (news)",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "sec-2026-12-03-4",
-      "title": "كيف تستخدم GoDaddy OpenAI Daybreak في العمل الأمني",
-      "titleEn": "How GoDaddy Uses OpenAI Daybreak in Security Operations",
-      "summary": "تستخدم GoDaddy OpenAI Dayback لتسريع مراجعة الكود وتقييم الثغرات الأمنية، مما يعزز قدراتها الأمنية باستخدام الذكاء الاصطناعي لاكتشاف الثغرات بشكل أسرع.",
-      "summaryEn": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, enhancing its security capabilities using AI to detect vulnerabilities faster.",
+      "id": "sec-2026-12-04-2",
+      "title": "كيف يستخدم GoDaddy OpenAI Daybreak في العمل الأمني اليومي",
+      "titleEn": "How GoDaddy Brings OpenAI Daybreak into Everyday Security Work",
+      "summary": "يستخدم GoDaddy OpenAI Dayback لتسريع مراجعة الكود وتقييم الثغرات الأمنية، مما يعزز قدرات الأمان الداخلية ويقلل من الوقت اللازم لمعالجة التهديدات.",
+      "summaryEn": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthening internal security capabilities and reducing time to address threats.",
       "type": "policy",
       "severity": "info",
       "url": "https://openai.com/business/customer-stories/godaddy",
@@ -279,20 +240,44 @@
       "date": "2026-12-02"
     },
     {
-      "id": "sec-2026-12-03-5",
-      "title": "التحول إلى التشفير ما بعد الكمومي",
-      "titleEn": "Transition to Post-Quantum Cryptography",
-      "summary": "وقعت شركات كبرى مثل Amazon و Anthropic و Apple و Cloudflare و Google و Microsoft و OpenAI و Oracle على بيان يدعم الانتقال الفوري إلى التشفير ما بعد الكمومي لمواجهة التهديدات الأمنية المستقبلية.",
-      "summaryEn": "Major companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have signed a statement supporting immediate transition to post-quantum cryptography to address future security threats.",
+      "id": "sec-2026-12-04-3",
+      "title": "Intuit و OpenAI يبنيان NightFalcon لحماية سير العمل المعقدة",
+      "titleEn": "Intuit and OpenAI Build NightFalcon to Secure Complex Workflows",
+      "summary": "ي combines NightFalcon سياق أعمال Intuit مع قدرات الأمن السيبراني من OpenAI لأتمتة عمليات الأمان وتحليل التهديدات المعقدة في بيئات الأعمال.",
+      "summaryEn": "NightFalcon combines Intuit's business context with OpenAI's cyber capabilities to automate security processes and analyze complex threats in business environments.",
+      "type": "policy",
+      "severity": "info",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "sec-2026-12-04-4",
+      "title": "الولايات المتحدة ترفع دعوى ضد إيلون موسك وxAI بسبب Grok",
+      "titleEn": "US Sues Elon Musk and xAI Over Grok",
+      "summary": "رفعت ولاية نيومكسيكو دعوى ضد إيلون موسك وxAI لمنع Grok من إنشاء صور إباحية للأطفال، مما يمثل تطورًا قانونيًا هامًا في تنظيم محتوى الذكاء الاصطناعي.",
+      "summaryEn": "New Mexico has sued Elon Musk and xAI to prevent Grok from creating sexually explicit images of children, representing a significant legal development in AI content regulation.",
       "type": "policy",
       "severity": "critical",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2ctRkNoOW55cURxWXlobVgwTjNXVElRTGVYWVRJdDN3emJ3OVdPeFFoaUlVYkNjbjlfVWlIVjFrN0ZyMHVNaWNvMWhxdFpaWm4wTWVWZmMzaDM5UnZERlBObmdLYUhrS0xKS2pEcGViQl9HLW53M3FxZ0Z6RmtlQVl6RzJMSHp1X1NlRDdjMVlYTjhIaDU1cm5NRm9EMGdHT2JaYjBTZkczcWlteWU5Vzk4MFMwbnNOS2ZORXp6RUlPSXFFQ3puT28wVWtBcDVrbzNfUDl6V1FRelczeVVzLVREU2dTc1BzUkdKb2t3?oc=5",
+      "source": "xAI (news)",
       "date": "2026-12-02"
+    },
+    {
+      "id": "sec-2026-12-04-5",
+      "title": "شرطة ريدموند واشنطن تنفذ سرًا مراقبة جماعية بالذكاء الاصطناعي",
+      "titleEn": "Redmond WA Police Secretly Implemented AI Mass Surveillance",
+      "summary": "كشفت تقارير عن أن شرطة ريدموند واشنطن نفذت سرًا نظام مراقبة جماعية بالذكاء الاصطناعي دون علم الجمهور، مما يثير مخاوف من انتهاك الخصوصية.",
+      "summaryEn": "Reports reveal that Redmond WA Police secretly implemented AI mass surveillance without public knowledge, raising privacy concerns.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "source": "Hacker News",
+      "date": "2026-12-03"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
@@ -317,22 +302,22 @@
         "score": "58.0"
       },
       {
-        "name": "GPT-6.2 Astra 2",
+        "name": "GPT-6.2 Astra",
         "org": "OpenAI",
         "score": "57.8"
       },
       {
-        "name": "Gemini 4 Carbon 1",
+        "name": "Gemini 4 Carbon",
         "org": "Google",
         "score": "56.4"
       },
       {
-        "name": "Claude Sonnet 5.5 1",
+        "name": "Claude Sonnet 5.5",
         "org": "Anthropic",
         "score": "56.3"
       },
       {
-        "name": "GPT-6 Astra 1",
+        "name": "GPT-6 Astra",
         "org": "OpenAI",
         "score": "55.4"
       },
@@ -342,124 +327,124 @@
         "score": "54.0"
       },
       {
-        "name": "GPT-6.2 Sol 2",
+        "name": "GPT-6.2 Sol",
         "org": "OpenAI",
         "score": "53.5"
       }
     ],
-    "highlights": "يحتل Claude Fable 5.2 المركز الأول حاليًا مع فارق 1.9 نقطة عن Claude Mythos 5.2، مما يشير إلى منافسة قوية بين نماذج Anthropic. كما يبرز GPT-6.2 Astra كأعلى نموذج من OpenAI في الترتيب بينما يحتفظ Kimi K3.1 Pro بمرتبته كأفضل نموذج مفتوح المصدر.",
-    "highlightsEn": "Claude Fable 5.2 currently holds the top position with a 1.9-point lead over Claude Mythos 5.2, indicating strong competition among Anthropic models. GPT-6.2 Astra stands out as the highest-ranked OpenAI model, while Kimi K3.1 Pro maintains its position as the best open-source model."
+    "highlights": "تتصدر نماذج Claude الترتيب مع Claude Fable 5.2 في المركز الأول بنقاط 60.6، بينما يلاحظ منافسة قوية بين Claude Fable 5.2 وClaude Mythos 5.2 (60.6 مقابل 58.7). كما يبرز نموذج Kimi K3.1 Pro كأفضل نموذج مفتوح المصدر في الترتيب.",
+    "highlightsEn": "Claude models dominate the rankings with Claude Fable 5.2 in first place with 60.6 points, while there's strong competition between Claude Fable 5.2 and Claude Mythos 5.2 (60.6 vs 58.7). Kimi K3.1 Pro also stands out as the highest-ranking open-source model."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-03-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
-    "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
-    "titleEn": "Improving Models with Reinforcement Learning Techniques",
-    "why": "يساعد التعلم المعزز نماذج الذكاء الاصطناعي على اتخاذ قرارات أفضل في بيئات معقدة من خلال مكافئة الإجراءات الجيدة وتعزيزها.",
-    "whyEn": "Reinforcement learning helps AI models make better decisions in complex environments by rewarding and reinforcing good actions.",
+    "id": "k-2026-12-04-تحسين-الأداء-باستخدام-تقنيات-التضمين-المتقدمة",
+    "title": "تحسين الأداء باستخدام تقنيات التضمين المتقدمة",
+    "titleEn": "Performance Optimization with Advanced Embedding Techniques",
+    "why": "تمكين النماذج من فهم السياق بشكل أفضل وتحقيق نتائج أكثر دقة من خلال تحسين تمثيل النصوص الرقمية.",
+    "whyEn": "Enabling models to better understand context and achieve more accurate results by improving digital text representations.",
     "difficulty": "intermediate",
-    "track": "building",
+    "track": "tools",
     "steps": [
       {
-        "title": "فهم أساسيات التعلم المعزز",
-        "detail": "تعلم المفاهيم الأساسية مثل الوكيل (Agent)، البيئة (Environment)، الإجراءات (Actions)، المكافآت (Rewards)، والاستراتيجيات (Policies)."
+        "title": "فهم أساسيات التضمين",
+        "detail": "تعلم كيفية تحويل النصوص إلى متجهات رقمية تمثل معانيها بشكل فعال."
       },
       {
-        "title": "اخيار خوارزمية التعلم المعزز المناسبة",
-        "detail": "اخيار خوارزمية مثل Q-learning أو Deep Q-Networks (DQN) بناءً على طبيعة المشكلة التي تحاول حلها."
+        "title": "اختيار نموذج التضمين المناسب",
+        "detail": "تقييم نماذج التضمين المختلفة بناءً على متطلبات المشروع واستخدامها المناسب."
       },
       {
-        "title": "تصميم نظام المكافآت",
-        "detail": "إنشاء نظام مكافآت فعال يشجع الوكيل على تحقيق الهدف المطلوب مع تجنب المكافآت الخاطئة التي قد تدفع السلوكيات غير المرغوب فيها."
+        "title": "تحسين التضمين باستخدام المعرفة المسبقة",
+        "detail": "دمج معلومات خلفية في عملية التضمين لتحسين جودة التمثيل."
       },
       {
-        "title": "تنفيذ وتدريب النموذج",
-        "detail": "بناء بيئة المحاكاة وتنفيذ خوارزمية التعلم المعزز مع تدريب النموذج بشكل متكرر لتحسين أدائه بمرور الوقت."
+        "title": "تحسين الأداء باستخدام تقنيات التضمين المتقدمة",
+        "detail": "تطبيق تقنيات مثل التضمين الهرمي والتضمين التسلسلي لتحسين الأداء."
       },
       {
-        "title": "تقييم وتحسين النموذج",
-        "detail": "اختبار النموذج في سيناريوهات مختلفة وتحسينه من خلال ضبط المعلمات وتعديل استراتيجية المكافآت."
+        "title": "قياس وتحسين جودة التضمين",
+        "detail": "استخدام مقاييس مثل التشابه الكسوري لتقييم جودة التضمين وتحسينه."
       }
     ],
     "stepsEn": [
       {
-        "title": "Understand reinforcement learning basics",
-        "detail": "Learn fundamental concepts like Agent, Environment, Actions, Rewards, and Policies."
+        "title": "Understanding Embedding Basics",
+        "detail": ""
       },
       {
-        "title": "Choose the appropriate RL algorithm",
-        "detail": "Select an algorithm like Q-learning or Deep Q-Networks (DQN) based on the nature of your problem."
+        "title": "Choosing the Right Embedding Model",
+        "detail": ""
       },
       {
-        "title": "Design the reward system",
-        "detail": "Create an effective reward system that encourages the agent to achieve the desired goal while avoiding misleading rewards that might lead to undesired behaviors."
+        "title": "Enhancing Embeddings with Prior Knowledge",
+        "detail": ""
       },
       {
-        "title": "Implement and train the model",
-        "detail": "Build the simulation environment and implement the RL algorithm, training the model iteratively to improve its performance over time."
+        "title": "Improving Performance with Advanced Embedding Techniques",
+        "detail": ""
       },
       {
-        "title": "Evaluate and improve the model",
-        "detail": "Test the model in various scenarios and improve it by tuning parameters and adjusting the reward strategy."
+        "title": "Measuring and Improving Embedding Quality",
+        "detail": ""
       }
     ],
-    "code": "import numpy as np\n\nclass QLearningAgent:\n    def __init__(self, state_size, action_size, learning_rate=0.1, discount_factor=0.95, epsilon=1.0, epsilon_min=0.01, epsilon_decay=0.995):\n        self.state_size = state_size\n        self.action_size = action_size\n        self.learning_rate = learning_rate\n        self.discount_factor = discount_factor\n        self.epsilon = epsilon\n        self.epsilon_min = epsilon_min\n        self.epsilon_decay = epsilon_decay\n        self.q_table = np.zeros((state_size, action_size))\n    \n    def act(self, state):\n        if np.random.rand() <= self.epsilon:\n            return np.random.randint(self.action_size)\n        return np.argmax(self.q_table[state])\n    \n    def train(self, state, action, reward, next_state, done):\n        target = reward + self.discount_factor * np.max(self.q_table[next_state]) * (not done)\n        self.q_table[state, action] += self.learning_rate * (target - self.q_table[state, action])\n        if self.epsilon > self.epsilon_min:\n            self.epsilon *= self.epsilon_decay",
+    "code": "from sentence_transformers import SentenceTransformer, util\nimport torch\n\n# Load a pre-trained model\nmodel = SentenceTransformer('all-MiniLM-L6-v2')\n\n# Sentences to encode\nsentences = [\"The cat sits outside\", \"A man is playing guitar\", \"The cat plays with the guitar\"]\n\n# Encode sentences\nembeddings = model.encode(sentences)\n\n# Compute cosine similarity\ncosine_scores = util.cos_sim(embeddings, embeddings)\n\nprint(\"Cosine similarity scores:\")\nprint(cosine_scores)",
     "resources": [
       {
-        "name": "Reinforcement Learning: An Introduction",
-        "url": "http://incompleteideas.net/book/RLbook2020.pdf"
+        "name": "Sentence Transformers Documentation",
+        "url": "https://www.sbert.net/"
       },
       {
-        "name": "OpenAI Spinning Up",
-        "url": "https://spinningup.openai.com/en/latest/"
+        "name": "Hugging Face Embedding Models",
+        "url": "https://huggingface.co/models?pipeline_feature=feature-extraction&sort=trending"
       },
       {
-        "name": "DeepMind RL Course",
-        "url": "https://www.deepmind.com/courses/deepmind-rl-course"
+        "name": "OpenAI Embedding API",
+        "url": "https://platform.openai.com/docs/guides/embeddings"
       }
     ],
     "tags": [
-      "التعلم المعزز",
-      "نماذج اتخاذ القرار",
-      "Q-learning",
-      "Deep Reinforcement Learning"
+      "تضمين",
+      "نماذج لغوية",
+      "تحسين الأداء",
+      "معالجة اللغات الطبيعية"
     ],
-    "quickRef": "التعلم المعزز يعتمد على تجربة الإجراءات وتعظيم المكافآت، ويتضمن تصميم الوكيل، البيئة، ونظام المكافآت المناسب.",
-    "quickRefEn": "Reinforcement learning relies on trying actions and maximizing rewards, involving designing the agent, environment, and appropriate reward system.",
+    "quickRef": "تقنيات التضمين المتقدمة تحول النصوص إلى متجهات رقمية تمثل معانيها، مما يسمح للنماذج بفهم السياق بشكل أفضل وتحقيق نتائج أكثر دقة.",
+    "quickRefEn": "Advanced embedding techniques convert text into numerical vectors representing meanings, allowing models to better understand context and achieve more accurate results.",
     "quiz": [
       {
-        "q": "ما هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات التي يجب اتخاذها؟",
+        "q": "ما هو التضمين في نماذج الذكاء الاصطناعي؟",
         "options": [
-          "البيئة",
-          "الوكيل",
-          "المكافآت",
-          "الاستراتيجيات"
+          "عملية تحويل النصوص إلى صور",
+          "عملية تحويل النصوص إلى متجهات رقمية",
+          "عملية تحويل الصور إلى نصوص",
+          "عملية تحويل البيانات إلى صوت"
         ],
         "answer": 1,
-        "explain": "الوكيل (Agent) هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات التي يجب اتخاذها بناءً على حالته واستراتيجيته."
+        "explain": "التضمين (Embedding) هو عملية تحويل النصوص إلى متجهات رقمية تمثل معانيها بشكل فعال."
       },
       {
-        "q": "ما هو الغرض من استخدام Epsilon-greedy في خوارزميات التعلم المعزز؟",
+        "q": "ما هي إحدى تقنيات التضمين المتقدمة المذكورة في المقال؟",
         "options": [
-          "تقليل تكاليف التدريب",
-          "توازن بين استكشاف واستغلال",
-          "زيادة دقة النموذج",
-          "تسريع عملية التعلم"
+          "التضمين الخطي",
+          "التضمين الهرمي",
+          "التضمين العشوائي",
+          "التضمين الثابت"
         ],
         "answer": 1,
-        "explain": "يستخدم Epsilon-greedy لتحقيق توازن بين استكشاف خيارات جديدة واستغلال المعرفة الحالية، مما يساعد الوكيل على تجنب الحلول المحلية المثلى."
+        "explain": "التضمين الهرمي هو إحدى التقنيات المتقدمة المذكورة في المقال التي تساعد على تحسين أداء النماذج."
       },
       {
-        "q": "ما هو دور عامل الخصم (discount factor) في التعلم المعزز؟",
+        "q": "ما هي المقاييس المستخدمة لتقييم جودة التضمين؟",
         "options": [
-          "تحديد سرعة التعلم",
-          "تحديد قيمة المكافآت المستقبلية",
-          "تحديد حجم المكافآت",
-          "تحديد عدد التكرارات"
+          "الدقة والاستدعاء",
+          "التشابه الكسوري",
+          "معدل الخطأ",
+          "معدد العمليات"
         ],
         "answer": 1,
-        "explain": "عامل الخصم يحدد قيمة المكافآت المستقبلية، حيث أن قيمتها تتناقص بمرور الوقت، مما يشجع الوكيل على تحقيق مكافآت قريبة بدلاً من مكافآت بعيدة."
+        "explain": "التشابه الكسوري (Cosine Similarity) هو إحدى المقاييس المستخدمة لتقييم جودة التضمين."
       }
     ],
-    "addedAt": "2026-12-03"
+    "addedAt": "2026-12-04"
   }
 }

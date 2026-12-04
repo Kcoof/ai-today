@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-04-تحسين-الأداء-باستخدام-تقنيات-التضمين-المتقدمة",
+      "title": "تحسين الأداء باستخدام تقنيات التضمين المتقدمة",
+      "titleEn": "Performance Optimization with Advanced Embedding Techniques",
+      "why": "تمكين النماذج من فهم السياق بشكل أفضل وتحقيق نتائج أكثر دقة من خلال تحسين تمثيل النصوص الرقمية.",
+      "whyEn": "Enabling models to better understand context and achieve more accurate results by improving digital text representations.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "فهم أساسيات التضمين",
+          "detail": "تعلم كيفية تحويل النصوص إلى متجهات رقمية تمثل معانيها بشكل فعال."
+        },
+        {
+          "title": "اختيار نموذج التضمين المناسب",
+          "detail": "تقييم نماذج التضمين المختلفة بناءً على متطلبات المشروع واستخدامها المناسب."
+        },
+        {
+          "title": "تحسين التضمين باستخدام المعرفة المسبقة",
+          "detail": "دمج معلومات خلفية في عملية التضمين لتحسين جودة التمثيل."
+        },
+        {
+          "title": "تحسين الأداء باستخدام تقنيات التضمين المتقدمة",
+          "detail": "تطبيق تقنيات مثل التضمين الهرمي والتضمين التسلسلي لتحسين الأداء."
+        },
+        {
+          "title": "قياس وتحسين جودة التضمين",
+          "detail": "استخدام مقاييس مثل التشابه الكسوري لتقييم جودة التضمين وتحسينه."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understanding Embedding Basics",
+          "detail": ""
+        },
+        {
+          "title": "Choosing the Right Embedding Model",
+          "detail": ""
+        },
+        {
+          "title": "Enhancing Embeddings with Prior Knowledge",
+          "detail": ""
+        },
+        {
+          "title": "Improving Performance with Advanced Embedding Techniques",
+          "detail": ""
+        },
+        {
+          "title": "Measuring and Improving Embedding Quality",
+          "detail": ""
+        }
+      ],
+      "code": "from sentence_transformers import SentenceTransformer, util\nimport torch\n\n# Load a pre-trained model\nmodel = SentenceTransformer('all-MiniLM-L6-v2')\n\n# Sentences to encode\nsentences = [\"The cat sits outside\", \"A man is playing guitar\", \"The cat plays with the guitar\"]\n\n# Encode sentences\nembeddings = model.encode(sentences)\n\n# Compute cosine similarity\ncosine_scores = util.cos_sim(embeddings, embeddings)\n\nprint(\"Cosine similarity scores:\")\nprint(cosine_scores)",
+      "resources": [
+        {
+          "name": "Sentence Transformers Documentation",
+          "url": "https://www.sbert.net/"
+        },
+        {
+          "name": "Hugging Face Embedding Models",
+          "url": "https://huggingface.co/models?pipeline_feature=feature-extraction&sort=trending"
+        },
+        {
+          "name": "OpenAI Embedding API",
+          "url": "https://platform.openai.com/docs/guides/embeddings"
+        }
+      ],
+      "tags": [
+        "تضمين",
+        "نماذج لغوية",
+        "تحسين الأداء",
+        "معالجة اللغات الطبيعية"
+      ],
+      "quickRef": "تقنيات التضمين المتقدمة تحول النصوص إلى متجهات رقمية تمثل معانيها، مما يسمح للنماذج بفهم السياق بشكل أفضل وتحقيق نتائج أكثر دقة.",
+      "quickRefEn": "Advanced embedding techniques convert text into numerical vectors representing meanings, allowing models to better understand context and achieve more accurate results.",
+      "quiz": [
+        {
+          "q": "ما هو التضمين في نماذج الذكاء الاصطناعي؟",
+          "options": [
+            "عملية تحويل النصوص إلى صور",
+            "عملية تحويل النصوص إلى متجهات رقمية",
+            "عملية تحويل الصور إلى نصوص",
+            "عملية تحويل البيانات إلى صوت"
+          ],
+          "answer": 1,
+          "explain": "التضمين (Embedding) هو عملية تحويل النصوص إلى متجهات رقمية تمثل معانيها بشكل فعال."
+        },
+        {
+          "q": "ما هي إحدى تقنيات التضمين المتقدمة المذكورة في المقال؟",
+          "options": [
+            "التضمين الخطي",
+            "التضمين الهرمي",
+            "التضمين العشوائي",
+            "التضمين الثابت"
+          ],
+          "answer": 1,
+          "explain": "التضمين الهرمي هو إحدى التقنيات المتقدمة المذكورة في المقال التي تساعد على تحسين أداء النماذج."
+        },
+        {
+          "q": "ما هي المقاييس المستخدمة لتقييم جودة التضمين؟",
+          "options": [
+            "الدقة والاستدعاء",
+            "التشابه الكسوري",
+            "معدل الخطأ",
+            "معدد العمليات"
+          ],
+          "answer": 1,
+          "explain": "التشابه الكسوري (Cosine Similarity) هو إحدى المقاييس المستخدمة لتقييم جودة التضمين."
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "k-2026-12-03-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
       "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
       "titleEn": "Improving Models with Reinforcement Learning Techniques",
