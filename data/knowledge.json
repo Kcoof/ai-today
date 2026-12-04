@@ -1,6 +1,114 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-04-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
+      "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
+      "titleEn": "Writing Effective AI Model Prompts",
+      "why": "الأوامر الفعالة تضمن نتائج دقيقة ومفيدة من نماذج الذكاء الاصطناعي، وتحسن الكفاءة، وتقلل الحاجة لتعديلات متكررة، مما يوفر الوقت والموارد.",
+      "whyEn": "Effective prompts ensure accurate and useful results from AI models, improve efficiency, and reduce the need for repetitive modifications, saving time and resources.",
+      "difficulty": "beginner",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "تحديد الهدف بوضوح",
+          "detail": "حدد بوضوح ما تريد تحقيقه من الأمر. هل تريد معلومات، تحليل، إبداع، حل مشكلة؟ كلما كان الهدف أكثر تحديدًا، كانت النتيجة أفضل."
+        },
+        {
+          "title": "توفير السياق الكافي",
+          "detail": "قدم معلومات كافية عن الموضوع، الجمهور المستهدف، والتنسيق المطلوب. السياق الجيد يساعد النموذج على فهم ما تطلبه بدقة."
+        },
+        {
+          "title": "تحديد الهيكل والتنسيق",
+          "detail": "اطلب من النموذج استخدام هيكل معين مثل قوائم، نقاط، أو فقرات. التنسيق المنظم يجعل النتائج أسهل في القراءة والاستخدام."
+        },
+        {
+          "title": "تحديد النبرة والأسلوب",
+          "detail": "حدد النبرة التي تريدها (رسمية، ودية، إبداعية، إلخ) والأسلوب الكتابي المفضل. هذا يضمن أن النتائج تتوافق مع توقعاتك."
+        },
+        {
+          "title": "طلب التوضيح عند الحاجة",
+          "detail": "إذا كانت النتيجة غير واضحة أو غير كاملة، اطلب توضيحًا أو إضافة معلومات. النماذج يمكنها تحسين الإجابات بناءً على ملاحظاتك."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Clearly Define Your Goal",
+          "detail": "Clearly specify what you want to achieve with the prompt. Do you want information, analysis, creativity, problem-solving? The more specific the goal, the better the result."
+        },
+        {
+          "title": "Provide Sufficient Context",
+          "detail": "Give enough information about the topic, target audience, and desired format. Good context helps the model understand what you're asking for accurately."
+        },
+        {
+          "title": "Specify Structure and Format",
+          "detail": "Ask the model to use a specific structure like lists, bullet points, or paragraphs. Organized formatting makes results easier to read and use."
+        },
+        {
+          "title": "Define Tone and Style",
+          "detail": "Specify the tone you want (formal, friendly, creative, etc.) and the preferred writing style. This ensures results align with your expectations."
+        },
+        {
+          "title": "Request Clarification When Needed",
+          "detail": "If the result is unclear or incomplete, ask for clarification or additional information. Models can improve responses based on your feedback."
+        }
+      ],
+      "code": "",
+      "resources": [
+        {
+          "name": "Prompt Engineering Guide",
+          "url": "https://www.promptingguide.ai/"
+        },
+        {
+          "name": "Anthropic Prompt Library",
+          "url": "https://github.com/anthropics/prompt-library"
+        }
+      ],
+      "tags": [
+        "كتابة أوامر",
+        "ذكاء اصطناعي",
+        "تقنيات",
+        "كفاءة"
+      ],
+      "quickRef": "أمر فعال = هدف واضح + سياق كافي + هيكل محدد + نبرة مناسبة + توضيح عند الحاجة",
+      "quickRefEn": "Effective prompt = clear goal + sufficient context + specified structure + appropriate tone + clarification when needed",
+      "quiz": [
+        {
+          "q": "ما هو العامل الأهم في كتابة أمر فعال لنموذج الذكاء الاصطناعي؟",
+          "options": [
+            "الطول الطويل للأمر",
+            "الوضوح والتحديد في الهدف",
+            "استخدام لغة معقدة",
+            "تضمين كلمات مفتاحية عشوائية"
+          ],
+          "answer": 1,
+          "explain": "الوضوح والتحديد في الهدف هو العامل الأهم لأنه يسمح للنموذج بفهم ما تطلبه بدقة، مما يؤدي إلى نتائج أكثر صلة وفعالية."
+        },
+        {
+          "q": "كيف يمكن تحسين النتائج عندما لا تكون إجابة النموذج مرضية؟",
+          "options": [
+            "تغيير النموذج بالكامل",
+            "طلب توضيح أو إضافة معلومات",
+            "تقليل طول الأمر",
+            "استخدام لغة مختلفة فقط"
+          ],
+          "answer": 1,
+          "explain": "طلب توضيح أو إضافة معلومات هو الاستراتيجية الأفضل لأنها تسمح للنموذج تحسين إجابته بناءً على ملاحظاتك المحددة."
+        },
+        {
+          "q": "ما هو دور السياق في كتابة أوامر الذكاء الاصطناعي؟",
+          "options": [
+            "جعل الأمر أطول فقط",
+            "تقليل دقة النتائج",
+            "مساعدة النموذج على فهم الطلب بشكل أفضل",
+            "زيادة تعقيد النموذج"
+          ],
+          "answer": 2,
+          "explain": "السياق يساعد النموذج على فهم الطلب بشكل أفضل من خلال توفير معلومات عن الموضوع، الجمهور المستهدف، والتنسيق المطلوب."
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "k-2026-12-04-تحسين-الأداء-باستخدام-تقنيات-التضمين-المتقدمة",
       "title": "تحسين الأداء باستخدام تقنيات التضمين المتقدمة",
       "titleEn": "Performance Optimization with Advanced Embedding Techniques",
