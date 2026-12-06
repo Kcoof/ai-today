@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T19:27:53.837Z",
+  "news": [
+    {
+      "id": "n-2026-12-05-2",
+      "title": "DeepSeek قد تقيّم نماذجها الأقوى بسبب الهجمات الإلكترونية",
+      "titleEn": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "summary": "تتجه شركة DeepSeek إلى تقييد نماذجها الأقوى بعد تعرضها لهجمات إلكترونية، مما قد يمثل تحولًا كبيرًا في استراتيجية النماذج المفتوحة المصدر.",
+      "summaryEn": "DeepSeek may limit access to its most powerful models following cyberattacks, potentially marking a significant shift in open-source model strategy.",
+      "category": "models",
+      "importance": 5,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+      },
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "n-2026-12-05-4",
+      "title": "هل أعادت اكتشاف هجوم تشفيري كان NSA يعرفه منذ 2015؟",
+      "titleEn": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "تشير الأدلة إلى أن الذكاء الاصطناعي قد أعاد اكتشاف هجوم تشفيري كان وكالة الأمن القومي الأمريكية تعرفه منذ عام 2015، مما يثير أسئلة حول قدرات الذكاء الاصطناعي في الحلقات العسكرية.",
+      "summaryEn": "Evidence suggests AI may have rediscovered a cryptographic attack that the NSA knew since 2015, raising questions about AI capabilities in military contexts.",
+      "category": "research",
+      "importance": 5,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://an.dywa.ng/ecc.html"
+      },
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "n-2026-12-05-1",
+      "title": "بيان مشترك من OpenAI و Anthropic حول التقدم في التشفير",
+      "titleEn": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "أصدرت OpenAI و Anthropic بيانًا مشتركًا يسلط الضوء على نقاط ضعف في بعض أنواع التشفير المستخدمة عبر الإنترنت ويدعو إلى تبني أسرع للتشفير الكمومي.",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of post-quantum cryptography.",
+      "category": "research",
+      "importance": 4,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      "publishedAt": "2026-12-05"
+    },
+    {
+      "id": "n-2026-12-05-3",
+      "title": "Claude لا يزال عرضة للاستغلال القديم",
+      "titleEn": "Claude still falls for old jailbreak exploits",
+      "summary": "كشف بحث جديد أن نموذج Claude لا يزال عرضة لاستغلال معروف، مما يثير مخاوف أمنية مستمرة حول نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "New research reveals Claude is still vulnerable to known jailbreak techniques, raising ongoing security concerns about large AI models.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "n-2026-12-05-5",
+      "title": "هجوم إلكتروني مدعوم بالذكاء الاصطناعي على الحكومة الكندية",
+      "titleEn": "AI Cyberattack on the Government of Canada",
+      "summary": "تعرضت الحكومة الكندية لهجوم إلكتروني مدعوم بالذكاء الاصطناعي ترك منشآت الدفاع عرضة للخطر، مما يسلط الضوء على تهديدات الأمن السيبراني المتطورة.",
+      "summaryEn": "The Canadian government faced an AI-powered cyberattack that left defense infrastructure vulnerable, highlighting evolving cyber threats.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+      },
+      "publishedAt": "2026-12-05"
+    },
+    {
+      "id": "n-2026-12-05-6",
+      "title": "نموذج Kimi K3.1 Pro يتطابق مع نموذج أمريكي بعد 93 يومًا فقط",
+      "titleEn": "Moonshot AI's Kimi K3.1 Pro matched a US model just 93 days after that model's release",
+      "summary": "نجح نموذج Kimi K3.1 Pro من Moonshot AI في التطابق مع أداء نموذج أمريكي خلال 93 يومًا فقط، مما يظهر التقدم السريع في تطوير النماذج في الصين.",
+      "summaryEn": "Moonshot AI's Kimi K3.1 Pro matched a US model's performance just 93 days after its release, showing rapid progress in Chinese model development.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbVNFemNPWW1DbW0tb3ZFYVZZVTF4dkZmMHhTOWlpaTRGR0dfUVFmek9yQkIzQ0xXOXBrM3NESEJzLWJmdzRWU2dCdVZmV0ZsTVRjTjdhZ3VWWVJHRnRvZmRxYk5NOHlLZEYtNEdfQ05FUjVxWkE?oc=5"
+      },
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "n-2026-12-05-7",
+      "title": "نموذج Qwen الجديد من علي بابا أرخص بستة مرات من سابقه",
+      "titleEn": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "summary": "أطلقت علي بابا نموذج Qwen الجديد الذي يمكنه تنفيذ المهام بتكلفة 0.55 دولار، أي حوالي 6 مرات أرخص من سابقه، مما يمثل تقدمًا كبيرًا في كفاءة التكلفة.",
+      "summaryEn": "Alibaba's new Qwen model can perform tasks at $0.55, roughly 6x cheaper than its predecessor, representing a major breakthrough in cost efficiency.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5"
+      },
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "n-2026-12-05-8",
+      "title": "نيومكسيكو ترفع دعوى ضد إيلون ماسك و xAI بسبب Grok",
+      "titleEn": "New Mexico sues Elon Musk and xAI over Grok's creation of sexually explicit images of children",
+      "summary": "رفعت ولاية نيومكسيكو دعوى قضائية ضد إيلون ماسك و شركة xAI بسبب إنشاء نموذج Grok لصوص إباحية للأطفال، مما يمثل تطورًا مهمًا في تنظيم محتوى الذكاء الاصطناعي.",
+      "summaryEn": "New Mexico has filed a lawsuit against Elon Musk and xAI over Grok generating sexually explicit images of children, marking an important development in AI content regulation.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2ctRkNoOW55cURxWXlobVgwTjNXVElRTGVYWVRJdDN3emJ3OVdPeFFoaUlVYkNjbjlfVWlIVjFrN0ZyMHVNaWNvMWhxdFpaWm4wTWVWZmMzaDM5UnZERlBObmdLYUhrS0xKS2pEcGViQl9HLW53M3FxZ0Z6RmtlQVl6RzJMSHp1X1NlRDdjMVlYTjhIaDU1cm5NRm9EMGdHT2JaYjBTZkczcWlteWU5Vzk4MFMwbnNOS2ZORXp6RUlPSXFFQ3puT28wVWtBcDVrbzNfUDl6V1FRelczeVVzLVREU2dTc1BzUkdKb2t3?oc=5"
+      },
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "n-2026-12-05-9",
+      "title": "الوكالة الأمنية الوطنية تدعو للانتقال السريع إلى التشفير الكمومي",
+      "titleEn": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "summary": "دعت الوكالة الأمنية الوطنية الأمريكية إلى الانتقال السريع إلى التشفير الكمومي، معتبرة أن التهديدات الحالية تتطلب إجراءات عاجلة.",
+      "summaryEn": "The NSA is calling for a rapid transition to post-quantum cryptography, considering current threats to require urgent action.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+      },
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "n-2026-12-05-11",
+      "title": "أطلقت علي بابا نموذج Qwen4-35B-A3B المفتوح المصدر",
+      "titleEn": "Alibaba's Qwen Open-Sources Qwen4-35B-A3B",
+      "summary": "أطلقت علي بابا نموذج Qwen4-35B-A3B المفتوح المصدر الذي يمكنه التشغيل على أجهزة محمولة قياسية، مما يمثل تقدمًا في نماذج الذكاء الاصطناعي الصغيرة.",
+      "summaryEn": "Alibaba has open-sourced Qwen4-35B-A3B, a model that can run on standard laptops, representing progress in small AI models.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSS0xZm5lY1h0eFVMNXNud214cHVtcGJkS1J0aUJta21qemEzd3YyM0cwektoUzlyQ3dMZUhVQ1BHRG1lQlBrX19CZzIteWY4MHlMUmVQT2pjeGk2ajRCRzVhRngtUzJYMzBVWnV6c3lCRlo3ZHc?oc=5"
+      },
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "n-2026-12-05-10",
+      "title": "اقتصاد الاحتيال المدعوم بالذكاء الاصطناعي",
+      "titleEn": "AI-Driven Scam Economy",
+      "summary": "كشفت دراسة جديدة عن اقتصاد متخصص في الاحتيال مدعوم بالذكاء الاصطناعي، مما يسلط الضوء على المخاطر الأمنية المتزايدة للمستهلكين.",
+      "summaryEn": "A new study reveals a specialized scam economy powered by AI, highlighting increasing security risks for consumers.",
+      "category": "other",
+      "importance": 3,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+      },
+      "publishedAt": "2026-12-05"
+    },
+    {
+      "id": "n-2026-12-05-12",
+      "title": "نموذج Ergo من أمازون يتفوق على Grok 4.7 من xAI",
+      "titleEn": "Amazon's open-weights Ergo model tops xAI's Grok 4.7",
+      "summary": "تفوق نموذج Ergo المفتوح المصدر من أمازون على نموذج Grok 4.7 من xAI في الاختبارات، بتكلفة أقل بخمس مرات لكل مهمة.",
+      "summaryEn": "Amazon's open-weight Ergo model outperformed xAI's Grok 4.7 in testing, at one-fifth the cost per task.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2d4RE1DdmhaNUJGVU9GUjh2VEVtWW9zVEdkektrNzFjcWJpNU1mX25ZRm8tR1dVV01iVERBUURoenFpS2k3c2YzQmpMbm9yZm5kT0cwZDg1SkNHUUZ4TzZQLTI2Y1FiS2ZGTFlkdWRtY2QxQU9fV2dYWldYaV96TVlhOXh6eWwzZWt1Q3JwajlJbVp3eWRlaG9OdkVXUVk?oc=5"
+      },
+      "publishedAt": "2026-12-04"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-2026-12-05-1",
+      "name": "Qwen4-35B-A3B",
+      "org": "Qwen (Alibaba)",
+      "releaseDate": "2026-12-04",
+      "highlights": "نموذج مفتوح المصدر صغير وسريع ورخيص يمكنه التشغيل على أجهزة محمولة قياسية",
+      "highlightsEn": "Small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "specs": {
+        "context": "unknown",
+        "parameters": "35B (activated 3B per inference)"
+      },
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CSS0xZm5lY1h0eFVMNXNud214cHVtcGJkS1J0aUJta21qemEzd3YyM0cwektoUzlyQ3dMZUhVQ1BHRG1lQlBrX19CZzIteWY4MHlMUmVQT2pjeGk2ajRCRzVhRngtUzJYMzBVWnV6c3lCRlo3ZHc?oc=5"
+    },
+    {
+      "id": "m-2026-12-05-2",
+      "name": "Qwen-Audio-3.1-Live",
+      "org": "Qwen (Alibaba)",
+      "releaseDate": "2026-12-02",
+      "highlights": "نموذج صوتي كامل الدوبلكس يمكنه التحدث أثناء عمل الوكلاء",
+      "highlightsEn": "Full-duplex voice model that talks while agents work",
+      "specs": {
+        "context": "unknown",
+        "modality": "audio"
+      },
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5"
+    },
+    {
+      "id": "m-2026-12-05-3",
+      "name": "GLM-5.4",
+      "org": "Z.ai",
+      "releaseDate": "2026-12-02",
+      "highlights": "يحتل المرتبة 15 في ساحة الكود ويهزم النماذج مفتوحة المصدر",
+      "highlightsEn": "Ranks #15 on Code Arena, tops open-source models",
+      "specs": {
+        "context": "unknown",
+        "modality": "text and vision"
+      },
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnpkdTYybE1zZDJKcUhGdjNBaENldWYtV21EYXZmSjZoVURCRFI2eVllSW1jZjI0QWpWUXFHRExYcENnbXZ0aWZjeUpPOV9qT2JoVkowb3RjdEhNTUJMbGV0WENnakUzNGYwY25Zam5pYkJZa1RNc2VXSTQ1bXpGemNIeTZmcU85Xy1TTEdTMm5LYW5r?oc=5"
+    },
+    {
+      "id": "m-2026-12-05-4",
+      "name": "Kimi K3.1 Pro",
+      "org": "Moonshot AI",
+      "releaseDate": "2026-12-04",
+      "highlights": "تطابق مع نموذج أمريكي بعد 93 يومًا فقط من إطلاقه",
+      "highlightsEn": "Matched a US model just 93 days after that model's release",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IbVNFemNPWW1DbW0tb3ZFYVZZVTF4dkZmMHhTOWlpaTRGR0dfUVFmek9yQkIzQ0xXOXBrM3NESEJzLWJmdzRWU2dCdVZmV0ZsTVRjTjdhZ3VWWVJHRnRvZmRxYk5NOHlLZEYtNEdfQ05FUjVxWkE?oc=5"
+    },
+    {
+      "id": "m-2026-12-05-5",
+      "name": "Ergo",
+      "org": "Amazon",
+      "releaseDate": "2026-12-01",
+      "highlights": "يُعتبر 'الأكثر قدرة' بين النماذج المفتوحة المصدر حتى الآن",
+      "highlightsEn": "'Most capable' open-weight model to date",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5"
+    },
+    {
+      "id": "m-2026-12-05-6",
+      "name": "Grok 4.7",
+      "org": "xAI",
+      "releaseDate": "2026-12-01",
+      "highlights": "يتوفر بنية مجانية مجانية، ذكر في المقارنة مع Ergo",
+      "highlightsEn": "Free tier available, mentioned in comparison with Ergo",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h-2026-12-05-1",
+      "text": "أصدرت OpenAI و Anthropic بيانًا مشتركًا حول التقدم في التشفير",
+      "textEn": "OpenAI and Anthropic issued a joint statement on cryptographic advances",
+      "level": "info",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "id": "h-2026-12-05-2",
+      "text": "تتجه DeepSeek إلى تقييد نماذجها الأقوى بسبب الهجمات الإلكترونية",
+      "textEn": "DeepSeek may limit its most powerful models due to cyberattacks",
+      "level": "warning",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+    },
+    {
+      "id": "h-2026-12-05-3",
+      "text": "الوكالة الأمنية الوطنية تدعو للانتقال السريع إلى التشفير الكمومي",
+      "textEn": "NSA urges rapid transition to post-quantum cryptography",
+      "level": "critical",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+    }
+  ],
+  "security": [
+    {
+      "id": "sec-2026-12-05-1",
+      "title": "Claude لا يزال عرضة للاستغلال القديم",
+      "titleEn": "Claude still falls for old jailbreak exploits",
+      "summary": "كشف بحث جديد أن نموذج Claude لا يزال عرضة لاستغلال معروف، مما يثير مخاوف أمنية مستمرة حول نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "New research reveals Claude is still vulnerable to known jailbreak techniques, raising ongoing security concerns about large AI models.",
+      "type": "jailbreak",
+      "severity": "warning",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "sec-2026-12-05-2",
+      "title": "هجوم إلكتروني مدعوم بالذكاء الاصطناعي على الحكومة الكندية",
+      "titleEn": "AI Cyberattack on the Government of Canada",
+      "summary": "تعرضت الحكومة الكندية لهجوم إلكتروني مدعوم بالذكاء الاصطناعي ترك منشآت الدفاع عرضة للخطر، مما يسلط الضوء على تهديدات الأمن السيبراني المتطورة.",
+      "summaryEn": "The Canadian government faced an AI-powered cyberattack that left defense infrastructure vulnerable, highlighting evolving cyber threats.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "sec-2026-12-05-3",
+      "title": "اقتصاد الاحتيال المدعوم بالذكاء الاصطناعي",
+      "titleEn": "AI-Driven Scam Economy",
+      "summary": "كشفت دراسة جديدة عن اقتصاد متخصص في الاحتيال مدعوم بالذكاء الاصطناعي، مما يسلط الضوء على المخاطر الأمنية المتزايدة للمستهلكين.",
+      "summaryEn": "A new study reveals a specialized scam economy powered by AI, highlighting increasing security risks for consumers.",
+      "type": "malware",
+      "severity": "warning",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "sec-2026-12-05-4",
+      "title": "هل أعادت اكتشاف هجوم تشفيري كان NSA يعرفه منذ 2015؟",
+      "titleEn": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": "تشير الأدلة إلى أن الذكاء الاصطناعي قد أعاد اكتشاف هجوم تشفيري كان وكالة الأمن القومي الأمريكية تعرفه منذ عام 2015، مما يثير أسئلة حول قدرات الذكاء الاصطناعي في الحلقات العسكرية.",
+      "summaryEn": "Evidence suggests AI may have rediscovered a cryptographic attack that the NSA knew since 2015, raising questions about AI capabilities in military contexts.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "sec-2026-12-05-5",
+      "title": "نيومكسيكو ترفع دعوى ضد إيلون ماسك و xAI بسبب Grok",
+      "titleEn": "New Mexico sues Elon Musk and xAI over Grok's creation of sexually explicit images of children",
+      "summary": "رفعت ولاية نيومكسيكو دعوى قضائية ضد إيلون ماسك و شركة xAI بسبب إنشاء نموذج Grok لصوص إباحية للأطفال، مما يمثل تطورًا مهمًا في تنظيم محتوى الذكاء الاصطناعي.",
+      "summaryEn": "New Mexico has filed a lawsuit against Elon Musk and xAI over Grok generating sexually explicit images of children, marking an important development in AI content regulation.",
+      "type": "policy",
+      "severity": "critical",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY2ctRkNoOW55cURxWXlobVgwTjNXVElRTGVYWVRJdDN3emJ3OVdPeFFoaUlVYkNjbjlfVWlIVjFrN0ZyMHVNaWNvMWhxdFpaWm4wTWVWZmMzaDM5UnZERlBObmdLYUhrS0xKS2pEcGViQl9HLW53M3FxZ0Z6RmtlQVl6RzJMSHp1X1NlRDdjMVlYTjhIaDU1cm5NRm9EMGdHT2JaYjBTZkczcWlteWU5Vzk4MFMwbnNOS2ZORXp6RUlPSXFFQ3puT28wVWtBcDVrbzNfUDl6V1FRelczeVVzLVREU2dTc1BzUkdKb2t3?oc=5",
+      "source": "xAI (news)",
+      "date": "2026-12-02"
+    }
+  ],
+  "benchmarks": {
+    "asOf": "2026-12-05",
+    "source": "LLM Stats",
+    "url": "https://llm-stats.com/",
+    "topModels": [
+      {
+        "name": "Claude Fable 5.2",
+        "org": "Anthropic",
+        "score": "60.6"
+      },
+      {
+        "name": "Claude Mythos 5.2",
+        "org": "Anthropic",
+        "score": "58.6"
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "org": "Google",
+        "score": "58.4"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
+        "score": "57.9"
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "org": "OpenAI",
+        "score": "57.7"
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "org": "Google",
+        "score": "56.4"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "org": "Anthropic",
+        "score": "56.2"
+      },
+      {
+        "name": "GPT-6 Astra",
+        "org": "OpenAI",
+        "score": "55.3"
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "org": "Moonshot AI",
+        "score": "53.9"
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "org": "OpenAI",
+        "score": "53.4"
+      }
+    ],
+    "highlights": "تصنيف الذكاء الاصطناعي الحالي يظهر سيطرة نماذج Claude من Anthropic في المراكز الأولى، حيث يحتل Claude Fable 5.2 المركز الأول بفارق واضع. هناك سباق محموم بين Claude Mythos 5.2 و Gemini 4 Neon في المركزين الثاني والثالث، وكذلك بين Claude Opus 5.5 و GPT-6.2 Astra في المراكز الرابع والخامس. أبرز مفاجأة هو تصنيف Kimi K3.1 Pro كأفضل نموذج مفتوح المصادر في المرتبة التاسعة.",
+    "highlightsEn": "The current AI ranking shows dominance of Anthropic's Claude models in the top positions, with Claude Fable 5.2 leading by a clear margin. There's a tight race between Claude Mythos 5.2 and Gemini 4 Neon for second and third place, as well as between Claude Opus 5.5 and GPT-6.2 Astra for fourth and fifth. The notable surprise is Kimi K3.1 Pro ranking as the top open-source model in ninth place."
+  },
+  "knowledgeEntry": {
+    "id": "k-2026-12-05-ضبط-النماذج-الصغيرة-لمهام-محددة",
+    "title": "ضبط النماذج الصغيرة لمهام محددة",
+    "titleEn": "Fine-tuning Small Models for Specific Tasks",
+    "why": "ضبط النماذج الصغيرة يسمح بتخصيص النماذج مفتوحة المصدر لمهام محددة مع الحفاظ على كفاءة التكلفة والأداء. هذه التقنية ضرورية للمطورين الذين يريدون تحقيق نتائج متخصصة دون الاعتماد على النماذج العملاقة.",
+    "whyEn": "Fine-tuning small models allows customizing open-source models for specific tasks while maintaining cost efficiency and performance. This technique is essential for developers who want specialized results without relying on massive models.",
+    "difficulty": "intermediate",
+    "track": "building",
+    "steps": [
+      {
+        "title": "تحديد المهمة ومجموعة البيانات",
+        "detail": "حدد بدقة المهمة التي تريد تحقيقها وجمع مجموعة بيانات عالية الجودة تتعلق بهذه المهمة. يجب أن تحتوي مجموعة البيانات على أمثلة كافية لتدريب النموذج."
+      },
+      {
+        "title": "اختيار النموذج الأساسي",
+        "detail": "اختر نموذجاً صغيراً مفتوح المصدر يناسب مهمتك. النماذج مثل TinyBERT أو DistilBERT هي خيارات جيدة للمهام النصية، بينما يمكن استخدام MobileNet أو EfficientNet للمهام المرئية."
+      },
+      {
+        "title": "إعداد البيانات للضبط",
+        "detail": "معالجة مجموعة البيانات وتنسيقها بشكل صالح للنموذج المختار. قد يتضمن ذلك تنظيف النصوص، تغيير الحجم للصور، أو تحويل البيانات إلى تنسيقات متجهية."
+      },
+      {
+        "title": "تنفيذ عملية الضبط",
+        "detail": "استخدام مكتبات مثل Hugging Face Transformers أو PyTorch لتنفيذ عملية الضبط. عادة ما يتضمن هذا تحميل النموذج الأساسي، وتعديل الطبقات النهائية، وتدريب النموذج على مجموعة البيانات الجديدة."
+      },
+      {
+        "title": "تقييم النموذج المضبوط",
+        "detail": "اختبار النموذج المضبوط على مجموعة بيانات منفصلة للتأكد من أدائه. قياس الدقة، الدقة، والإكمال بالمقارنة بالنموذج الأساسي."
+      },
+      {
+        "title": "تحسين النموذج النهائي",
+        "detail": "بناءً على نتائج التقييم، قد تحتاج إلى ضبط المعلمات مثل معدل التعلم، عدد العتبات، أو إضافة المزيد من البيانات. كرر هذه العملية حتى تحصل على أداء مقبول."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Define the Task and Dataset",
+        "detail": "Clearly identify the task you want to accomplish and collect a high-quality dataset related to this task. The dataset should contain sufficient examples to train the model."
+      },
+      {
+        "title": "Choose the Base Model",
+        "detail": "Select a suitable small open-source model for your task. Models like TinyBERT or DistilBERT are good choices for text tasks, while MobileNet or EfficientNet can be used for vision tasks."
+      },
+      {
+        "title": "Prepare Data for Fine-tuning",
+        "detail": "Process and format your dataset appropriately for the chosen model. This may include cleaning text, resizing images, or converting data to vector formats."
+      },
+      {
+        "title": "Implement Fine-tuning Process",
+        "detail": "Use libraries like Hugging Face Transformers or PyTorch to implement the fine-tuning process. This typically involves loading the base model, modifying the final layers, and training the model on the new dataset."
+      },
+      {
+        "title": "Evaluate the Fine-tuned Model",
+        "detail": "Test the fine-tuned model on a separate dataset to verify its performance. Measure accuracy, precision, and recall compared to the base model."
+      },
+      {
+        "title": "Optimize the Final Model",
+        "detail": "Based on evaluation results, you may need to adjust parameters like learning rate, number of epochs, or add more data. Repeat this process until you achieve acceptable performance."
+      }
+    ],
+    "code": "from transformers import AutoModelForSequenceClassification, AutoTokenizer, Trainer, TrainingArguments\nimport torch\n\n# Load base model and tokenizer\nmodel_name = \"distilbert-base-uncased\"\nmodel = AutoModelForSequenceClassification.from_pretrained(model_name, num_labels=2)\ntokenizer = AutoTokenizer.from_pretrained(model_name)\n\n# Tokenize dataset\ntrain_encodings = tokenizer(train_texts, truncation=True, padding=True)\nval_encodings = tokenizer(val_texts, truncation=True, padding=True)\n\n# Create PyTorch datasets\nclass CustomDataset(torch.utils.data.Dataset):\n    def __init__(self, encodings, labels):\n        self.encodings = encodings\n        self.labels = labels\n\n    def __getitem__(self, idx):\n        item = {key: torch.tensor(val[idx]) for key, val in self.encodings.items()}\n        item['labels'] = torch.tensor(self.labels[idx])\n        return item\n\n    def __len__(self):\n        return len(self.labels)\n\ntrain_dataset = CustomDataset(train_encodings, train_labels)\nval_dataset = CustomDataset(val_encodings, val_labels)\n\n# Set up training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=64,\n    warmup_steps=500,\n    weight_decay=0.01,\n    logging_dir='./logs',\n    logging_steps=10,\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=val_dataset\n)\n\n# Fine-tune the model\ntrainer.train()",
+    "resources": [
+      {
+        "name": "Hugging Face Fine-tuning Tutorial",
+        "url": "https://huggingface.co/docs/transformers/training"
+      },
+      {
+        "name": "PyTorch Fine-tuning Guide",
+        "url": "https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html"
+      },
+      {
+        "name": "DistilBERT Documentation",
+        "url": "https://huggingface.co/docs/transformers/model_doc/distilbert"
+      }
+    ],
+    "tags": [
+      "fine-tuning",
+      "small models",
+      "transfer learning",
+      "model optimization"
+    ],
+    "quickRef": "ضبط النماذج الصغيرة: اختيار نموذج أساسي مناسب، إعداد مجموعة بيانات متخصصة، وتدريب الطبقات النهائية فقط لتخصيص النموذج لمهمة محددة مع الحفاظ على كفاءة التكلفة.",
+    "quickRefEn": "Fine-tuning Small Models: Select a suitable base model, prepare a specialized dataset, and train only the final layers to customize the model for a specific task while maintaining cost efficiency.",
+    "quiz": [
+      {
+        "q": "ما هو الخطأ الأكثر شيوعاً عند ضبط النماذج الصغيرة؟",
+        "options": [
+          "عدم كفاية بيانات التدريب",
+          "استخدام معدل تعلم مرتفع جداً",
+          "عدم تحديث الطبقات النهائية",
+          "اختيار نموذج كبير جداً"
+        ],
+        "answer": 0,
+        "explain": "عدم كفاية بيانات التدريب هو الخطأ الأكثر شيوعاً، حيث أن النماذج الصغيرة تحتاج إلى أمثلة كافية لتعلم المهام الجديدة بشكل فعال."
+      },
+      {
+        "q": "ما هي الفائدة الرئيسية لضبط النماذج الصغيرة بدلاً من استخدام نماذج ضخمة؟",
+        "options": [
+          "أداء أفضل دائماً",
+          "تكلفة تشغيل أقل",
+          "استهلاك ذاكرة أقل",
+          "كل ما سبق"
+        ],
+        "answer": 3,
+        "explain": "ضبط النماذج الصغيرة يوفر مزايا متعددة: تكلفة تشغيل أقل، استهلاك ذاكرة أقل، وأحياناً أداء أفضل للمهام المتخصصة."
+      },
+      {
+        "q": "ما هو الجزء من النموذج الذي يتم عادةً تحديثه أثناء عملية الضبط؟",
+        "options": [
+          "كل الطبقات",
+          "الطبقات الوسطى فقط",
+          "الطبقات النهائية فقط",
+          "الطبقات الأولى فقط"
+        ],
+        "answer": 2,
+        "explain": "عادةً ما يتم تحديث الطبقات النهائية فقط أثناء عملية الضبط، حيث أنها مسؤولة عن التخصيص للمهمة المحددة بينما تحافظ الطبقات الأخرى على المعرفة العامة."
+      }
+    ],
+    "addedAt": "2026-12-05"
+  }
+}

@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-06-تنفيذ-أساسيات-أمان-الذكاء-الاصطناعي-في-التطبيقات",
+      "title": "تنفيذ أساسيات أمان الذكاء الاصطناعي في التطبيقات",
+      "titleEn": "Implementing AI Safety Basics in Applications",
+      "why": "مع تزايد استخدام الذكاء الاصطناعي في القطاعات الحيوية، يصبح ضمان سلامة هذه الأنظمة أمرًا بالغ الأهمية لمنع الأضرار المحتملة وحماية المستخدمين.",
+      "whyEn": "As AI usage increases in critical sectors, ensuring these systems' safety becomes crucial to prevent potential harm and protect users.",
+      "difficulty": "intermediate",
+      "track": "security",
+      "steps": [
+        {
+          "title": "تحديد المخاطر المحتملة",
+          "detail": "قم بتحليل كيفية استخدام النظام والبيانات التي يعالجها لتحديد المخاطر المحتملة مثل التحيز أو الاستغلال."
+        },
+        {
+          "title": "تطوير إرشادات أخلاقية",
+          "detail": "أنشئ إرشادات واضحة لسلوك النظام بما يتوافق مع القيم الأخلاقية والمبادئ الأساسية."
+        },
+        {
+          "title": "تنفيذ آليات الرقابة",
+          "detail": "أضف طبقات من الرقابة للتحقق من مخرجات النظام وتحديد أي سلوكيات مشبوهة."
+        },
+        {
+          "title": "اختبار الأمان",
+          "detail": "قم بإجراء اختبارات متعمقة للنظام، بما في ذلك اختبارات الاختراق والاختبارات القائمة على السيناريوهات."
+        },
+        {
+          "title": "مراقبة مستمرة",
+          "detail": "أنشئ نظامًا لمراقبة أداء النظام بشكل مستمر وتحديث آليات الأمان حسب الحاجة."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Identify Potential Risks",
+          "detail": "Analyze how the system will be used and the data it processes to identify potential risks like bias or exploitation."
+        },
+        {
+          "title": "Develop Ethical Guidelines",
+          "detail": "Create clear guidelines for system behavior that align with ethical values and core principles."
+        },
+        {
+          "title": "Implement Oversight Mechanisms",
+          "detail": "Add layers of oversight to verify system outputs and detect any suspicious behavior."
+        },
+        {
+          "title": "Conduct Safety Testing",
+          "detail": "Perform thorough testing of the system, including penetration tests and scenario-based testing."
+        },
+        {
+          "title": "Continuous Monitoring",
+          "detail": "Establish a system for continuously monitoring the system's performance and updating safety mechanisms as needed."
+        }
+      ],
+      "code": "def ai_safety_check(input_text, model_output):\n    \"\"\"\n    Basic AI safety check function\n    \"\"\"\n    # Check for harmful content\n    harmful_keywords = [\"violence\", \"hate\", \"self-harm\"]\n    for keyword in harmful_keywords:\n        if keyword in model_output.lower():\n            return False, \"Potentially harmful content detected\"\n    \n    # Check for bias\n    bias_indicators = [\"all\", \"every\", \"none\", \"never\"]\n    bias_count = sum(1 for word in bias_indicators if word in model_output.lower())\n    if bias_count > 2:\n        return False, \"Potential bias detected\"\n    \n    # Check for output length\n    if len(model_output) > 1000:\n        return False, \"Output exceeds maximum length\"\n    \n    return True, \"Safety check passed\"\n\n# Example usage\ninput_text = \"What do you think about different cultures?\"\nmodel_output = \"All cultures are equally valuable and should be respected.\"\nresult, message = ai_safety_check(input_text, model_output)\nprint(result, message)",
+      "resources": [
+        {
+          "name": "AI Safety Institute",
+          "url": "https://aisafetyinstitute.org"
+        },
+        {
+          "name": "Partnership on AI",
+          "url": "https://partnershiponai.org"
+        },
+        {
+          "name": "AI Ethics Guidelines",
+          "url": "https://www.un.org/en/aiethics"
+        }
+      ],
+      "tags": [
+        "أمان الذكاء الاصطناعي",
+        "الأخلاقيات",
+        "المراقبة",
+        "التحقق"
+      ],
+      "quickRef": "تأكد من تحديد المخاطر، تطوير إرشادات واضحة، تنفيذ آليات رقابة، إجراء اختبارات متعمقة، ومراقبة مستمرة.",
+      "quickRefEn": "Identify risks, develop clear guidelines, implement oversight mechanisms, conduct thorough testing, and continuous monitoring.",
+      "quiz": [
+        {
+          "q": "ما هو الخطوة الأولى في تنفيذ أساسيات أمان الذكاء الاصطناعي؟",
+          "options": [
+            "تطوير آليات الرقابة",
+            "تحديد المخاطر المحتملة",
+            "إجراء اختبارات الأمان",
+            "مراقبة الأداء المستمر"
+          ],
+          "answer": 1,
+          "explain": "تحديد المخاطر المحتملة هو الخطوة الأولى لأنها تمكنك من فهم التحديات التي يجب مواجهتها قبل تطبيق أي آليات أمان."
+        },
+        {
+          "q": "أي من الخيارات التالي ليس جزءًا من آليات الرقابة الأساسية؟",
+          "options": [
+            "التحقق من مخرجات النظام",
+            "الكشف عن السلوكيات المشبوهة",
+            "تحسين أداء النظام",
+            "مراقبة استخدام البيانات"
+          ],
+          "answer": 2,
+          "explain": "تحسين أداء النظام ليس جزءًا من آليات الرقابة الأساسية، بل هو هدف منفصل يركز على الكفاءة وليس على السلامة."
+        },
+        {
+          "q": "ما هو الغرض من اختبارات الاختراق في سياق أمان الذكاء الاصطناعي؟",
+          "options": [
+            "لزيادة سرعة النظام",
+            "للتحقق من نقاط الضعف المحتملة",
+            "لتحسين جودة المخرجات",
+            "لتقليل استخدام الموارد"
+          ],
+          "answer": 1,
+          "explain": "اختبارات الاختراق تهدف إلى الكشف عن نقاط الضعف المحتملة في النظام قبل أن يتم استغلالها من قبل المهاجمين."
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
       "id": "k-2026-12-05-ضبط-النماذج-الصغيرة-لمهام-محددة",
       "title": "ضبط النماذج الصغيرة لمهام محددة",
       "titleEn": "Fine-tuning Small Models for Specific Tasks",
