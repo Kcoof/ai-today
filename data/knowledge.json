@@ -1,6 +1,126 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-08-ضبط-النماذج-الصغيرة-لمهام-محددة",
+      "title": "ضبط النماذج الصغيرة لمهام محددة",
+      "titleEn": "Fine-tuning Small Language Models for Specific Tasks",
+      "why": "ضبط النماذج الصغيرة يسمح بتخصيص نماذج الذكاء الاصطناعي لمهام محددة مع الحفاظ على كفاءة تشغيلية منخفضة التكلفة. هذه العملية ضرورية للتطبيقات التي تتطلب فهماً عميقاً لمجال معين دون الحاجة إلى موارد ضخمة.",
+      "whyEn": "Fine-tuning small models allows for customizing AI models for specific tasks while maintaining low operational efficiency and cost. This process is essential for applications that require deep understanding of a particular domain without needing massive resources.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "اخيار النموذج المناسب",
+          "detail": "اختر نموذجاً صغيراً مسبقاً تدرب على بيانات عامة مثل Phi-2 أو TinyLLM. تأكد من أن النموذج يتوافق مع متطلبات الموارد الخاصة بك."
+        },
+        {
+          "title": "تحضير مجموعة البيانات الخاصة",
+          "detail": "أنشئ مجموعة بيانات متخصصة تحتوي على أمثلة جيدة التنظيم لمهمتك. يجب أن تكون البيانات متنوعة وممثلة لمجال تطبيقك."
+        },
+        {
+          "title": "إعداد بيئة التدريب",
+          "detail": "قم بتثبيت المكتبات اللازمة مثل PyTorch و Hugging Face Transformers. تأكد من أن بيئة التدريب متوافقة مع موارد النظام المتاحة."
+        },
+        {
+          "title": "تنفيذ عملية الضبط",
+          "detail": "استخدم واجهات برمجة التطبيقات المتاحة لضبط النموذج على مجموعة البيانات الخاصة بك. ابدأ بمعدل تعلم منخفض وعدد قليل من التكرارات لتجنب التخصيص الزائد."
+        },
+        {
+          "title": "تقييم النموذج المضبوط",
+          "detail": "اختبر أداء النموذج على مجموعة بيانات اختبار منفصلة. قارن النتائج بالنموذج الأصلي لتحديد التحسينات التي تم تحقيقها."
+        },
+        {
+          "title": "نشر النموذج النهائي",
+          "detail": "بعد التأكد من الأداء، قم بنشر النموذج باستخدام أدوات مثل ONNX أو TensorRT لتحسين الأداء في بيئة الإنتاج."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Choose the appropriate model",
+          "detail": "Select a pre-trained small model like Phi-2 or TinyLLM that has been trained on general data. Ensure the model aligns with your resource requirements."
+        },
+        {
+          "title": "Prepare your custom dataset",
+          "detail": "Create a specialized dataset with well-organized examples for your task. The data should be diverse and representative of your application domain."
+        },
+        {
+          "title": "Set up the training environment",
+          "detail": "Install necessary libraries like PyTorch and Hugging Face Transformers. Ensure the training environment is compatible with your available system resources."
+        },
+        {
+          "title": "Implement the fine-tuning process",
+          "detail": "Use available APIs to fine-tune the model on your custom dataset. Start with a low learning rate and few epochs to avoid overfitting."
+        },
+        {
+          "title": "Evaluate the fine-tuned model",
+          "detail": "Test the model's performance on a separate test dataset. Compare results with the original model to identify improvements achieved."
+        },
+        {
+          "title": "Deploy the final model",
+          "detail": "After confirming performance, deploy the model using tools like ONNX or TensorRT to optimize performance in production environments."
+        }
+      ],
+      "code": "from transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments, Trainer\n\n# Load pre-trained model and tokenizer\nmodel_name = 'microsoft/phi-2'\nmodel = AutoModelForCausalLM.from_pretrained(model_name)\ntokenizer = AutoTokenizer.from_pretrained(model_name)\n\n# Prepare dataset (example format)\ntrain_dataset = [...]  # Your custom dataset\n\n# Training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=4,\n    save_steps=10_000,\n    save_total_limit=2,\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    tokenizer=tokenizer,\n)\n\n# Start fine-tuning\ntrainer.train()",
+      "resources": [
+        {
+          "name": "Hugging Face Fine-tuning Documentation",
+          "url": "https://huggingface.co/docs/transformers/training"
+        },
+        {
+          "name": "Phi-2 Model Card",
+          "url": "https://huggingface.co/microsoft/phi-2"
+        },
+        {
+          "name": "Fine-tuning Best Practices",
+          "url": "https://huggingface.co/blog/ft-trainer"
+        }
+      ],
+      "tags": [
+        "ضبط النماذج",
+        "التعلم العميق",
+        "نماذج لغوية صغيرة",
+        "تخصيص النماذج"
+      ],
+      "quickRef": "1. اختر نموذجاً صغيراً مسبقاً تدرب على بيانات عامة\n2. جهز مجموعة بيانات متخصصة لمهمتك\n3. اعد بيئة التدريب اللازمة\n4. قم بضبط النموذج بمعدل تعلم منخفض\n5. قيّم الأداء على مجموعة بيانات اختبار\n6. نشر النموذج باستخدام أدوات التحسين",
+      "quickRefEn": "1. Choose a pre-trained small model on general data\n2. Prepare a specialized dataset for your task\n3. Set up necessary training environment\n4. Fine-tune the model with a low learning rate\n5. Evaluate performance on a test dataset\n6. Deploy the model using optimization tools",
+      "quiz": [
+        {
+          "q": "ما هو الخطأ الأكثر شيوعاً عند ضبط النماذج الصغيرة؟",
+          "options": [
+            "استخدام معدل تعلم عالٍ جداً",
+            "عدم تنويع مجموعة البيانات",
+            "اخيار نموذج كبير جداً",
+            "استخدام بيانات عامة فقط"
+          ],
+          "answer": 0,
+          "explain": "استخدام معدل تعلم عالٍ جداً يؤدي إلى التخصيص الزائد (overfitting) حيث يتعلم النموذج بيانات التدريب بشكل مفرط ولا ينجح في التعميم على بيانات جديدة."
+        },
+        {
+          "q": "ما هو الحجم الموصى به لمجموعة بيانات التدريب عند ضبط نماذج صغيرة؟",
+          "options": [
+            "أقل من 100 مثال",
+            "بين 100-1000 مثال",
+            "بين 1000-10000 مثال",
+            "أكثر من 10000 مثال"
+          ],
+          "answer": 1,
+          "explain": "لمجموعات البيانات الصغيرة، يوصى بحجم بين 100-1000 مثال للحصول على توازن بين التنويع والقدرة على التدريب بكفاءة مع النماذج الصغيرة."
+        },
+        {
+          "q": "ما هي الأداة الأكثر شيوعاً لضبط النماذج اللغوية؟",
+          "options": [
+            "TensorFlow",
+            "PyTorch",
+            "Hugging Face Transformers",
+            "Scikit-learn"
+          ],
+          "answer": 2,
+          "explain": "Hugging Face Transformers هي الأداة الأكثر شيوعاً لضبط النماذج اللغوية لأنها توفر واجهة سهلة الاستخدام ومدمجة للعديد من النماذج المتقدمة."
+        }
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
       "id": "k-2026-12-06-تنفيذ-أساسيات-أمان-الذكاء-الاصطناعي-في-التطبيقات",
       "title": "تنفيذ أساسيات أمان الذكاء الاصطناعي في التطبيقات",
       "titleEn": "Implementing AI Safety Basics in Applications",
