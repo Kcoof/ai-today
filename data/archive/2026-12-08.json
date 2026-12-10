@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T22:36:50.097Z",
+  "news": [
+    {
+      "id": "n-2026-12-08-1",
+      "title": "حظر Anthropic استخدام كلود لبحث الثغرات في التشفير",
+      "titleEn": "Anthropic bans use of Claude to research vulnerabilities in encryption",
+      "summary": "أعلنت Anthropic حظر استخدام نموذج كلود للبحث عن ثغرات في خوارزميات التشفير الشائعة، مما يمثل تغييرًا في سياسات استخدام النماذج القوية.",
+      "summaryEn": "Anthropic has introduced guardrails to stop Claude users from researching ways to break widely used encryption algorithms, marking a shift in policies for powerful model usage.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "n-2026-12-08-2",
+      "title": "بيان مشترك من OpenAI و Anthropic حول التقدم في التشفير",
+      "titleEn": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "أصدرت OpenAI و Anthropic بيانًا مشتركًا يسلط الضوء على ضعف بعض خوارزميات التشفير المستخدمة عبر الإنترنت ويؤيد التحول السريع إلى التشفير ما بعد الكمي.",
+      "summaryEn": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster transition to post-quantum cryptography.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      "publishedAt": "2026-12-05"
+    },
+    {
+      "id": "n-2026-12-08-3",
+      "title": "DeepSeek قد تقيّم نماذجها الأقوى بسبب الهجمات الإلكترونية",
+      "titleEn": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "summary": "تتجه شركة DeepSeek إلى فرض قيود على نماذجها الأقوى بسبب الهجمات الإلكترونية المتزايدة، مما قد يغير من استراتيجية الشركة في نماذج المصدر المفتوح.",
+      "summaryEn": "DeepSeek is considering limiting its most powerful models due to increasing cyberattacks, potentially changing the company's approach to open-source models.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+      },
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "n-2026-12-08-4",
+      "title": "إطلاق Gemini 4 Neon: أحدث نموذج من Google DeepMind",
+      "titleEn": "Introducing Gemini 4 Neon",
+      "summary": "أطلقت Google DeepMind نموذج Gemini 4 Neon الجديد، الذي يمثل تقدمًا كبيرًا في قدرات النماذج متعددة الوسائط.",
+      "summaryEn": "Google DeepMind has launched the new Gemini 4 Neon model, representing significant advancement in multimodal model capabilities.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      },
+      "publishedAt": "2026-11-18"
+    },
+    {
+      "id": "n-2026-12-08-5",
+      "title": "إطلاق Mistral Large 4: أحدث نموذج من Mistral AI",
+      "titleEn": "Introducing Mistral Large 4",
+      "summary": "أعلنت Mistral AI عن إطلاق نموذج Mistral Large 4 الجديد، الذي يحسن من قدرات النموذج السابق في مهام اللغة الطبيعية والبرمجة.",
+      "summaryEn": "Mistral AI announced the release of Mistral Large 4, improving upon the previous model's capabilities in natural language and programming tasks.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-large-4/"
+      },
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "n-2026-12-08-6",
+      "title": "نموذج Kimi المفتوح المصدر يتحدى Mythos 5 في اختبارات الأمن السيبراني البريطانية",
+      "titleEn": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests",
+      "summary": "حقق نموذج Kimi المفتوح المصدر من Moonshot AI نتائج متقدمة في اختبارات الأمن السيبراني بالمملكة المتحدة، متجاوزًا نماذج أخرى.",
+      "summaryEn": "Moonshot AI's open-weight Kimi model achieved advanced results in UK cybersecurity tests, outperforming other models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmtieGZ4cmJBdkpMdEVVV09uVFg2eEdtYUNIYlhEU3VxR0FzYTQ3ZUYwbDRSM0h6dENGeWprYTk1bEh4YWtVQmNpOUpxdFM2Y2x2bU40TXZ1SXZ4NGpaeWo0ZjJFUDBiS1Exc0pJc1Rvc2pqYzE2U05zVVh2LWpIdVJudjBSY3R6bldnaw?oc=5"
+      },
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "n-2026-12-08-7",
+      "title": "نموذج Qwen 4 الجديد من Alibaba يخفض حاجز دخول الذكاء الاصطناعي المحلي",
+      "titleEn": "Alibaba's latest Qwen 4 model lowers the barrier for local AI",
+      "summary": "كشفت Alibaba عن نموذج Qwen 4 الجديد الذي يمكنه إزالة 20 مليار معامل إلى SSD أو RAM، مما يجعل التشغيل المحلي أسهل.",
+      "summaryEn": "Alibaba unveiled its new Qwen 4 model that can offload 20 billion parameters to SSD or RAM, making local operation easier.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5"
+      },
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "n-2026-12-08-8",
+      "title": "السناتورون في جلسة جنسن هوانغ تلقوا 1.2 مليون دولار في تبرعات متعلقة بـ Anthropic",
+      "titleEn": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "summary": "كشفت تقارير عن تلقي عدد من السناتورات تبرعات بقيمة 1.2 مليون دولار متعلقة بشركة Anthropic خلال جلسة استماع لجنسن هوانغ.",
+      "summaryEn": "Reports reveal that several senators received $1.2 million in Anthropic-related donations during Jensen Huang's hearing.",
+      "category": "regulation",
+      "importance": 3,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+      },
+      "publishedAt": "2026-12-08"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-2026-12-08-1",
+      "name": "Nano Banana 3",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-08",
+      "highlights": "يوفر تحكمًا دقيقًا في الصور الإبداعية مع تحسينات في جودة النتائج",
+      "highlightsEn": "Provides precise creative control for images with improved result quality",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "id": "m-2026-12-08-2",
+      "name": "CellGemma",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-01",
+      "highlights": "يقوم بتنبؤ استجابات الخلايا لمساعدة الباحثين في تسريع أبحاث السرطان",
+      "highlightsEn": "Predicts cell responses to help accelerate cancer research",
+      "specs": {
+        "context": "2M"
+      },
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "id": "m-2026-12-08-3",
+      "name": "Gemini 4 Neon",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-11-18",
+      "highlights": "نموذج متعدد الوسائط متقدم مع قدرات تحسين في الفهم والإنشاء",
+      "highlightsEn": "Advanced multimodal model with enhanced understanding and creation capabilities",
+      "specs": {
+        "context": "10M"
+      },
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+    },
+    {
+      "id": "m-2026-12-08-4",
+      "name": "Mistral Large 4",
+      "org": "Mistral AI",
+      "releaseDate": "2026-10-06",
+      "highlights": "تحسينات كبيرة في قدرات اللغة الطبيعية والبرمجة مقارنة بالنسخة السابقة",
+      "highlightsEn": "Significant improvements in natural language and programming capabilities compared to previous version",
+      "specs": {
+        "context": "128K"
+      },
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "id": "m-2026-12-08-5",
+      "name": "Kimi K4",
+      "org": "Moonshot AI",
+      "releaseDate": "2026-12-08",
+      "highlights": "نموذج مفتوح المصدر يتقدم في اختبارات الأمن السيبراني",
+      "highlightsEn": "Open-weight model showing advanced performance in cybersecurity tests",
+      "specs": {
+        "context": "200K"
+      },
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmtieGZ4cmJBdkpMdEVVV09uVFg2eEdtYUNIYlhEU3VxR0FzYTQ3ZUYwbDRSM0h6dENGeWprYTk1bEh4YWtVQmNpOUpxdFM2Y2x2bU40TXZ1SXZ4NGpaeWo0ZjJFUDBiS1Exc0pJc1Rvc2pqYzE2U05zVVh2LWpIdVJudjBSY3R6bldnaw?oc=5"
+    },
+    {
+      "id": "m-2026-12-08-6",
+      "name": "GLM-5.4",
+      "org": "Z.ai",
+      "releaseDate": "2026-12-04",
+      "highlights": "نموذج متعدد الوسائط مع قدرات تحسين في معالجة النصوص والصور",
+      "highlightsEn": "Multimodal model with enhanced text and image processing capabilities",
+      "specs": {
+        "context": "100K"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51ZmhaRG42NUZmSHNFS2xkQ01TNC15bGFJX1ROTEphOTF6N0JESVBNUVJ5cEtvM0JBM3gxS09XRzB2RjBOU2R6TmlSNkNpUHY0MDZxRDdZNXZBNFpIY2tV?oc=5"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h-2026-12-08-1",
+      "text": "تتجه DeepSeek إلى فرض قيود على نماذجها الأقوى بسبب الهجمات الإلكترونية المتزايدة",
+      "textEn": "DeepSeek is considering limiting its most powerful models due to increasing cyberattacks",
+      "level": "warning",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+    },
+    {
+      "id": "h-2026-12-08-2",
+      "text": "أعلنت Anthropic عن إغلاق الاكتتاب العام الأولي، بما في ذلك ممارسة كاملة لخيار الاكتتاب الإضافي من قبل مكتتبي الأسهم",
+      "textEn": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares",
+      "level": "info",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "id": "h-2026-12-08-3",
+      "text": "توسيع Millennium للوصول إلى نماذج OpenAI والخبرة ضمن اتفاقية لعدة سنوات",
+      "textEn": "Millennium is expanding access to OpenAI models and expertise under a multiyear agreement",
+      "level": "info",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    }
+  ],
+  "security": [
+    {
+      "id": "sec-2026-12-08-1",
+      "title": "BadGNN: هجوم خلفية متعدد الفئات وقابل للتعلم على الشبكات العصبية",
+      "titleEn": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary": "كشفت أبحاث جديدة عن هجوم BadGNN الذي يستهدف الشبكات العصبية الرسومية (GNNs) في التطبيقات الحرجة، حيث يمكنه التكيف والتعلم لاختراق أنظمة متعددة الفئات.",
+      "summaryEn": "New research reveals the BadGNN attack targeting graph neural networks (GNNs) in critical applications, capable of adapting and learning to breach multi-class systems.",
+      "type": "backdoor",
+      "severity": "critical",
+      "url": "https://arxiv.org/abs/2612.11681v1",
+      "source": "arXiv",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "sec-2026-12-08-2",
+      "title": "حظر Anthropic استخدام كلود لبحث الثغرات في التشفير",
+      "titleEn": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "أعلنت Anthropic حظر استخدام نموذج كلود للبحث عن ثغرات في خوارزميات التشفير الشائعة، مما يثير أسئلة حول استخدام النماذج القوية لأبحاث الأمن السيبراني.",
+      "summaryEn": "Anthropic has introduced guardrails to stop Claude users from researching ways to break widely used encryption algorithms, raising questions about using powerful models for cybersecurity research.",
+      "type": "policy",
+      "severity": "warning",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "sec-2026-12-08-3",
+      "title": "توسيع استجابة OpenAI المنسقة للثغرات الحرجة",
+      "titleEn": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "تستخدم OpenAI Codex لتنسيق استجابة الثغرات وتقييم المخاطر عبر البرمجيات المختلفة، مما يعزز أمن النظام البيئي للذكاء الاصطناعي.",
+      "summaryEn": "OpenAI uses Codex to coordinate vulnerability response and assess risks across different software, enhancing the AI ecosystem security.",
+      "type": "policy",
+      "severity": "info",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "sec-2026-12-08-4",
+      "title": "انتهاكات الخصوصية في نماذج اللغة الكبيرة (LLMs)",
+      "titleEn": "Privacy Violations in LLMs",
+      "summary": "كشفت أبحاث أن نماذج اللغة الكبيرة بانتظام تنتهك الخصوصية، حيث تم إرسال ما يقارب مليوني طلب AI تحتوي على معلومات حساسة.",
+      "summaryEn": "Research reveals that LLMs regularly violate privacy, with nearly two million AI prompts containing sensitive information sent.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-07"
+    }
+  ],
+  "benchmarks": {
+    "asOf": "2026-12-08",
+    "source": "LLM Stats",
+    "url": "https://llm-stats.com/",
+    "topModels": [
+      {
+        "name": "Claude Fable 5.2",
+        "org": "Anthropic",
+        "score": "60.6"
+      },
+      {
+        "name": "Claude Mythos 5.2",
+        "org": "Anthropic",
+        "score": "58.6"
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "org": "Google",
+        "score": "58.4"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
+        "score": "57.9"
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "org": "OpenAI",
+        "score": "57.7"
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "org": "Google",
+        "score": "56.4"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "org": "Anthropic",
+        "score": "56.2"
+      },
+      {
+        "name": "GPT-6 Astra",
+        "org": "OpenAI",
+        "score": "55.3"
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "org": "Moonshot AI",
+        "score": "53.9"
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "org": "OpenAI",
+        "score": "53.4"
+      }
+    ],
+    "highlights": "تصدر نموذج Claude Fable 5.2 الترتيب الحالي بنقاط 60.6، يليه نموذج Claude Mythos 5.2 بنقاط 58.6 ونموذج Gemini 4 بنقاط 58.4 في سباق وثيق. يبرز نموذج Kimi K3.1 Pro كأفضل نموذج مفتوح المصدر في المرتبة التاسعة، بينما يشتهر نموذج Claude Sonnet 5.5 بأدائه المتميز بسعر منخفض.",
+    "highlightsEn": "Claude Fable 5.2 leads the current ranking with 60.6 points, followed by Claude Mythos 5.2 with 58.6 points and Gemini 4 with 58.4 points in a tight race. Kimi K3.1 Pro stands out as the best open-source model at position 9, while Claude Sonnet 5.5 is known for its excellent performance at a low price."
+  },
+  "knowledgeEntry": {
+    "id": "k-2026-12-08-ضبط-النماذج-الصغيرة-لمهام-محددة",
+    "title": "ضبط النماذج الصغيرة لمهام محددة",
+    "titleEn": "Fine-tuning Small Language Models for Specific Tasks",
+    "why": "ضبط النماذج الصغيرة يسمح بتخصيص نماذج الذكاء الاصطناعي لمهام محددة مع الحفاظ على كفاءة تشغيلية منخفضة التكلفة. هذه العملية ضرورية للتطبيقات التي تتطلب فهماً عميقاً لمجال معين دون الحاجة إلى موارد ضخمة.",
+    "whyEn": "Fine-tuning small models allows for customizing AI models for specific tasks while maintaining low operational efficiency and cost. This process is essential for applications that require deep understanding of a particular domain without needing massive resources.",
+    "difficulty": "intermediate",
+    "track": "building",
+    "steps": [
+      {
+        "title": "اخيار النموذج المناسب",
+        "detail": "اختر نموذجاً صغيراً مسبقاً تدرب على بيانات عامة مثل Phi-2 أو TinyLLM. تأكد من أن النموذج يتوافق مع متطلبات الموارد الخاصة بك."
+      },
+      {
+        "title": "تحضير مجموعة البيانات الخاصة",
+        "detail": "أنشئ مجموعة بيانات متخصصة تحتوي على أمثلة جيدة التنظيم لمهمتك. يجب أن تكون البيانات متنوعة وممثلة لمجال تطبيقك."
+      },
+      {
+        "title": "إعداد بيئة التدريب",
+        "detail": "قم بتثبيت المكتبات اللازمة مثل PyTorch و Hugging Face Transformers. تأكد من أن بيئة التدريب متوافقة مع موارد النظام المتاحة."
+      },
+      {
+        "title": "تنفيذ عملية الضبط",
+        "detail": "استخدم واجهات برمجة التطبيقات المتاحة لضبط النموذج على مجموعة البيانات الخاصة بك. ابدأ بمعدل تعلم منخفض وعدد قليل من التكرارات لتجنب التخصيص الزائد."
+      },
+      {
+        "title": "تقييم النموذج المضبوط",
+        "detail": "اختبر أداء النموذج على مجموعة بيانات اختبار منفصلة. قارن النتائج بالنموذج الأصلي لتحديد التحسينات التي تم تحقيقها."
+      },
+      {
+        "title": "نشر النموذج النهائي",
+        "detail": "بعد التأكد من الأداء، قم بنشر النموذج باستخدام أدوات مثل ONNX أو TensorRT لتحسين الأداء في بيئة الإنتاج."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the appropriate model",
+        "detail": "Select a pre-trained small model like Phi-2 or TinyLLM that has been trained on general data. Ensure the model aligns with your resource requirements."
+      },
+      {
+        "title": "Prepare your custom dataset",
+        "detail": "Create a specialized dataset with well-organized examples for your task. The data should be diverse and representative of your application domain."
+      },
+      {
+        "title": "Set up the training environment",
+        "detail": "Install necessary libraries like PyTorch and Hugging Face Transformers. Ensure the training environment is compatible with your available system resources."
+      },
+      {
+        "title": "Implement the fine-tuning process",
+        "detail": "Use available APIs to fine-tune the model on your custom dataset. Start with a low learning rate and few epochs to avoid overfitting."
+      },
+      {
+        "title": "Evaluate the fine-tuned model",
+        "detail": "Test the model's performance on a separate test dataset. Compare results with the original model to identify improvements achieved."
+      },
+      {
+        "title": "Deploy the final model",
+        "detail": "After confirming performance, deploy the model using tools like ONNX or TensorRT to optimize performance in production environments."
+      }
+    ],
+    "code": "from transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments, Trainer\n\n# Load pre-trained model and tokenizer\nmodel_name = 'microsoft/phi-2'\nmodel = AutoModelForCausalLM.from_pretrained(model_name)\ntokenizer = AutoTokenizer.from_pretrained(model_name)\n\n# Prepare dataset (example format)\ntrain_dataset = [...]  # Your custom dataset\n\n# Training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=4,\n    save_steps=10_000,\n    save_total_limit=2,\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    tokenizer=tokenizer,\n)\n\n# Start fine-tuning\ntrainer.train()",
+    "resources": [
+      {
+        "name": "Hugging Face Fine-tuning Documentation",
+        "url": "https://huggingface.co/docs/transformers/training"
+      },
+      {
+        "name": "Phi-2 Model Card",
+        "url": "https://huggingface.co/microsoft/phi-2"
+      },
+      {
+        "name": "Fine-tuning Best Practices",
+        "url": "https://huggingface.co/blog/ft-trainer"
+      }
+    ],
+    "tags": [
+      "ضبط النماذج",
+      "التعلم العميق",
+      "نماذج لغوية صغيرة",
+      "تخصيص النماذج"
+    ],
+    "quickRef": "1. اختر نموذجاً صغيراً مسبقاً تدرب على بيانات عامة\n2. جهز مجموعة بيانات متخصصة لمهمتك\n3. اعد بيئة التدريب اللازمة\n4. قم بضبط النموذج بمعدل تعلم منخفض\n5. قيّم الأداء على مجموعة بيانات اختبار\n6. نشر النموذج باستخدام أدوات التحسين",
+    "quickRefEn": "1. Choose a pre-trained small model on general data\n2. Prepare a specialized dataset for your task\n3. Set up necessary training environment\n4. Fine-tune the model with a low learning rate\n5. Evaluate performance on a test dataset\n6. Deploy the model using optimization tools",
+    "quiz": [
+      {
+        "q": "ما هو الخطأ الأكثر شيوعاً عند ضبط النماذج الصغيرة؟",
+        "options": [
+          "استخدام معدل تعلم عالٍ جداً",
+          "عدم تنويع مجموعة البيانات",
+          "اخيار نموذج كبير جداً",
+          "استخدام بيانات عامة فقط"
+        ],
+        "answer": 0,
+        "explain": "استخدام معدل تعلم عالٍ جداً يؤدي إلى التخصيص الزائد (overfitting) حيث يتعلم النموذج بيانات التدريب بشكل مفرط ولا ينجح في التعميم على بيانات جديدة."
+      },
+      {
+        "q": "ما هو الحجم الموصى به لمجموعة بيانات التدريب عند ضبط نماذج صغيرة؟",
+        "options": [
+          "أقل من 100 مثال",
+          "بين 100-1000 مثال",
+          "بين 1000-10000 مثال",
+          "أكثر من 10000 مثال"
+        ],
+        "answer": 1,
+        "explain": "لمجموعات البيانات الصغيرة، يوصى بحجم بين 100-1000 مثال للحصول على توازن بين التنويع والقدرة على التدريب بكفاءة مع النماذج الصغيرة."
+      },
+      {
+        "q": "ما هي الأداة الأكثر شيوعاً لضبط النماذج اللغوية؟",
+        "options": [
+          "TensorFlow",
+          "PyTorch",
+          "Hugging Face Transformers",
+          "Scikit-learn"
+        ],
+        "answer": 2,
+        "explain": "Hugging Face Transformers هي الأداة الأكثر شيوعاً لضبط النماذج اللغوية لأنها توفر واجهة سهلة الاستخدام ومدمجة للعديد من النماذج المتقدمة."
+      }
+    ],
+    "addedAt": "2026-12-08"
+  }
+}

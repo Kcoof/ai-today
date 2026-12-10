@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-10-دمج-الذكاء-الاصطناعي-متعدد-الوسائط-في-التطبيقات",
+      "title": "دمج الذكاء الاصطناعي متعدد الوسائط في التطبيقات",
+      "titleEn": "Integrating Multimodal AI in Applications",
+      "why": "يسمح دمج الذكاء الاصطناعي متعدد الوسائط للنماذج بمعالجة وفهم أنواع مختلفة من البيانات (نص، صور، صوت) مما يحسن من دقة وفهم النتائج في التطبيقات المتقدمة.",
+      "whyEn": "Multimodal AI integration enables models to process and understand different types of data (text, images, audio), improving accuracy and understanding in advanced applications.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "تحديد متطلبات المشروع",
+          "detail": "حدد أنواع البيانات التي سيعمل عليها التطبيق (نص، صور، صوت) والوظائف التي يجب أن يؤديها النموذج متعدد الوسائط."
+        },
+        {
+          "title": "اخيار النموذج المناسب",
+          "detail": "اختر نموذجاً متعدد الوسائط مثل GPT-4V أو Claude 3 أو Gemini Ultra بناءً على متطلبات المشروع وميزانيته."
+        },
+        {
+          "title": "تهيئة البيانات",
+          "detail": "جهز بيانات التدريب أو الإدخال بتنسيق متوافق مع النموذج، مع التأكد من تنوع البيانات وتنظيفها."
+        },
+        {
+          "title": "تنفيذ واجهة التكامل",
+          "detail": "أنشئ واجهة برمجة تطبيقات (API) لتسهيل التواصل بين التطبيق ونموذج الذكاء الاصطناعي متعدد الوسائط، مع التعامل مع أنواع البيانات المختلفة."
+        },
+        {
+          "title": "اختبار وتحسين الأداء",
+          "detail": "اختبر التكامل مع أنواع مختلفة من المدخلات وقم بتحسين الأداء بناءً على نتائج الاختبارات وملاحظات المستخدمين."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define project requirements",
+          "detail": "Identify the types of data your application will work with (text, images, audio) and the functions the multimodal model should perform."
+        },
+        {
+          "title": "Choose the appropriate model",
+          "detail": "Select a multimodal model like GPT-4V, Claude 3, or Gemini Ultra based on your project requirements and budget."
+        },
+        {
+          "title": "Prepare the data",
+          "detail": "Prepare training or input data in a format compatible with the model, ensuring data diversity and cleanliness."
+        },
+        {
+          "title": "Implement the integration interface",
+          "detail": "Create an API to facilitate communication between your application and the multimodal AI model, handling different data types appropriately."
+        },
+        {
+          "title": "Test and optimize performance",
+          "detail": "Test the integration with various types of inputs and optimize performance based on test results and user feedback."
+        }
+      ],
+      "code": "import openai\n\n# Initialize the multimodal model\nclient = openai.OpenAI(api_key=\"your-api-key\")\n\n# Function to process multimodal inputs\ndef process_multimodal_input(text_input=None, image_input=None, audio_input=None):\n    messages = []\n    \n    if text_input:\n        messages.append({\"role\": \"user\", \"content\": text_input})\n    \n    if image_input:\n        messages.append({\n            \"role\": \"user\", \n            \"content\": [\n                {\"type\": \"text\", \"text\": text_input or \"Describe this image\"},\n                {\"type\": \"image_url\", \"image_url\": {\"url\": image_input}}\n            ]\n        })\n    \n    if audio_input:\n        # Audio processing would require additional steps\n        pass\n    \n    response = client.chat.completions.create(\n        model=\"gpt-4-vision-preview\",\n        messages=messages,\n        max_tokens=500\n    )\n    \n    return response.choices[0].message.content",
+      "resources": [
+        {
+          "name": "OpenAI Multimodal Documentation",
+          "url": "https://platform.openai.com/docs/guides/vision"
+        },
+        {
+          "name": "Anthropic Claude 3 Documentation",
+          "url": "https://docs.anthropic.com/claude/docs"
+        },
+        {
+          "name": "Google Gemini Documentation",
+          "url": "https://ai.google.dev/docs"
+        }
+      ],
+      "tags": [
+        "متعدد الوسائط",
+        "تطبيقات",
+        "دمج",
+        "API"
+      ],
+      "quickRef": "دمج أنواع مختلفة من البيانات (نص، صور، صوت) في نموذج واحد لتحسين فهم التطبيقات",
+      "quickRefEn": "Integrate different data types (text, images, audio) into a single model to improve application understanding",
+      "quiz": [
+        {
+          "q": "ما هو الفائدة الرئيسية لاستخدام الذكاء الاصطناعي متعدد الوسائط؟",
+          "options": [
+            "تقليل تكاليف التطوير",
+            "معالجة وفهم أنواع مختلفة من البيانات",
+            "زيادة سرعة المعالجة",
+            "تقليل استهلاك الطاقة"
+          ],
+          "answer": 1,
+          "explain": "الذكاء الاصطناعي متعدد الوسائط يسمح للنماذج بمعالجة وفهم أنواع مختلفة من البيانات مثل النصوص والصور والصوت، مما يحسن من دقة وفهم النتائج في التطبيقات."
+        },
+        {
+          "q": "أي من النماذج التالية يعتبر نموذجاً متعدد الوسائط؟",
+          "options": [
+            "GPT-3",
+            "BERT",
+            "GPT-4V",
+            "Word2Vec"
+          ],
+          "answer": 2,
+          "explain": "GPT-4V هو نموذج متعدد الوسائط يمكنه معالجة النصوص والصور، بينما النماذج الأخرى مخصصة لمعالجة النصوص فقط."
+        },
+        {
+          "q": "ما هو الخطوة الأولى في دمج الذكاء الاصطناعي متعدد الوسائط في تطبيق؟",
+          "options": [
+            "اخيار النموذج",
+            "تهيئة البيانات",
+            "تحديد متطلبات المشروع",
+            "اختبار الأداء"
+          ],
+          "answer": 2,
+          "explain": "الخطوة الأولى هي تحديد متطلبات المشروع لفهم أنواع البيانات التي سيعمل عليها التطبيق والوظائف التي يجب أن يؤديها النموذج متعدد الوسائط."
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
       "id": "k-2026-12-08-ضبط-النماذج-الصغيرة-لمهام-محددة",
       "title": "ضبط النماذج الصغيرة لمهام محددة",
       "titleEn": "Fine-tuning Small Language Models for Specific Tasks",
