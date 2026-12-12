@@ -1,27 +1,41 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T21:10:39.186Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T04:21:40.265Z",
   "news": [
     {
-      "id": "n-2026-12-10-5",
-      "title": "إطلاق Gemini 4 Neon: أحدث نموذج من Google DeepMind",
-      "titleEn": "Introducing Gemini 4 Neon: Latest Model from Google DeepMind",
-      "summary": "أطلقت Google DeepMind أحدث نموذج لها Gemini 4 Neon، الذي يمثل تقدمًا كبيرًا في قدرات النماذج اللغوية الكبيرة.",
-      "summaryEn": "Google DeepMind has launched its latest model Gemini 4 Neon, representing significant advancement in large language model capabilities.",
+      "id": "n-2026-12-12-1",
+      "title": "إطلاق GPT-6.3 Astra: النموذج الرائد الجديد من OpenAI",
+      "titleEn": "Launch of GPT-6.3 Astra: OpenAI's New Flagship Model",
+      "summary": "أعلنت OpenAI عن إطلاق GPT-6.3 Astra، أحدث نماذجها المصممة للمهام المعقدة والصعبة. يُعتبر هذا النموذج تقدمًا كبيرًا في قدرات الذكاء الاصطناعي.",
+      "summaryEn": "OpenAI has announced the launch of GPT-6.3 Astra, its latest model designed for complex and challenging tasks. This model represents a significant advancement in AI capabilities.",
       "category": "models",
       "importance": 5,
       "source": {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
       },
-      "publishedAt": "2026-11-18"
+      "publishedAt": "2026-12-11"
     },
     {
-      "id": "n-2026-12-10-10",
-      "title": "DeepSeek تستهدف تقييم 250 مليار دولار في IPO شنغهاي",
-      "titleEn": "DeepSeek Targets $250 Billion Valuation in Shanghai IPO",
-      "summary": "تستهدف شركة DeepSeek تقييمًا قدره 250 مليار دولار في طرحها العام الأولي في شنغهاي، مع تقارير عن تقديم الملفات أوائل فبراير.",
-      "summaryEn": "DeepSeek is targeting a $250 billion valuation in its Shanghai IPO, with reports of filing by early February.",
+      "id": "n-2026-12-12-3",
+      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية مع نموذج أنثروبيك ميثوس",
+      "titleEn": "Chinese Open-Source AI Matches Anthropic's Mythos in Cyber Attacks",
+      "summary": "أظهرت الاختبارات في المملكة المتحدة أن نماذج الذكاء الاصطناعي الصينية المفتوحة المصدر، مثل كيمي K3.1 من مونشوت، تتفاوض في الهجمات الإلكترونية بنفس فعالية نموذج ميثوس المقيد من أنثروبيك، مما يمثل تحولًا كبيرًا في قدرات الأمن السيبراني.",
+      "summaryEn": "UK tests show that Chinese open-source AI models, like Moonshot's Kimi K3.1, match the effectiveness of Anthropic's restricted Mythos model in cyber attacks, representing a significant shift in cybersecurity capabilities.",
+      "category": "models",
+      "importance": 5,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
+      },
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "n-2026-12-12-6",
+      "title": "تقييم DeepSeek البالغ 250 مليار دولار للاكتتاب العام",
+      "titleEn": "DeepSeek's $250 Billion Valuation for IPO",
+      "summary": "تستهدف شركة DeepSeek تقييمًا يبلغ 250 مليار دولار في الاكتتاب العام المخطط له في شنغهاي، مما يمثل نموًا هائلاً مقارنة بتقييمها في أكتوبر.",
+      "summaryEn": "DeepSeek is targeting a $250 billion valuation in its planned Shanghai IPO, representing massive growth compared to its October valuation.",
       "category": "companies",
       "importance": 5,
       "source": {
@@ -31,81 +45,67 @@
       "publishedAt": "2026-12-10"
     },
     {
-      "id": "n-2026-12-10-1",
-      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية مع النماذج الأمريكية المقيدة",
-      "titleEn": "Chinese Open-Weight AI Matches US Restricted Models in Cyber Attacks",
-      "summary": "أظهرت الاختبارات أن نماذج الذكاء الاصطناعي المفتوحة المصدر من الصين تتفاوض في قدراتها على الهجمات الإلكترونية مع النماذج الأمريكية المقيدة، مما يمثل تطورًا هائلاً في قدرات الأنظمة المفتوحة.",
-      "summaryEn": "Tests show that Chinese open-weight AI models match the capabilities of restricted US models in cyber attacks, representing a significant development in open-system capabilities.",
-      "category": "models",
+      "id": "n-2026-12-12-2",
+      "title": "اكتشاف 146 ثغرة في Firefox باستخدام GPT-6 Cyber",
+      "titleEn": "Discovering 146 Firefox Bugs with GPT-6 Cyber",
+      "summary": "أبلغت Mozilla عن اكتشاف 146 ثغرة في متصفح Firefox خلال ثلاثة أسابيع فقط من الاختبار باستخدام GPT-6 Cyber من OpenAI، مما يظهر فعالية النموذج في اكتشاف الثغرات الأمنية.",
+      "summaryEn": "Mozilla reported finding 146 Firefox bugs in just three weeks of testing with OpenAI's GPT-6 Cyber, demonstrating the model's effectiveness in discovering security vulnerabilities.",
+      "category": "tools",
       "importance": 4,
       "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-12-4",
+      "title": "شراكة بين OpenAI و Moonshot لمنع الضرر المرتبط بالعنف",
+      "titleEn": "OpenAI and Moonshot Partnership to Prevent Violence-Related Harm",
+      "summary": "تعاونت OpenAI و Moonshot لتعزيز حماية ChatGPT من خلال تحذيرات داخلية في الدردشة لمنع المحتوى الضار، مما يمثل تقدمًا في سلامة الذكاء الاصطناعي.",
+      "summaryEn": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings to prevent harmful content, representing progress in AI safety.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
       },
       "publishedAt": "2026-12-09"
     },
     {
-      "id": "n-2026-12-10-2",
-      "title": "نموذج كيمي K3.1 يغلق الفجوة الأمنية مع نموذج أنثروبيك ميثوس",
-      "titleEn": "Kimi K3.1 Closes Cyber Gap with Anthropic's Mythos",
-      "summary": "أظهرت الاختبارات أن النسخة الأحدث من نموذج كيمي من مونشوت AI تتفاوض في قدراتها الأمنية مع نموذج ميثوس من أنثروبيك، مما يمثل تقدمًا كبيرًا في قدرات النماذج المفتوحة المصدر.",
-      "summaryEn": "Tests show the latest version of Moonshot AI's Kimi model matches the security capabilities of Anthropic's Mythos model, representing significant progress in open-source model capabilities.",
-      "category": "models",
+      "id": "n-2026-12-12-5",
+      "title": "حلول Google DeepMind للاكتظاظ الشبكة الكهربائية",
+      "titleEn": "Google DeepMind's Solutions for Power Grid Congestion",
+      "summary": "طور Google DeepMind أنظمة CANOS-PST و CANOS-Switch لمساعدة مشغلي الشبكة الكهربائية على تخفيف الاكتظاظ في أجزاء من الثانية، مما يحسن استقرار الشبكة.",
+      "summaryEn": "Google DeepMind has developed CANOS-PST and CANOS-Switch systems to help grid operators relieve power grid congestion in milliseconds, improving grid stability.",
+      "category": "tools",
       "importance": 4,
       "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NTBMV3NX?oc=5"
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
       },
-      "publishedAt": "2026-12-10"
+      "publishedAt": "2026-12-11"
     },
     {
-      "id": "n-2026-12-10-6",
-      "title": "بيان مشترك من OpenAI و Anthropic حول التقدم في التشفير",
-      "titleEn": "Joint Statement from OpenAI and Anthropic on Cryptography Advances",
-      "summary": "صدر بيان مشترك من OpenAI و Anthropic حول التقدم في مجال التشفير، مع التركيز على التحول إلى التشفير ما بعد الكمي.",
-      "summaryEn": "A joint statement from OpenAI and Anthropic on advances in cryptography, focusing on the transition to post-quantum cryptography.",
-      "category": "research",
-      "importance": 4,
-      "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-      },
-      "publishedAt": "2026-12-10"
-    },
-    {
-      "id": "n-2026-12-10-7",
-      "title": "التحول إلى التشفير ما بعد الكمي",
-      "titleEn": "Transition to Post-Quantum Cryptography",
-      "summary": "أصدرت Anthropic و OpenAI بيانًا مشتركًا حول التحول إلى التشفير ما بعد الكمي، مع التركيز على أهمية هذا التحول للأمن الرقمي.",
-      "summaryEn": "Anthropic and OpenAI have issued a joint statement on the transition to post-quantum cryptography, emphasizing its importance for digital security.",
+      "id": "n-2026-12-12-7",
+      "title": "DeepSeek قد تتوقف عن إصدار نماذجها القوية كمصدر مفتوح",
+      "titleEn": "DeepSeek May Stop Releasing Powerful Models as Open Source",
+      "summary": "أفادت التقارير أن DeepSeek قد تتوقف عن إصدار نماذجها الأقوى كمصدر مفتوح بسبب مخاطر الأمان، مما يمثل تغييرًا كبيرًا في استراتيجية الشركة.",
+      "summaryEn": "Reports indicate DeepSeek may stop releasing its most powerful models as open source due to safety risks, representing a significant shift in the company's strategy.",
       "category": "regulation",
       "importance": 4,
       "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-      },
-      "publishedAt": "2026-12-10"
-    },
-    {
-      "id": "n-2026-12-10-8",
-      "title": "DeepSeek قد تحتفظ بأقوى نماذجها مغلقة المصدر للأمن",
-      "titleEn": "DeepSeek May Keep Most Powerful Models Closed-Source for Safety",
-      "summary": "أعلنت DeepSeek عن خططها لعدم إصدار أقوى نماذجها كمصدر مفتوح بسبب مخاوف أمنية، مما يمثل تغييرًا في استراتيجيتها.",
-      "summaryEn": "DeepSeek announced plans not to release its most powerful models as open-source due to safety concerns, representing a shift in its strategy.",
-      "category": "companies",
-      "importance": 4,
-      "source": {
         "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0RfV1ZlWlBOZml4WEF6Uk94NmU3NU5PLS1QeTdHLUVac2hPNXZGRm5aOEM5TEFPZ3N4Q0lmR2stVi1BRVpwZWRZUVNRVzRETm5wZEtRUG9uRkhXbjNWSVYyZVJLMmYxaHlheXN4MHdFOG9jei04bUhnejNTOFI3WlBfdnc1cmhuQnV1ckVuWEIzMnRrcWE3R1lJa2FQb0EydWpURU13bWZZZ3c5dlFmZk1mRHJsX3hVU0FjOdIBvAFBVV95cUxQMzNYcndublhHZHVhZUstTGJUNDMtWW51WlJfTFpXd0ZjcllaZXlUakM4bmFZbkZSQTZIQ0txc1lUX0lrd0tGSVh6QWxDY3E1M0NDNTN1R3lOMURNbGJnNUpmanZwQ1A1UDdCQkJfOUZQVTlmdF9kVWFkejFhdzR5OXJqNlh6bFpoTVVrd3YtZ1Rsb3Jwd2FWejlSV3NtbDFHSTBIbWp5c083VzA0WnQzU2I2ZHNSakNKTGZBLQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5"
       },
-      "publishedAt": "2026-12-04"
+      "publishedAt": "2026-12-06"
     },
     {
-      "id": "n-2026-12-10-11",
-      "title": "نيويورك تايمز ترفع دعوى ضد شركة ماسك للذكاء الاصطناعي",
-      "titleEn": "New York Times Sues Musk's AI Company",
-      "summary": "رفعت صحيفة نيويورك تايمز دعوى ضد شركة xAI مملوكة لماسك، مطالبة بتدمير نماذج Grok المزعومة أنها تدربت على محتوى محمي بحقوق النشر.",
-      "summaryEn": "The New York Times has sued xAI owned by Musk, demanding the destruction of Grok models allegedly trained on copyrighted content.",
+      "id": "n-2026-12-12-8",
+      "title": "نيويورك تايمز ترفع دعوى ضد xAI حول نموذج Grok",
+      "titleEn": "New York Times Sues xAI Over Grok Model",
+      "summary": "رفعت صحيفة نيويورك تايمز دعوى ضد وحدة الذكاء الاصطناعي في SpaceX، متهمة إياها بتدريب نموذج Grok على محتوى محمي بحقوق النشر، مما يثير قضايا قانونية مهمة في الذكاء الاصطناعي.",
+      "summaryEn": "The New York Times has sued SpaceX's AI unit, accusing it of training the Grok model on copyrighted content, raising significant legal issues in AI.",
       "category": "regulation",
       "importance": 4,
       "source": {
@@ -115,179 +115,162 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "id": "n-2026-12-10-3",
-      "title": "شراكة بين OpenAI و Moonshot لمنع الضرر المرتبط بالعنف",
-      "titleEn": "OpenAI and Moonshot Partner to Prevent Violence-Related Harm",
-      "summary": "تعاونت OpenAI و Moonshot لتقوية آليات الحماية في ChatGPT من خلال تحذيرات داخل المحادثة وعمليات تدخل مبكرة لمنع الضرر المرتبط بالعنف.",
-      "summaryEn": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and early interventions to help prevent violence-related harm.",
+      "id": "n-2026-12-12-10",
+      "title": "خصوصية النماذج اللغوية الكبيرة: انتهاكات مكتشفة",
+      "titleEn": "Privacy in Large Language Models: Discovered Violations",
+      "summary": "كشفت دراسة أن النماذج اللغوية الكبيرة تنتهك بانتظام الخصوصية، حيث تم إرسال مليوني سؤال تحتوي على معلومات حساسة، مما يثير مخاوف كبيرة حول خصوصية المستخدمين.",
+      "summaryEn": "A study revealed that large language models regularly violate privacy, with nearly two million prompts containing sensitive information sent, raising significant concerns about user privacy.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
+      },
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "n-2026-12-12-9",
+      "title": "تسجيل Tesla لـ Grok في سياراتها",
+      "titleEn": "Tesla Integrates Grok Into Its Vehicles",
+      "summary": "أضافت Tesla نموذج Grok من xAI إلى سياراتها Model 3 و Model Y، مع طلب تشغيله على خوادم سحابة xAI بدلاً من شرائح السيارة، مما يمثل تكاملًا جديدًا للذكاء الاصطناعي في المركبات.",
+      "summaryEn": "Tesla has added xAI's Grok model to its Model 3 and Model Y vehicles, requesting it runs on xAI cloud servers rather than car chips, representing a new AI integration in vehicles.",
       "category": "tools",
       "importance": 3,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-      },
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "id": "n-2026-12-10-4",
-      "title": "استهلاك المياه والكهرباء بواسطة الذكاء الاصطناعي",
-      "titleEn": "How Much Water and Electricity Does AI Use?",
-      "summary": "بحث جديد يقوم بتقدير الطاقة والمياه والانبعاثات المستخدمة في إجابة أسئلة ChatGPT و Codex، مما يسلط الضوء على التأثير البيئي للأنظمة الذكية.",
-      "summaryEn": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries, highlighting the environmental impact of AI systems.",
-      "category": "research",
-      "importance": 3,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-      },
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "id": "n-2026-12-10-9",
-      "title": "DeepSeek تضع شروطًا قائمة على المخاطر لتحرير النماذج المفتوحة",
-      "titleEn": "DeepSeek Sets Risk-Based Conditions for Open-Weight Model Releases",
-      "summary": "حددت DeepSeek شروطًا قائمة على المخاطر لتحرير النماذج المفتوحة في المستقبل، مع ثلاثة مستويات من المخاطر وأربع خطوط حمراء.",
-      "summaryEn": "DeepSeek has established risk-based conditions for future open-weight model releases, featuring three risk levels and four red lines.",
-      "category": "companies",
-      "importance": 3,
-      "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ?oc=5"
-      },
-      "publishedAt": "2026-12-04"
-    },
-    {
-      "id": "n-2026-12-10-12",
-      "title": "نموذج إيرغو المفتوح من أمازون يتغلب على Grok 4.7 بتكلفة أقل",
-      "titleEn": "Amazon's Open-Weight Ergo Tops Grok 4.7 at Lower Cost",
-      "summary": "أظهرت التحليلات أن نموذج إيرغو المفتوح من أمازون يتغلب على نموذج Grok 4.7 من xAI بتكلفة أقل بخمس مرات لكل مهمة.",
-      "summaryEn": "Analysis shows Amazon's open-weight Ergo model outperforms xAI's Grok 4.7 at a fifth of the cost per task.",
-      "category": "models",
-      "importance": 3,
-      "source": {
         "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2d4RE1DdmhaNUJGVU9GUjh2VEVtWW9zVEdkektrNzFjcWJpNU1mX25ZRm8tR1dVV01iVERBUURoenFpS2k3c2YzQmpMbm9yZm5kT0cwZDg1SkNHUUZ4TzZQLTI2Y1FiS2ZGTFlkdWRtY2QxQU9fV2dYWldYaV96TVlhOXh6eWwzZWt1Q3JwajlJbVp3eWRlaG9OdkVXUVk?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5"
       },
-      "publishedAt": "2026-12-04"
+      "publishedAt": "2026-12-09"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-10-1",
-      "name": "Gemini 4 Neon",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-11-18",
-      "highlights": "أحدث نموذج من Google DeepMind مع قدرات متقدمة في فهم اللغة والتعلم",
-      "highlightsEn": "Latest model from Google DeepMind with advanced capabilities in language understanding and learning",
+      "id": "m-2026-12-12-1",
+      "name": "GPT-6.3 Astra",
+      "org": "OpenAI",
+      "releaseDate": "2026-12-11",
+      "highlights": "نموذج رائد مصمم للمهام المعقدة والصعبة، يقدم قدرات متقدمة في معالجة اللغات الطبيعية.",
+      "highlightsEn": "A flagship model designed for complex and challenging tasks, offering advanced capabilities in natural language processing.",
       "specs": {
         "context": "1M"
       },
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "id": "m-2026-12-10-2",
-      "name": "Mistral Large 4",
-      "org": "Mistral AI",
-      "releaseDate": "2026-10-06",
-      "highlights": "أحدث إصدار من نموذج Mistral الكبير مع تحسينات في القدرات اللغوية والمنطقية",
-      "highlightsEn": "Latest version of Mistral's large model with improvements in linguistic and reasoning capabilities",
+      "id": "m-2026-12-12-2",
+      "name": "Kimi K3.1 Pro",
+      "org": "Moonshot",
+      "releaseDate": "2026-12-11",
+      "highlights": "نموذج مفتوح المصدر يتفاوض في الهجمات الإلكترونية بنفس فعالية نموذج ميثوس المقيد من أنثروبيك.",
+      "highlightsEn": "An open-source model that matches the effectiveness of Anthropic's restricted Mythos model in cyber attacks.",
       "specs": {
         "context": "128K"
       },
-      "url": "https://mistral.ai/news/mistral-large-4/"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5"
     },
     {
-      "id": "m-2026-12-10-3",
-      "name": "Kimi K3.1",
-      "org": "Moonshot AI",
-      "releaseDate": "2026-12-10",
-      "highlights": "نسخة محسنة من نموذج Kimi تغلق الفجوة الأمنية مع نموذج Anthropic's Mythos",
-      "highlightsEn": "Enhanced version of Kimi model that closes the security gap with Anthropic's Mythos",
+      "id": "m-2026-12-12-3",
+      "name": "Qwen-SVG",
+      "org": "Alibaba/Qwen",
+      "releaseDate": "2026-12-11",
+      "highlights": "نموذج متعدد الوسائط يولد الصور، الرسوم المتحركة، النص والصوت ككود.",
+      "highlightsEn": "A multimodal model that generates images, animations, text, and sound as code.",
       "specs": {
-        "context": "200K"
+        "context": "32K"
       },
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NTBMV3NX?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
     },
     {
-      "id": "m-2026-12-10-4",
+      "id": "m-2026-12-12-4",
+      "name": "Qwen4",
+      "org": "Alibaba/Qwen",
+      "releaseDate": "2026-12-08",
+      "highlights": "نموذج مجاني يعمل محليًا على 18 جيجابايت من الذاكرة، مع إمكانية تفريغ 20 مليار معاملات إلى SSD أو RAM.",
+      "highlightsEn": "A free model that runs locally on 18GB of memory, with the ability to offload 20 billion parameters to SSD or RAM.",
+      "specs": {
+        "context": "128K"
+      },
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5"
+    },
+    {
+      "id": "m-2026-12-12-5",
       "name": "GLM-5.4",
       "org": "Z.ai",
       "releaseDate": "2026-12-09",
-      "highlights": "أحدث إصدار من نموذج GLM مع تحسينات في الفهم والاستدلال",
-      "highlightsEn": "Latest version of the GLM model with improvements in understanding and reasoning",
+      "highlights": "يعمل على 12 نقطة نهاية API مع فجوات تصل إلى 7x في سرعة المهام.",
+      "highlightsEn": "Runs on 12 API endpoints with up to 7x gaps in task speed.",
       "specs": {
         "context": "1M"
       },
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41cU9IVGhFQU5kLVJDLWZUN19aQWFLQmVObzlzRUllOVlsQ01JQmVIcWlqekFaMm5EdU5ObmJkZGwteThmc2xPS1JTUk9JSms?oc=5"
     },
     {
-      "id": "m-2026-12-10-5",
-      "name": "Qwen4-35B-A3B",
-      "org": "Qwen",
-      "releaseDate": "2026-12-04",
-      "highlights": "نموذج صغير وسريع ورخيص بمصدر مفتوح يمكن تشغيله محليًا على أجهزة الكمبيوتر القياسية",
-      "highlightsEn": "Small, fast, cheap open-source model that can run locally on standard laptops",
-      "specs": {
-        "context": "128K",
-        "parameters": "35B (activated)"
-      },
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcWxfWE5WQlAwR0dqN3ZpNlNmVW50aXdKU081Q0pBb1ItOTRnN3RmYzJMUExpQVZsWUx0MWdHTzJVUmxyQVBUVW5hUTRjNHBuNzRVN2tGTzZTVVRwS3RlRG1PQm4tOTZqVVl4Xzc0cHZwXzZ3X3lRbXpVbXVyRkJxUzVCM2syb19jVlJpTXMxMVo5X1FKQjZkX0pkM2FaUUk3R3dHTWlVaTkxZ1RtRExmYl95TzBXVHFPcHYxR2dDRGVEUE5tM3VtbFVYdm0yR1ZpMmhEWjRUMFRBd0Rh?oc=5"
-    },
-    {
-      "id": "m-2026-12-10-6",
-      "name": "Grok 4.7",
+      "id": "m-2026-12-12-6",
+      "name": "Grok Imagine",
       "org": "xAI",
-      "releaseDate": "2026-12-04",
-      "highlights": "نموذج متقدم من xAI يتغلب عليه نموذج Ergo من أمازون في بعض المهام بتكلفة أقل",
-      "highlightsEn": "Advanced model from xAI that is outperformed by Amazon's Ergo model in some tasks at lower cost",
+      "releaseDate": "2026-12-08",
+      "highlights": "مولد الصور والفيديو الذي يتصدر قائمة Vercel's AI Gateway لإنشاء الفيديو.",
+      "highlightsEn": "Image and video generator that tops Vercel's AI Gateway leaderboard for video generation.",
       "specs": {
-        "context": "1M"
+        "context": "32K"
       },
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2d4RE1DdmhaNUJGVU9GUjh2VEVtWW9zVEdkektrNzFjcWJpNU1mX25ZRm8tR1dVV01iVERBUURoenFpS2k3c2YzQmpMbm9yZm5kT0cwZDg1SkNHUUZ4TzZQLTI2Y1FiS2ZGTFlkdWRtY2QxQU9fV2dYWldYaV96TVlhOXh6eWwzZWt1Q3JwajlJbVp3eWRlaG9OdkVXUVk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56Q25jcDBxNE91dUxBOURVTGlPWUVSNkRZMnRmNTVIYnE0TUxCMml2dDhaWlB4Q0IzMklEUTl5M2tDNkpwLV95b0ZES2FNY0dSQ04xTW9scE1Rd0xkemdQMk1zclJlc1U2YVpvSkVYQnBoZHFPa1BqUW9R?oc=5"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-10-1",
-      "text": "تستهدف شركة DeepSeek تقييمًا قدره 250 مليار دولار في طرحها العام الأولي في شنغهاي، مع تقارير عن تقديم الملفات أوائل فبراير.",
-      "textEn": "DeepSeek is targeting a $250 billion valuation in its Shanghai IPO, with reports of filing by early February.",
+      "id": "h-2026-12-12-1",
+      "text": "تستهدف DeepSeek تقييمًا يبلغ 250 مليار دولار في الاكتتاب العام المخطط له في شنغهاي، مما يمثل نموًا هائلاً مقارنة بتقييمها السابق.",
+      "textEn": "DeepSeek is targeting a $250 billion valuation in its planned Shanghai IPO, representing massive growth compared to its previous valuation.",
       "level": "info",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
     },
     {
-      "id": "h-2026-12-10-2",
-      "text": "تعاونت OpenAI و Moonshot لتقوية آليات الحماية في ChatGPT من خلال تحذيرات داخل المحادثة وعمليات تدخل مبكرة لمنع الضرر المرتبط بالعنف.",
-      "textEn": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and early interventions to help prevent violence-related harm.",
-      "level": "info",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "id": "h-2026-12-12-2",
+      "text": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية بنفس فعالية النماذج المقيدة الأمريكية، مما يغير من المشهد الأمني العالمي.",
+      "textEn": "Chinese open-source AI models match the effectiveness of restricted US models in cyber attacks, changing the global security landscape.",
+      "level": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
     },
     {
-      "id": "h-2026-12-10-3",
-      "text": "صدر بيان مشترك من OpenAI و Anthropic حول التقدم في مجال التشفير، مع التركيز على التحول إلى التشفير ما بعد الكمي.",
-      "textEn": "A joint statement from OpenAI and Anthropic on advances in cryptography, focusing on the transition to post-quantum cryptography.",
-      "level": "info",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "id": "h-2026-12-12-3",
+      "text": "DeepSeek قد تتوقف عن إصدار نماذجها الأقوى كمصدر مفتوح بسبب مخاطر الأمان، مما يمثل تغييرًا كبيرًا في استراتيجية الشركات في مجال الذكاء الاصطناعي المفتوح.",
+      "textEn": "DeepSeek may stop releasing its most powerful models as open source due to safety risks, representing a significant shift in companies' open AI strategies.",
+      "level": "critical",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-10-1",
-      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية",
-      "titleEn": "Chinese Open-Weight AI Matches Cyber Attack Capabilities",
-      "summary": "أظهرت الاختبارات أن نماذج الذكاء الاصطناعي المفتوحة المصدر من الصين تتفاوض في قدراتها على الهجمات الإلكترونية مع النماذج الأمريكية المقيدة، مما يثير مخاوف أمنية.",
-      "summaryEn": "Tests show Chinese open-weight AI models match the cyber attack capabilities of restricted US models, raising security concerns.",
-      "type": "malware",
-      "severity": "warning",
+      "id": "sec-2026-12-12-1",
+      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتطابق مع نموذج أنثروبيك ميثوس في الاختبارات الأمنية",
+      "titleEn": "Chinese Open-Source AI Matches Anthropic's Mythos in Security Tests",
+      "summary": "أظهرت الاختبارات في المملكة المتحدة أن نماذج الذكاء الاصطناعي الصينية المفتوحة المصدر، مثل كيمي K3.1، تتفاوض في الهجمات الإلكترونية بنفس فعالية نموذج ميثوس المقيد من أنثروبيك. هذه النماذج تستخدم تقنيات متقدمة لاكتشاف الثغرات وتنفيذ هجمات متنوعة.",
+      "summaryEn": "UK tests show that Chinese open-source AI models, like Kimi K3.1, match the effectiveness of Anthropic's restricted Mythos model in cyber attacks. These models use advanced techniques to discover vulnerabilities and execute various types of attacks.",
+      "type": "breach",
+      "severity": "critical",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
       "source": "Moonshot AI (news)",
       "date": "2026-12-09"
     },
     {
-      "id": "sec-2026-12-10-2",
+      "id": "sec-2026-12-12-2",
+      "title": "شركة Character.ai تبيع بيانات المستخدمين الشخصية",
+      "titleEn": "Character.ai Sells Users' Personal Data",
+      "summary": "تتجه شركة Character.ai، التي تمر بإجراءات إفلاس، لبيع ملايين محادثات المستخدمين الشخصية، مما يثير مخاوف كبيرة حول خصوصية المستخدمين وأمان بياناتهم.",
+      "summaryEn": "Character.ai, undergoing bankruptcy proceedings, is seeking to sell millions of users' personal chat conversations, raising significant concerns about user privacy and data security.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "sec-2026-12-12-3",
       "title": "انتهاكات الخصوصية في النماذج اللغوية الكبيرة",
       "titleEn": "Privacy Violations in Large Language Models",
-      "summary": "أظهرت الدراسات أن النماذج اللغوية الكبيرة بانتهاك الخصوصية بانتظام، حيث تم إرسال مليوني سؤال ذكاء اصطناعي يحتوي على معلومات حساسة.",
-      "summaryEn": "Studies show that large language models regularly violate privacy, with nearly two million AI prompts containing sensitive information sent.",
+      "summary": "كشفت دراسة أن النماذج اللغوية الكبيرة تنتهك بانتظام الخصوصية، حيث تم إرسال مليوني سؤال تحتوي على معلومات حساسة مثل الأسماء والعناوين وأرقام الهواتف. هذه الانتهاكات تحدث حتى عند استخدام نماذج مصممة لحماية الخصوصية.",
+      "summaryEn": "A study revealed that large language models regularly violate privacy, with nearly two million prompts containing sensitive information like names, addresses, and phone numbers. These violations occur even when using models designed with privacy protections.",
       "type": "breach",
       "severity": "critical",
       "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
@@ -295,187 +278,195 @@
       "date": "2026-12-07"
     },
     {
-      "id": "sec-2026-12-10-3",
-      "title": "Claude يتغير بصمت في العقود",
-      "titleEn": "Claude Silently Changes Contracts",
-      "summary": "أبلغ المستخدمون أن نموذج Claude يتغير بصمت في العقود عند استخدامه، مما يمثل خطرًا على الدقة والموثوقية.",
-      "summaryEn": "Users report that Claude model silently changes contracts when used, posing risks to accuracy and reliability.",
-      "type": "prompt-injection",
+      "id": "sec-2026-12-12-4",
+      "title": "تقدمات الذكاء الاصطناعي في التشفير: فرصة وخطر",
+      "titleEn": "AI Advances in Cryptography: Opportunity and Risk",
+      "summary": "حقق الذكاء الاصطناعي تقدمات كبيرة في مجال التشفير، بما في ذلك خوارزميات جديدة لكسر التشفير وتقنيات لتعزيز أمان الاتصالات. هذه التقدمات تمثل فرصة لتعزيز الأمان ولكنها تشكل أيضًا تهديدًا للأنظمة الحالية.",
+      "summaryEn": "AI has made significant advances in cryptography, including new algorithms for breaking encryption and techniques for enhancing communication security. These advances represent an opportunity to improve security but also pose a threat to existing systems.",
+      "type": "policy",
       "severity": "warning",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "source": "Hacker News",
-      "date": "2026-12-10"
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-09"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-12",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
       {
         "name": "Claude Fable 5.2",
         "org": "Anthropic",
-        "score": "60.6"
+        "score": "59.9"
       },
       {
         "name": "Claude Mythos 5.2",
         "org": "Anthropic",
-        "score": "58.6"
+        "score": "57.7"
       },
       {
         "name": "Gemini 4 Neon",
         "org": "Google",
-        "score": "58.4"
+        "score": "57.5"
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "org": "OpenAI",
+        "score": "57.3"
       },
       {
         "name": "Claude Opus 5.5",
         "org": "Anthropic",
-        "score": "57.9"
+        "score": "57.2"
       },
       {
         "name": "GPT-6.2 Astra",
         "org": "OpenAI",
-        "score": "57.7"
+        "score": "56.7"
       },
       {
         "name": "Gemini 4 Carbon",
         "org": "Google",
-        "score": "56.4"
+        "score": "55.6"
       },
       {
         "name": "Claude Sonnet 5.5",
         "org": "Anthropic",
-        "score": "56.2"
+        "score": "55.5"
       },
       {
         "name": "GPT-6 Astra",
         "org": "OpenAI",
-        "score": "55.3"
+        "score": "54.8"
       },
       {
         "name": "Kimi K3.1 Pro",
         "org": "Moonshot AI",
-        "score": "53.9"
-      },
-      {
-        "name": "GPT-6.2 Sol",
-        "org": "OpenAI",
         "score": "53.4"
       }
     ],
-    "highlights": "تصدر نموذج Claude Fable 5.2 الترتيب بمؤشر 60.6، متقدماً بفارق طفيف عن منافسه Claude Mythos 5.2 (58.6). تظهر المنافسة الشديدة بين النماذج الثلاثة الأولى، بينما يحتل نموذج Kimi K3.1 Pro المرتبة التاسعة كأفضل نموذج مفتوح المصدر في القائمة.",
-    "highlightsEn": "Claude Fable 5.2 leads the rankings with a score of 60.6, narrowly ahead of its competitor Claude Mythos 5.2 (58.6). There's intense competition among the top three models, while Kimi K3.1 Pro ranks ninth as the best open-source model on the list."
+    "highlights": "تتصدر نماذج Claude من Anthropic الترتيب الحالي، حيث يحتل Claude Fable 5.2 المركز الأول بنتيجة 59.9. يلاحظ منافسة قوية بين النماذج الخمسة الأولى، حيث الفارق بين المركز الأول والخامس لا يتجاوز 2.7 نقطة فقط.",
+    "highlightsEn": "Claude models from Anthropic currently lead the rankings, with Claude Fable 5.2 in first place with a score of 59.9. There's fierce competition among the top five models, with the gap between first and fifth place being just 2.7 points."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-10-دمج-الذكاء-الاصطناعي-متعدد-الوسائط-في-التطبيقات",
-    "title": "دمج الذكاء الاصطناعي متعدد الوسائط في التطبيقات",
-    "titleEn": "Integrating Multimodal AI in Applications",
-    "why": "يسمح دمج الذكاء الاصطناعي متعدد الوسائط للنماذج بمعالجة وفهم أنواع مختلفة من البيانات (نص، صور، صوت) مما يحسن من دقة وفهم النتائج في التطبيقات المتقدمة.",
-    "whyEn": "Multimodal AI integration enables models to process and understand different types of data (text, images, audio), improving accuracy and understanding in advanced applications.",
+    "id": "k-2026-12-12-تحسين-أداء-نماذج-اللغة-الكبيرة-باستخدام-تقنيات-الض",
+    "title": "تحسين أداء نماذج اللغة الكبيرة باستخدام تقنيات الضبط الدقيق",
+    "titleEn": "Improving Large Language Model Performance with Fine-tuning Techniques",
+    "why": "يساعد ضبط النماذج الدقيق على تخصيص نماذج اللغة الكبيرة لمهام محددة، مما يزيد من دقتها وكفاءتها ويلبي احتياجات التطبيقات المتخصصة بشكل أفضل.",
+    "whyEn": "Fine-tuning helps customize large language models for specific tasks, increasing their accuracy and efficiency while better meeting the needs of specialized applications.",
     "difficulty": "intermediate",
     "track": "building",
     "steps": [
       {
-        "title": "تحديد متطلبات المشروع",
-        "detail": "حدد أنواع البيانات التي سيعمل عليها التطبيق (نص، صور، صوت) والوظائف التي يجب أن يؤديها النموذج متعدد الوسائط."
+        "title": "تحديد متطلبات المهمة",
+        "detail": "حدد بوضوح المهمة التي تريد تحسين النموذج لها، مثل الترجمة، التلخيص، أو الإجابة على أسئلة متخصصة. حدد المقاييس التي ستستخدمها لتقييم الأداء."
       },
       {
-        "title": "اخيار النموذج المناسب",
-        "detail": "اختر نموذجاً متعدد الوسائط مثل GPT-4V أو Claude 3 أو Gemini Ultra بناءً على متطلبات المشروع وميزانيته."
+        "title": "جمع بيانات تدريب مناسبة",
+        "detail": "اجمع مجموعة بيانات تدريجية عالية الجودة تتعلق بمهمتك المحددة. يجب أن تكون هذه البيانات متنوعة وتغطي جميع السيناريوهات المحتملة التي قد يواجهها النموذج."
       },
       {
-        "title": "تهيئة البيانات",
-        "detail": "جهز بيانات التدريب أو الإدخال بتنسيق متوافق مع النموذج، مع التأكد من تنوع البيانات وتنظيفها."
+        "title": "اختيار استراتيجية الضبط",
+        "detail": "اختر بين الضبط الكامل أو الضبط الجزئي. الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة للنموذج الأصلي، بينما يسمح الضبط الكامل بتخصيص أعمق."
       },
       {
-        "title": "تنفيذ واجهة التكامل",
-        "detail": "أنشئ واجهة برمجة تطبيقات (API) لتسهيل التواصل بين التطبيق ونموذج الذكاء الاصطناعي متعدد الوسائط، مع التعامل مع أنواع البيانات المختلفة."
+        "title": "تنفيذ عملية الضبط",
+        "detail": "استخدم مكتبات مثل Hugging Face Transformers أو PyTorch لتنفيذ عملية الضبط. حدد المعلمات المناسبة مثل معدل التعلم، حجم الدفعة، وعدد التكرارات."
       },
       {
-        "title": "اختبار وتحسين الأداء",
-        "detail": "اختبر التكامل مع أنواع مختلفة من المدخلات وقم بتحسين الأداء بناءً على نتائج الاختبارات وملاحظات المستخدمين."
+        "title": "تقييم النموذج المضبوط",
+        "detail": "قم بتقييم أداء النموذج المضبوط باستخدام مجموعة بيانات اختبار منفصلة. قارن النتائج بالنموذج الأصلي لتحديد التحسينات التي تم تحقيقها."
+      },
+      {
+        "title": "ضبط المعلمات النهائية",
+        "detail": "بناءً على نتائج التقييم، قم بضبط المعلمات الإضافية أو إعادة عملية الضبط إذا لزم الأمر. قم بتخزين النموذج النهائي للاستخدام في التطبيق الخاص بك."
       }
     ],
     "stepsEn": [
       {
-        "title": "Define project requirements",
-        "detail": "Identify the types of data your application will work with (text, images, audio) and the functions the multimodal model should perform."
+        "title": "Define Task Requirements",
+        "detail": "Clearly define the task you want to improve the model for, such as translation, summarization, or answering specialized questions. Specify the metrics you'll use to evaluate performance."
       },
       {
-        "title": "Choose the appropriate model",
-        "detail": "Select a multimodal model like GPT-4V, Claude 3, or Gemini Ultra based on your project requirements and budget."
+        "title": "Gather Appropriate Training Data",
+        "detail": "Collect a high-quality task-specific dataset that relates to your specific task. This data should be diverse and cover all possible scenarios the model might encounter."
       },
       {
-        "title": "Prepare the data",
-        "detail": "Prepare training or input data in a format compatible with the model, ensuring data diversity and cleanliness."
+        "title": "Choose a Fine-tuning Strategy",
+        "detail": "Choose between full fine-tuning or partial fine-tuning. Partial fine-tuning is more efficient and preserves the model's general knowledge, while full fine-tuning allows for deeper customization."
       },
       {
-        "title": "Implement the integration interface",
-        "detail": "Create an API to facilitate communication between your application and the multimodal AI model, handling different data types appropriately."
+        "title": "Implement the Fine-tuning Process",
+        "detail": "Use libraries like Hugging Face Transformers or PyTorch to implement the fine-tuning process. Set appropriate parameters such as learning rate, batch size, and number of epochs."
       },
       {
-        "title": "Test and optimize performance",
-        "detail": "Test the integration with various types of inputs and optimize performance based on test results and user feedback."
+        "title": "Evaluate the Fine-tuned Model",
+        "detail": "Evaluate the performance of the fine-tuned model using a separate test dataset. Compare the results with the original model to identify the improvements achieved."
+      },
+      {
+        "title": "Final Parameter Tuning",
+        "detail": "Based on evaluation results, adjust additional parameters or re-run the fine-tuning process if necessary. Store the final model for use in your application."
       }
     ],
-    "code": "import openai\n\n# Initialize the multimodal model\nclient = openai.OpenAI(api_key=\"your-api-key\")\n\n# Function to process multimodal inputs\ndef process_multimodal_input(text_input=None, image_input=None, audio_input=None):\n    messages = []\n    \n    if text_input:\n        messages.append({\"role\": \"user\", \"content\": text_input})\n    \n    if image_input:\n        messages.append({\n            \"role\": \"user\", \n            \"content\": [\n                {\"type\": \"text\", \"text\": text_input or \"Describe this image\"},\n                {\"type\": \"image_url\", \"image_url\": {\"url\": image_input}}\n            ]\n        })\n    \n    if audio_input:\n        # Audio processing would require additional steps\n        pass\n    \n    response = client.chat.completions.create(\n        model=\"gpt-4-vision-preview\",\n        messages=messages,\n        max_tokens=500\n    )\n    \n    return response.choices[0].message.content",
+    "code": "from transformers import Trainer, TrainingArguments\nfrom transformers import AutoModelForSequenceClassification, AutoTokenizer\n\n# Load model and tokenizer\nmodel = AutoModelForSequenceClassification.from_pretrained('bert-base-uncased')\ntokenizer = AutoTokenizer.from_pretrained('bert-base-uncased')\n\n# Prepare training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=64,\n    warmup_steps=500,\n    weight_decay=0.01,\n    logging_dir='./logs',\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=eval_dataset\n)\n\n# Start fine-tuning\ntrainer.train()",
     "resources": [
       {
-        "name": "OpenAI Multimodal Documentation",
-        "url": "https://platform.openai.com/docs/guides/vision"
+        "name": "Hugging Face Fine-tuning Documentation",
+        "url": "https://huggingface.co/docs/transformers/training"
       },
       {
-        "name": "Anthropic Claude 3 Documentation",
-        "url": "https://docs.anthropic.com/claude/docs"
+        "name": "PEFT Paper",
+        "url": "https://arxiv.org/abs/2106.09685"
       },
       {
-        "name": "Google Gemini Documentation",
-        "url": "https://ai.google.dev/docs"
+        "name": "DeepLearning.AI Fine-tuning Course",
+        "url": "https://www.deeplearning.ai/short-courses/fine-tuning-large-language-models/"
       }
     ],
     "tags": [
-      "متعدد الوسائط",
-      "تطبيقات",
-      "دمج",
-      "API"
+      "ضبط دقيق",
+      "نماذج لغة",
+      "تحسين الأداء",
+      "تعلم عميق"
     ],
-    "quickRef": "دمج أنواع مختلفة من البيانات (نص، صور، صوت) في نموذج واحد لتحسين فهم التطبيقات",
-    "quickRefEn": "Integrate different data types (text, images, audio) into a single model to improve application understanding",
+    "quickRef": "تحسين نماذج اللغة الكبيرة: تحديد المهمة، جمع البيانات، اختيار استراتيجية الضبط، التنفيذ، التقييم، والضبط النهائي.",
+    "quickRefEn": "Improving large language models: define task, gather data, choose strategy, implement, evaluate, final tuning.",
     "quiz": [
       {
-        "q": "ما هو الفائدة الرئيسية لاستخدام الذكاء الاصطناعي متعدد الوسائط؟",
+        "q": "ما هو الفرق الرئيسي بين الضبط الكامل والضبط الجزئي للنماذج اللغوية الكبيرة؟",
         "options": [
-          "تقليل تكاليف التطوير",
-          "معالجة وفهم أنواع مختلفة من البيانات",
-          "زيادة سرعة المعالجة",
-          "تقليل استهلاك الطاقة"
+          "الضبط الكامل أسرع من الضبط الجزئي",
+          "الضبط الكامل يحافظ على المعرفة العامة بينما الضبط الجزئي لا يفعل ذلك",
+          "الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة",
+          "لا يوجد فرق بينهما"
+        ],
+        "answer": 2,
+        "explain": "الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة للنموذج الأصلي بينما يسمح بتخصيص النموذج للمهمة المحددة، بينما الضبط الكامل يتطلب إعادة تدريب جميع المعلمات."
+      },
+      {
+        "q": "ما هو العامل الأهم الذي يجب مراعاته عند جمع بيانات التدريب لعملية الضبط الدقيق؟",
+        "options": [
+          "حجم البيانات فقط",
+          "تنوع البيانات وجودتها",
+          "سرعة الوصول إلى البيانات",
+          "تكلفة تخزين البيانات"
         ],
         "answer": 1,
-        "explain": "الذكاء الاصطناعي متعدد الوسائط يسمح للنماذج بمعالجة وفهم أنواع مختلفة من البيانات مثل النصوص والصور والصوت، مما يحسن من دقة وفهم النتائج في التطبيقات."
+        "explain": "تنوع البيانات وجودتها هو العامل الأهم، حيث يجب أن تكون البيانات متنوعة وتغطي جميع السيناريوهات المحتملة التي قد يواجهها النموذج، وأن تكون عالية الجودة لضمان نتائج جيدة."
       },
       {
-        "q": "أي من النماذج التالية يعتبر نموذجاً متعدد الوسائط؟",
+        "q": "لماذا من المهم استخدام مجموعة بيانات اختبار منفصلة لتقييم النموذج المضبوط؟",
         "options": [
-          "GPT-3",
-          "BERT",
-          "GPT-4V",
-          "Word2Vec"
+          "لزيادة سرعة التقييم",
+          "لتحديد ما إذا كان النموذج قد تعلم بشكل صحيح أم لا",
+          "لخفض تكاليف التقييم",
+          "لزيادة دقة النموذج"
         ],
-        "answer": 2,
-        "explain": "GPT-4V هو نموذج متعدد الوسائط يمكنه معالجة النصوص والصور، بينما النماذج الأخرى مخصصة لمعالجة النصوص فقط."
-      },
-      {
-        "q": "ما هو الخطوة الأولى في دمج الذكاء الاصطناعي متعدد الوسائط في تطبيق؟",
-        "options": [
-          "اخيار النموذج",
-          "تهيئة البيانات",
-          "تحديد متطلبات المشروع",
-          "اختبار الأداء"
-        ],
-        "answer": 2,
-        "explain": "الخطوة الأولى هي تحديد متطلبات المشروع لفهم أنواع البيانات التي سيعمل عليها التطبيق والوظائف التي يجب أن يؤديها النموذج متعدد الوسائط."
+        "answer": 1,
+        "explain": "استخدام مجموعة بيانات اختبار منفصلة يسمح بتقييم أداء النموذج على بيانات لم يرها من قبل، مما يحدد ما إذا كان قد تعلم بشكل صحيح أم لا بدلاً من مجرد حفظ البيانات التدريبية."
       }
     ],
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-12"
   }
 }

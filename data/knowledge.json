@@ -1,6 +1,126 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-12-تحسين-أداء-نماذج-اللغة-الكبيرة-باستخدام-تقنيات-الض",
+      "title": "تحسين أداء نماذج اللغة الكبيرة باستخدام تقنيات الضبط الدقيق",
+      "titleEn": "Improving Large Language Model Performance with Fine-tuning Techniques",
+      "why": "يساعد ضبط النماذج الدقيق على تخصيص نماذج اللغة الكبيرة لمهام محددة، مما يزيد من دقتها وكفاءتها ويلبي احتياجات التطبيقات المتخصصة بشكل أفضل.",
+      "whyEn": "Fine-tuning helps customize large language models for specific tasks, increasing their accuracy and efficiency while better meeting the needs of specialized applications.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "تحديد متطلبات المهمة",
+          "detail": "حدد بوضوح المهمة التي تريد تحسين النموذج لها، مثل الترجمة، التلخيص، أو الإجابة على أسئلة متخصصة. حدد المقاييس التي ستستخدمها لتقييم الأداء."
+        },
+        {
+          "title": "جمع بيانات تدريب مناسبة",
+          "detail": "اجمع مجموعة بيانات تدريجية عالية الجودة تتعلق بمهمتك المحددة. يجب أن تكون هذه البيانات متنوعة وتغطي جميع السيناريوهات المحتملة التي قد يواجهها النموذج."
+        },
+        {
+          "title": "اختيار استراتيجية الضبط",
+          "detail": "اختر بين الضبط الكامل أو الضبط الجزئي. الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة للنموذج الأصلي، بينما يسمح الضبط الكامل بتخصيص أعمق."
+        },
+        {
+          "title": "تنفيذ عملية الضبط",
+          "detail": "استخدم مكتبات مثل Hugging Face Transformers أو PyTorch لتنفيذ عملية الضبط. حدد المعلمات المناسبة مثل معدل التعلم، حجم الدفعة، وعدد التكرارات."
+        },
+        {
+          "title": "تقييم النموذج المضبوط",
+          "detail": "قم بتقييم أداء النموذج المضبوط باستخدام مجموعة بيانات اختبار منفصلة. قارن النتائج بالنموذج الأصلي لتحديد التحسينات التي تم تحقيقها."
+        },
+        {
+          "title": "ضبط المعلمات النهائية",
+          "detail": "بناءً على نتائج التقييم، قم بضبط المعلمات الإضافية أو إعادة عملية الضبط إذا لزم الأمر. قم بتخزين النموذج النهائي للاستخدام في التطبيق الخاص بك."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define Task Requirements",
+          "detail": "Clearly define the task you want to improve the model for, such as translation, summarization, or answering specialized questions. Specify the metrics you'll use to evaluate performance."
+        },
+        {
+          "title": "Gather Appropriate Training Data",
+          "detail": "Collect a high-quality task-specific dataset that relates to your specific task. This data should be diverse and cover all possible scenarios the model might encounter."
+        },
+        {
+          "title": "Choose a Fine-tuning Strategy",
+          "detail": "Choose between full fine-tuning or partial fine-tuning. Partial fine-tuning is more efficient and preserves the model's general knowledge, while full fine-tuning allows for deeper customization."
+        },
+        {
+          "title": "Implement the Fine-tuning Process",
+          "detail": "Use libraries like Hugging Face Transformers or PyTorch to implement the fine-tuning process. Set appropriate parameters such as learning rate, batch size, and number of epochs."
+        },
+        {
+          "title": "Evaluate the Fine-tuned Model",
+          "detail": "Evaluate the performance of the fine-tuned model using a separate test dataset. Compare the results with the original model to identify the improvements achieved."
+        },
+        {
+          "title": "Final Parameter Tuning",
+          "detail": "Based on evaluation results, adjust additional parameters or re-run the fine-tuning process if necessary. Store the final model for use in your application."
+        }
+      ],
+      "code": "from transformers import Trainer, TrainingArguments\nfrom transformers import AutoModelForSequenceClassification, AutoTokenizer\n\n# Load model and tokenizer\nmodel = AutoModelForSequenceClassification.from_pretrained('bert-base-uncased')\ntokenizer = AutoTokenizer.from_pretrained('bert-base-uncased')\n\n# Prepare training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=64,\n    warmup_steps=500,\n    weight_decay=0.01,\n    logging_dir='./logs',\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=eval_dataset\n)\n\n# Start fine-tuning\ntrainer.train()",
+      "resources": [
+        {
+          "name": "Hugging Face Fine-tuning Documentation",
+          "url": "https://huggingface.co/docs/transformers/training"
+        },
+        {
+          "name": "PEFT Paper",
+          "url": "https://arxiv.org/abs/2106.09685"
+        },
+        {
+          "name": "DeepLearning.AI Fine-tuning Course",
+          "url": "https://www.deeplearning.ai/short-courses/fine-tuning-large-language-models/"
+        }
+      ],
+      "tags": [
+        "ضبط دقيق",
+        "نماذج لغة",
+        "تحسين الأداء",
+        "تعلم عميق"
+      ],
+      "quickRef": "تحسين نماذج اللغة الكبيرة: تحديد المهمة، جمع البيانات، اختيار استراتيجية الضبط، التنفيذ، التقييم، والضبط النهائي.",
+      "quickRefEn": "Improving large language models: define task, gather data, choose strategy, implement, evaluate, final tuning.",
+      "quiz": [
+        {
+          "q": "ما هو الفرق الرئيسي بين الضبط الكامل والضبط الجزئي للنماذج اللغوية الكبيرة؟",
+          "options": [
+            "الضبط الكامل أسرع من الضبط الجزئي",
+            "الضبط الكامل يحافظ على المعرفة العامة بينما الضبط الجزئي لا يفعل ذلك",
+            "الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة",
+            "لا يوجد فرق بينهما"
+          ],
+          "answer": 2,
+          "explain": "الضبط الجزئي أكثر كفاءة ويحافظ على المعرفة العامة للنموذج الأصلي بينما يسمح بتخصيص النموذج للمهمة المحددة، بينما الضبط الكامل يتطلب إعادة تدريب جميع المعلمات."
+        },
+        {
+          "q": "ما هو العامل الأهم الذي يجب مراعاته عند جمع بيانات التدريب لعملية الضبط الدقيق؟",
+          "options": [
+            "حجم البيانات فقط",
+            "تنوع البيانات وجودتها",
+            "سرعة الوصول إلى البيانات",
+            "تكلفة تخزين البيانات"
+          ],
+          "answer": 1,
+          "explain": "تنوع البيانات وجودتها هو العامل الأهم، حيث يجب أن تكون البيانات متنوعة وتغطي جميع السيناريوهات المحتملة التي قد يواجهها النموذج، وأن تكون عالية الجودة لضمان نتائج جيدة."
+        },
+        {
+          "q": "لماذا من المهم استخدام مجموعة بيانات اختبار منفصلة لتقييم النموذج المضبوط؟",
+          "options": [
+            "لزيادة سرعة التقييم",
+            "لتحديد ما إذا كان النموذج قد تعلم بشكل صحيح أم لا",
+            "لخفض تكاليف التقييم",
+            "لزيادة دقة النموذج"
+          ],
+          "answer": 1,
+          "explain": "استخدام مجموعة بيانات اختبار منفصلة يسمح بتقييم أداء النموذج على بيانات لم يرها من قبل، مما يحدد ما إذا كان قد تعلم بشكل صحيح أم لا بدلاً من مجرد حفظ البيانات التدريبية."
+        }
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
       "id": "k-2026-12-10-دمج-الذكاء-الاصطناعي-متعدد-الوسائط-في-التطبيقات",
       "title": "دمج الذكاء الاصطناعي متعدد الوسائط في التطبيقات",
       "titleEn": "Integrating Multimodal AI in Applications",
