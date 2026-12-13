@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-13-بناء-وكيل-ذكاء-اصطناعي-بسيط",
+      "title": "بناء وكيل ذكاء اصطناعي بسيط",
+      "titleEn": "Building a Simple AI Agent",
+      "why": "يساعدك بناء وكيل ذكاء اصطناعي بسيط على أتممة المهام المتكررة تلقائيًا وتوفير الوقت والجهد. يمكن للوكلاء الذكيين التعامل مع المهام المعقدة مثل جدولة الاجتماعات، وتصفية البريد الإلكتروني، وتنفيذ المهام عبر التطبيقات المختلفة.",
+      "whyEn": "Building a simple AI agent helps you automate repetitive tasks and save time and effort. Smart agents can handle complex tasks like scheduling meetings, filtering emails, and executing tasks across different applications.",
+      "difficulty": "beginner",
+      "track": "building",
+      "steps": [
+        {
+          "title": "تحديد هدف الوكيل",
+          "detail": "حدد المهمة المحددة التي سيقوم بها الوكيل، مثل جدولة الاجتماعات تلقائيًا بناءً على توفر الأفراد."
+        },
+        {
+          "title": "اختيار النموذج المناسب",
+          "detail": "اختر نموذج لغة كبير مناسب للمهمة، مثل GPT-4 أو Claude، بناءً على متطلبات الدقة والسرعة."
+        },
+        {
+          "title": "تصميم منطق الوكيل",
+          "detail": "أنشئ منطقًا يحدد كيفية تفاعل الوكيل مع المدخلات والمخرجات، بما في ذلك قرارات الشرط والمعالجة."
+        },
+        {
+          "title": "تنفيذ الوكيل",
+          "detail": "اكتب الكود الذي ينفذ منطق الوكيل باستخدام واجهات برمجة التطبيقات (APIs) الخاصة بالنموذج المختار."
+        },
+        {
+          "title": "اختبار وتحسين",
+          "detail": "اختبر الوكيل في سيناريوهات مختلفة وقم بتحسين أدائه بناءً على النتائج."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define the agent's goal",
+          "detail": "Identify the specific task the agent will perform, such as automatically scheduling meetings based on people's availability."
+        },
+        {
+          "title": "Choose the appropriate model",
+          "detail": "Select a suitable large language model for the task, such as GPT-4 or Claude, based on accuracy and speed requirements."
+        },
+        {
+          "title": "Design the agent's logic",
+          "detail": "Create logic that defines how the agent will interact with inputs and outputs, including conditional decisions and processing."
+        },
+        {
+          "title": "Implement the agent",
+          "detail": "Write code that implements the agent's logic using APIs of the chosen model."
+        },
+        {
+          "title": "Test and improve",
+          "detail": "Test the agent in various scenarios and improve its performance based on the results."
+        }
+      ],
+      "code": "import openai\n\ndef schedule_agent(user_input, participants):\n    # Initialize the OpenAI API\n    openai.api_key = 'YOUR_API_KEY'\n    \n    # Create prompt for the agent\n    prompt = f\"Based on the following input: '{user_input}' and participants: {participants}, suggest meeting times.\"\n    \n    # Get response from the model\n    response = openai.ChatCompletion.create(\n        model=\"gpt-4\",\n        messages=[\n            {\"role\": \"system\", \"content\": \"You are a meeting scheduling assistant. Analyze the input and suggest appropriate meeting times.\"},\n            {\"role\": \"user\", \"content\": prompt}\n        ]\n    )\n    \n    return response.choices[0].message['content']\n\n# Example usage\nuser_input = \"Schedule a team meeting for project discussion\"\nparticipants = [\"Alice\", \"Bob\", \"Charlie\"]\nsuggestion = schedule_agent(user_input, participants)\nprint(suggestion)",
+      "resources": [
+        {
+          "name": "OpenAI API Documentation",
+          "url": "https://platform.openai.com/docs"
+        },
+        {
+          "name": "LangChain Framework",
+          "url": "https://python.langchain.com/"
+        },
+        {
+          "name": "AI Agent Patterns",
+          "url": "https://www.patterns.app/patterns/ai-agent"
+        }
+      ],
+      "tags": [
+        "وكيل ذكاء اصطناعي",
+        "أتمتة",
+        "نماذج لغة",
+        "تطبيقات"
+      ],
+      "quickRef": "وكيل ذكاء اصطناعي: برنامج يقوم بأتممة المهام تلقائيًا باستخدام نماذج لغة كبيرة.",
+      "quickRefEn": "AI Agent: A program that automates tasks using large language models.",
+      "quiz": [
+        {
+          "q": "ما هو الخطوة الأولى في بناء وكيل ذكاء اصطناعي؟",
+          "options": [
+            "اختيار النموذج المناسب",
+            "تحديد هدف الوكيل",
+            "تصميم منطق الوكيل",
+            "تنفيذ الوكيل"
+          ],
+          "answer": 1,
+          "explain": "الخطوة الأولى هي تحديد الهدف الذي سيقوم به الوكيل، لأن هذا يحدد باقي متطلبات التصميم والتنفيذ."
+        },
+        {
+          "q": "ما هو دور واجهة برمجة التطبيقات (API) في بناء الوكيل؟",
+          "options": [
+            "توفير واجهة مستخدم رسومية",
+            "الاتصال بنموذج اللغة الكبير",
+            "تخزين البيانات",
+            "تحسين الأداء"
+          ],
+          "answer": 1,
+          "explain": "واجهة برمجة التطبيقات (API) تسمح للوكيل بالاتصال بنموذج اللغة الكبير واستخدام قدراته في المعالجة والرد."
+        },
+        {
+          "q": "ما هو أهم عامل يجب مراعاته عند اختيار نموذج اللغة للوكيل؟",
+          "options": [
+            "سعر النموذج فقط",
+            "دقة النموذج ومتطلبات السرعة",
+            "سهولة استخدام النموذج",
+            "لغة البرمجة المستخدمة"
+          ],
+          "answer": 1,
+          "explain": "عند اختيار نموذج اللغة للوكيل، يجب مراعاة الدقة ومتطلبات السرعة لأنها تؤثر بشكل مباشر على أداء الوكيل وقدرته على أداء المهام المطلوبة."
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "k-2026-12-12-تحسين-أداء-نماذج-اللغة-الكبيرة-باستخدام-تقنيات-الض",
       "title": "تحسين أداء نماذج اللغة الكبيرة باستخدام تقنيات الضبط الدقيق",
       "titleEn": "Improving Large Language Model Performance with Fine-tuning Techniques",
