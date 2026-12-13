@@ -1,13 +1,13 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T03:02:36.748Z",
+  "generatedAt": "2026-12-13T20:11:45.477Z",
   "news": [
     {
       "id": "n-2026-12-13-1",
       "title": "إطلاق GPT-6.3 Astra: النموذج الرائد الجديد من OpenAI",
       "titleEn": "Launch of GPT-6.3 Astra: OpenAI's New Flagship Model",
-      "summary": "أطلقت OpenAI نموذجها الجديد GPT-6.3 Astra، وهو النموذج الرائد المصمم للتعامل مع المهام الأكثر تعقيداً. يوفر هذا النموذج قدرات محسنة في المعالجة والاستدلال.",
-      "summaryEn": "OpenAI has launched GPT-6.3 Astra, its new flagship model designed to handle the most complex tasks. This model offers enhanced capabilities in processing and reasoning.",
+      "summary": "أطلقت OpenAI نموذجها الجديد GPT-6.3 Astra كنموذجها الرائد المصمم لأصعب المهام. يمثل هذا النموذج تقدمًا كبيرًا في قدرات الذكاء الاصطناعي ويوفر أداءً متفوقًا في مجموعة واسعة من المهام المعقدة.",
+      "summaryEn": "OpenAI has launched GPT-6.3 Astra as its new flagship model designed for the most challenging tasks. This model represents a significant advancement in AI capabilities and offers superior performance across a wide range of complex tasks.",
       "category": "models",
       "importance": 5,
       "source": {
@@ -17,25 +17,11 @@
       "publishedAt": "2026-12-11"
     },
     {
-      "id": "n-2026-12-13-3",
-      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية مع نموذج أنثروبيك ميثوس",
-      "titleEn": "Chinese Open-Source AI Matches Anthropic's Mythos in Cyber Attacks",
-      "summary": "أظهرت الاختبارات البريطانية أن نموذج Kimi من Moonshot AI المفتوح المصدر يتفاوض في الهجمات الإلكترونية بنفس فعالية نموذج Mythos المقيد من Anthropic، مما يمثل تطوراً مهماً في قدرات الذكاء الاصطناعي المفتوح.",
-      "summaryEn": "UK tests show that Moonshot AI's open-weight Kimi model matches Anthropic's restricted Mythos model in cyber-attack capabilities, representing a significant development in open-source AI capabilities.",
-      "category": "models",
-      "importance": 5,
-      "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
-      },
-      "publishedAt": "2026-12-09"
-    },
-    {
       "id": "n-2026-12-13-6",
       "title": "تقييم DeepSeek البالغ 250 مليار دولار للاكتتاب العام",
       "titleEn": "DeepSeek's $250 Billion Valuation for IPO",
-      "summary": "يستهدف DeepSeek تقييماً بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو تقريباً ثلاثة أضعاف تقييمه في أكتوبر، مما يمثل نمواً هائلاً في القيمة.",
-      "summaryEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation, representing massive growth in value.",
+      "summary": "أفاد مصادر أن DeepSeek تستهدف تقييمًا يبلغ 250 مليار دولار في الاكتتاب العام المخطط له في شنغهاي بحلول أوائل فبراير. يمثل هذا التقييم زيادة ثلاثية تقريبًا عن تقييم أكتوبر.",
+      "summaryEn": "Sources report that DeepSeek is targeting a $250 billion valuation for its planned Shanghai IPO by early February. This valuation represents nearly a threefold increase from its October valuation.",
       "category": "companies",
       "importance": 5,
       "source": {
@@ -46,24 +32,10 @@
     },
     {
       "id": "n-2026-12-13-2",
-      "title": "اكتشاف 146 ثغرة في Firefox باستخدام GPT-6 Cyber",
-      "titleEn": "Discovery of 146 Firefox Bugs Using GPT-6 Cyber",
-      "summary": "أبلغت Mozilla عن اكتشاف 146 ثغرة في Firefox خلال ثلاثة أسابيع فقط من الاختبار باستخدام GPT-6 Cyber، مما يظهر فعالية الذكاء الاصطناعي في اكتشاف الثغرات الأمنية.",
-      "summaryEn": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber, demonstrating the effectiveness of AI in discovering security vulnerabilities.",
-      "category": "tools",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "publishedAt": "2026-12-11"
-    },
-    {
-      "id": "n-2026-12-13-4",
-      "title": "شراكة بين OpenAI و Moonshot لمنع الضرر المرتبط بالعنف",
-      "titleEn": "Partnership Between OpenAI and Moonshot to Prevent Violence-Related Harm",
-      "summary": "تعاونت OpenAI و Moonshot لتعزيز إجراءات السلامة في ChatGPT من خلال تحذيرات داخل المحادثة وتدخلات مبكرة لمنع الضرر المرتبط بالعنف.",
-      "summaryEn": "OpenAI and Moonshot are collaborating to strengthen ChatGPT safeguards with in-chat warnings and early interventions to prevent violence-related harm.",
+      "title": "التعاون بين OpenAI و Moonshot لمنع الضرر المرتبط بالعنف",
+      "titleEn": "OpenAI and Moonshot Partner to Prevent Violence-Related Harm",
+      "summary": "أعلنت OpenAI عن شراكة استراتيجية مع Moonshot لتعزيز آليات الحماية في ChatGPT من خلال تحذيرات داخل المحادثة وتدخلات مبكرة. تهدف هذه الشراكة إلى تقليل الضرر المحتمل الذي قد ينتج عن استخدام الذكاء الاصطناعي في سياقات عنيفة.",
+      "summaryEn": "OpenAI announced a strategic partnership with Moonshot to enhance ChatGPT safeguards through in-chat warnings and early interventions. This partnership aims to reduce potential harm from AI use in violent contexts.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -73,25 +45,25 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "id": "n-2026-12-13-5",
-      "title": "حلول Google DeepMind للاكتظاظ الشبكة الكهربائية",
-      "titleEn": "Google DeepMind's Solutions for Power Grid Congestion",
-      "summary": "طور Google DeepMind نظامي CANOS-PST و CANOS-S للمساعدة مشغلي الشبكة الكهربائية على تخفيف الاكتظاظ في الميلي ثانية، مما يحسن من استقرار الشبكة.",
-      "summaryEn": "Google DeepMind has developed CANOS-PST and CANOS-S systems to help grid operators relieve power grid congestion in milliseconds, improving grid stability.",
-      "category": "tools",
+      "id": "n-2026-12-13-3",
+      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية مع نموذج أنثروبيك ميثوس",
+      "titleEn": "Chinese Open-Source AI Matches Anthropic's Mythos in Cyber Attacks",
+      "summary": "كشفت الاختبارات في المملكة المتحدة أن نماذج الذكاء الاصطناعي الصينية المفتوحة المصدر، مثل Kimi K3.1 Pro من Moonshot، بلغت مستوى الأداء في الهجمات الإلكترونية مقارنة بنماذج أنثروبيك ميثوس المقيدة في الولايات المتحدة. هذا التطور يثير مخاوف أمنية جديدة.",
+      "summaryEn": "UK tests revealed that Chinese open-source AI models, like Moonshot's Kimi K3.1 Pro, have reached comparable performance levels in cyber attacks compared to restricted Anthropic Mythos models in the US. This development raises new security concerns.",
+      "category": "other",
       "importance": 4,
       "source": {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5"
       },
       "publishedAt": "2026-12-11"
     },
     {
-      "id": "n-2026-12-13-7",
-      "title": "دعوى نيويورك تايمز ضد xAI بخصوص نموذج Grok",
-      "titleEn": "New York Times Sues xAI Over Grok Model",
-      "summary": "رفعت نيويورك تايمز دعوى ضد xAI، طالبة تدمير نماذج Grok المزعوم تدريبها على محتوى محمي بحقوق النشر، مما يثير قضايا مهمة حول حقوق الملكية الفكرية في الذكاء الاصطناعي.",
-      "summaryEn": "The New York Times has sued xAI, seeking destruction of Grok models allegedly trained on its copyrighted content, raising important intellectual property issues in AI.",
+      "id": "n-2026-12-13-8",
+      "title": "نيويورك تايمز ترفع دعوى ضد xAI حول نماذج Grok",
+      "titleEn": "New York Times Sues xAI Over Grok Models",
+      "summary": "رفعت صحيفة نيويورك تايمز دعوى ضد وحدة SpaceXAI الخاصة بماسك، متهمة إياها بتدريب نماذج Grok على محتوى محمي بحقوق النشر. تطلب الصحيفة تدمير النماذج التي تم تدريبها باستخدام موادها.",
+      "summaryEn": "The New York Times has filed a lawsuit against Musk's SpaceXAI unit, accusing it of training Grok models on its copyrighted content. The newspaper is seeking the destruction of models trained using its material.",
       "category": "regulation",
       "importance": 4,
       "source": {
@@ -101,13 +73,69 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "id": "n-2026-12-13-8",
-      "title": "إطلاق Qwen-SVG: نموذج متعدد الوسائط من علي بابا",
-      "titleEn": "Launch of Qwen-SVG: Alibaba's Multimodal Model",
-      "summary": "كشفت فريق Qwen من علي بابا عن نموذج Qwen-SVG الذي يولد الصور، الرسوم المتحركة، النص والأصوات ككود، مما يمثل تقدماً في توليد المحتوى المتعدد الوسائط.",
-      "summaryEn": "Alibaba's Qwen team unveiled Qwen-SVG, an AI model that generates images, animation, text, and sound as code, representing advancement in multimodal content generation.",
-      "category": "models",
+      "id": "n-2026-12-13-11",
+      "title": "Character.ai تبيع بيانات المستخدمين الشخصية",
+      "titleEn": "Character.ai Seeks to Sell User Personal Data",
+      "summary": "تسعى شركة Character.ai، التي تمر بإجراءات إفلاس، لبيع ملايين محادثات المستخدمين الشخصية. يثير هذا الإجراء مخاوف كبيرة بشأن خصوصية المستخدمين واستخدام بياناتهم.",
+      "summaryEn": "Character.ai, now in bankruptcy proceedings, wants to sell millions of user chat conversations. This action raises significant concerns about user privacy and data usage.",
+      "category": "other",
       "importance": 4,
+      "source": {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"
+      },
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "n-2026-12-13-4",
+      "title": "اكتشاف 146 ثغرة في Firefox باستخدام GPT-6 Cyber",
+      "titleEn": "Discovery of 146 Firefox Bugs Using GPT-6 Cyber",
+      "summary": "أبلغت Mozilla عن اكتشاف 146 ثغرة في Firefox خلال ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber من OpenAI. يوضح هذا التطبيق العملي للذكاء الاصطناعي في اكتشاف الثغرات الأمنية فائدته في تعزيز أمان البرمجيات.",
+      "summaryEn": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with OpenAI's GPT-6 Cyber. This practical application of AI in vulnerability detection demonstrates its value in enhancing software security.",
+      "category": "other",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-13-5",
+      "title": "Google DeepMind تطلق أنظمة جديدة لتخفيف拥 الشبكة الكهربائية",
+      "titleEn": "Google DeepMind Launches New Systems to Alleviate Power Grid Congestion",
+      "summary": "قدمت Google DeepMind أنظمة CANOS-PST و CANOS-S للمساعدة مشغلي الشبكة الكهربائية على تخفيف الازدحام في أجزاء من الثانية. هذه الأنظمة تمثل تطبيقًا مهمًا للذكاء الاصطناعي في البنية التحتية الحيوية.",
+      "summaryEn": "Google DeepMind introduced CANOS-PST and CANOS-S systems to help grid operators relieve power grid congestion in milliseconds. These systems represent an important application of AI in critical infrastructure.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-13-7",
+      "title": "Tesla تضيف Grok إلى سياراتها وتطلب تشغيله على خوادم xAI",
+      "titleEn": "Tesla Adds Grok to Its Vehicles, Requests xAI Cloud Servers",
+      "summary": "أضافت Tesla نموذج Grok من xAI إلى سياراتها Model 3 و Model Y، مع طلب تشغيل النموذج على خوادم سحابة xAI بدلاً من رقائق السيارة. يمثل هذا التكامل خطوة مهمة في دمج الذكاء الاصطناعي في السيارات.",
+      "summaryEn": "Tesla has added xAI's Grok model to its Model 3 and Model Y vehicles, requesting the model run on xAI cloud servers rather than car chips. This integration represents a significant step in embedding AI in vehicles.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5"
+      },
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "n-2026-12-13-9",
+      "title": "Alibaba تطلق Qwen-SVG: نموذج متعدد الوسائط للصور والرسوم المتحركة",
+      "titleEn": "Alibaba Launches Qwen-SVG: Multimodal Model for Images and Animation",
+      "summary": "كشفت فريق Qwen في Alibaba عن نموذج Qwen-SIV الذي يولد الصور والرسوم المتحركة والنص والصوت ككود. يمثل هذا النموذج تقدمًا في نماذج الذكاء الاصطناعي متعددة الوسائط.",
+      "summaryEn": "Alibaba's Qwen team unveiled Qwen-SVG, an AI model that generates images, animation, text, and sound as code. This model represents advancement in multimodal AI models.",
+      "category": "models",
+      "importance": 3,
       "source": {
         "name": "Qwen (news)",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
@@ -116,31 +144,31 @@
     },
     {
       "id": "n-2026-12-13-10",
-      "title": "مشاريع Mistral الجديدة: Le Chonk و Voxtral 3",
-      "titleEn": "Mistral's New Projects: Le Chonk and Voxtral 3",
-      "summary": "أطلقت Mistral نموذج Le Chonk المفتوح المصدر ونموذج Voxtral 3 القادر على الاستماع والتفكير والتحدث والعمل، مما يمثل توسعاً في قدرات النماذج المفتوحة.",
-      "summaryEn": "Mistral has released open-source Le Chonk model and Voxtral 3 capable of listening, reasoning, speaking, and acting, representing expansion in open model capabilities.",
-      "category": "models",
-      "importance": 4,
+      "title": "الذكاء الاصطناعي يكتب ما يعادل الإنترنت العام كل 15 يومًا",
+      "titleEn": "AI Writes Equivalent of Public Internet Every 15 Days",
+      "summary": "أظهرت الدراسات أن الذكاء الاصطناعي يولد محتوى يعادل حجم الإنترنت العام كل 15 يومًا تقريبًا. هذا الإنتاج الضخم يثير أسئلة حول جودة المحتوى وتأثيره على المعلومات المتاحة.",
+      "summaryEn": "Studies show that AI generates content equivalent to the entire public internet approximately every 15 days. This massive output raises questions about content quality and its impact on available information.",
+      "category": "other",
+      "importance": 3,
       "source": {
-        "name": "Mistral AI",
-        "url": "https://mistral.ai/news/mistral-large-4-oss/"
+        "name": "Hacker News",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
       },
       "publishedAt": "2026-12-13"
     },
     {
-      "id": "n-2026-12-13-9",
-      "title": "مقارنة GLM-5.5: Z.ai ضد GPT-6.3 Astra",
-      "titleEn": "GLM-5.5 Comparison: Z.ai vs GPT-6.3 Astra",
-      "summary": "كشفت التحليلات أن GLM-5.5 من Z.ai يظهر أداء قريباً من GPT-6.3 Astra في العديد من المهام، مع وجود فروق في سرعة المعالجة عبر نقاط النهاية المختلفة.",
-      "summaryEn": "Analysis shows Z.ai's GLM-5.5 performs closely to GPT-6.3 Astra in many tasks, with processing speed variations across different endpoints.",
+      "id": "n-2026-12-13-12",
+      "title": "GLM 5.4: المقاييس والقدرات الجديدة من Z.ai",
+      "titleEn": "GLM 5.4: New Benchmarks and Capabilities from Z.ai",
+      "summary": "كشفت Z.ai عن مقاييس جديدة لـ GLM 5.4، مع وجود فجوات تصل إلى 7x في سرعة المهام عبر 12 نقطة واجهة برمجة التطبيقات. يمثل هذا النموذج تطورًا مهمًا في نماذج الذكاء الاصطناعي الصينية.",
+      "summaryEn": "Z.ai revealed new benchmarks for GLM 5.4, with up to 7x gaps in task speed across 12 API endpoints. This model represents an important development in Chinese AI models.",
       "category": "models",
       "importance": 3,
       "source": {
         "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5S2tUcmJkdzBlenhjWkg5LTNHUlAybUlJWGJiUFBxekk5cGV2UzJCZ2FOWUFqLVFjUExUbU9BaWNWc0daaUZtWVJLNVhUNjI0M1Q3U3BoUEJwUjd1U3c?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41cU9IVGhFQU5kLVJDLWZUN19aQWFLQmVObzlzRUllOVlsQ01JQmVIcWlqekFaMm5EdU5ObmJkZGwteThmc2xPS1JTUk9JSms?oc=5"
       },
-      "publishedAt": "2026-12-11"
+      "publishedAt": "2026-12-09"
     }
   ],
   "models": [
@@ -149,8 +177,8 @@
       "name": "GPT-6.3 Astra",
       "org": "OpenAI",
       "releaseDate": "2026-12-11",
-      "highlights": "نموذج رائد مصمم للمهام المعقدة، مع قدرات محسنة في المعالجة والاستدلال",
-      "highlightsEn": "Flagship model designed for complex tasks, with enhanced processing and reasoning capabilities",
+      "highlights": "نموذج OpenAI الرائد المصمم لأصعب المهام، يقدم أداءً متفوقًا في مجموعة واسعة من المهام المعقدة.",
+      "highlightsEn": "OpenAI's flagship model designed for the most challenging tasks, offering superior performance across a wide range of complex tasks.",
       "specs": {
         "context": "1M"
       },
@@ -161,8 +189,8 @@
       "name": "Kimi K3.1 Pro",
       "org": "Moonshot",
       "releaseDate": "2026-12-11",
-      "highlights": "نموذج مفتوح المصدر يتفاوض في الهجمات الإلكترونية بنفس فعالية نموذج Mythos المقيد",
-      "highlightsEn": "Open-weight model that matches restricted Mythos model in cyber-attack capabilities",
+      "highlights": "نموذج صيني مفتوح المصدر يتفاوز في اختبارات الهجمات الإلكترونية نماذج أنثروبيك ميثوس المقيدة في الولايات المتحدة.",
+      "highlightsEn": "Chinese open-source model that outperforms restricted Anthropic Mythos models in the US in cyber attack tests.",
       "specs": {
         "context": "Unknown"
       },
@@ -170,47 +198,47 @@
     },
     {
       "id": "m-2026-12-13-3",
-      "name": "Qwen-SVG",
-      "org": "Alibaba",
-      "releaseDate": "2026-12-11",
-      "highlights": "نموذج متعدد الوسائط يولد الصور، الرسوم المتحركة، النص والأصوات ككود",
-      "highlightsEn": "Multimodal model that generates images, animation, text, and sound as code",
-      "specs": {
-        "context": "Unknown"
-      },
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
-    },
-    {
-      "id": "m-2026-12-13-4",
-      "name": "Mistral Large 4/Le Chonk",
-      "org": "Mistral",
-      "releaseDate": "2026-10-06",
-      "highlights": "نموذج مفتوح المصدر مصمم للمبرمجين وموثوق من قبل المدافعين عن الأمن",
-      "highlightsEn": "Open-source model designed for coders and trusted by security defenders",
-      "specs": {
-        "context": "Unknown"
-      },
-      "url": "https://mistral.ai/news/mistral-large-4/"
-    },
-    {
-      "id": "m-2026-12-13-5",
-      "name": "GLM-5.4",
+      "name": "GLM 5.4",
       "org": "Z.ai",
       "releaseDate": "2026-12-09",
-      "highlights": "يعمل على 12 نقطة نهاية API مع فروق تصل إلى 7x في سرعة المهام",
-      "highlightsEn": "Runs on 12 API endpoints with up to 7x gaps in task speed",
+      "highlights": "نموذج صيني يعمل على 12 نقطة واجهة برمجة التطبيقات مع فجوات تصل إلى 7x في سرعة المهام.",
+      "highlightsEn": "Chinese model running on 12 API endpoints with up to 7x gaps in task speed.",
       "specs": {
         "context": "Unknown"
       },
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41cU9IVGhFQU5kLVJDLWZUN19aQWFLQmVObzlzRUllOVlsQ01JQmVIcWlqekFaMm5EdU5ObmJkZGwteThmc2xPS1JTUk9JSms?oc=5"
     },
     {
+      "id": "m-2026-12-13-4",
+      "name": "Qwen-SVG",
+      "org": "Alibaba",
+      "releaseDate": "2026-12-11",
+      "highlights": "نموذج متعدد الوسائط يولد الصور والرسوم المتحركة والنص والصوت ككود.",
+      "highlightsEn": "Multimodal model that generates images, animation, text, and sound as code.",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+    },
+    {
+      "id": "m-2026-12-13-5",
+      "name": "Qwen4 35B A3B",
+      "org": "Alibaba",
+      "releaseDate": "2026-12-08",
+      "highlights": "نموذج مفتوح متعدد الوسائط مع سياق 1 مليونトークن.",
+      "highlightsEn": "Open multimodal model with 1M-token context.",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0Y5RUtwYW0tZWYwaldBczZxaDI5N3JwSjU0MUVMc1EzSTZRUTctOEdzTl81eTBZT2RkUUdTSEVhSUpkWHNsWGZDWGZCZEdvVEY3R0YyOFc5bUxBNXN1VDgyYUs3NUhyM19mbWNZUmFVTEhFQzFpNEJHOW85UExiM3h2bTFOaXhIcG5DcTgtS1pTY0VTc1JpN3IwWQ?oc=5"
+    },
+    {
       "id": "m-2026-12-13-6",
-      "name": "DeepSeek V3.2",
+      "name": "DeepSeek-V3.2",
       "org": "DeepSeek",
       "releaseDate": "2026-12-08",
-      "highlights": "تجاوز 13.55M تنزيلات، ستة مرات أكثر من نموذج OpenAI",
-      "highlightsEn": "Exceeded 13.55M downloads, six times more than OpenAI's model",
+      "highlights": "نموذج حقق أكثر من 13.55 مليون تنزيل، ستة مرات أكثر من نموذج OpenAI.",
+      "highlightsEn": "Model that achieved over 13.55 million downloads, six times more than OpenAI's model.",
       "specs": {
         "context": "Unknown"
       },
@@ -220,22 +248,22 @@
   "highlights": [
     {
       "id": "h-2026-12-13-1",
-      "text": "تستهدف DeepSeek تقييماً بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو تقريباً ثلاثة أضعاف تقييمه في أكتوبر",
-      "textEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation",
+      "text": "تستهدف DeepSeek تقييمًا يبلغ 250 مليار دولار في الاكتتاب العام المخطط له في شنغهاي، مما يمثل زيادة ثلاثية تقريبًا عن تقييم أكتوبر.",
+      "textEn": "DeepSeek is targeting a $250 billion valuation for its planned Shanghai IPO, representing nearly a threefold increase from its October valuation.",
       "level": "critical",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
     },
     {
       "id": "h-2026-12-13-2",
-      "text": "تعاونت OpenAI و Moonshot لتعزيز إجراءات السلامة في ChatGPT من خلال تحذيرات داخل المحادثة وتدخلات مبكرة",
-      "textEn": "OpenAI and Moonshot are collaborating to strengthen ChatGPT safeguards with in-chat warnings and early interventions",
+      "text": "أعلنت OpenAI عن شراكة استراتيجية مع Moonshot لتعزيز آليات الحماية في ChatGPT من خلال تحذيرات داخل المحادثة وتدخلات مبكرة.",
+      "textEn": "OpenAI announced a strategic partnership with Moonshot to enhance ChatGPT safeguards through in-chat warnings and early interventions.",
       "level": "info",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
       "id": "h-2026-12-13-3",
-      "text": "رفعت نيويورك تايمز دعوى ضد xAI، طالبة تدمير نماذج Grok المزعوم تدريبها على محتوى محمي بحقوق النشر",
-      "textEn": "The New York Times has sued xAI, seeking destruction of Grok models allegedly trained on its copyrighted content",
+      "text": "رفعت صحيفة نيويورك تايمز دعوى ضد وحدة SpaceXAI الخاصة بماسك، متهمة إياها بتدريب نماذج Grok على محتوى محمي بحقوق النشر.",
+      "textEn": "The New York Times has filed a lawsuit against Musk's SpaceXAI unit, accusing it of training Grok models on its copyrighted content.",
       "level": "warning",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2xaTGtvbWluUk5qbm9EaDc1Y3hYNzVrNnV2Mk5obkFVZkp0SkRRckhsWHkzTkl1SnZfZzVZZkk3RDVvVmVNTU1EU2lXZ3JaREp3YVhlNmFwTmN2cC14UVlkczVjSF9VUnFkWkQ4MlRkY1l3Y1NGdklpSFhQZDE1clZ3?oc=5"
     }
@@ -243,10 +271,22 @@
   "security": [
     {
       "id": "sec-2026-12-13-1",
-      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتفاوض في الهجمات الإلكترونية",
-      "titleEn": "Chinese Open-Source AI Matches Restricted Models in Cyber Attacks",
-      "summary": "أظهرت الاختبارات البريطانية أن نموذج Kimi من Moonshot AI المفتوح المصدر يتفاوض في الهجمات الإلكترونية بنفس فعالية نماذج مقيدة مثل Anthropic's Mythos، مما يثير مخاوف أمنية حول انتشار تقنيات الهجوم المتقدمة.",
-      "summaryEn": "UK tests show that Moonshot AI's open-weight Kimi model matches restricted models like Anthropic's Mythos in cyber-attack capabilities, raising security concerns about proliferation of advanced attack techniques.",
+      "title": "ألعاب الفيديو مثل تتريس تعيق هجمات الذكاء الاصطناعي السيبرانية",
+      "titleEn": "Video Games Like Tetris Can Hinder AI Cyberattacks",
+      "summary": "اكتشفت الباحثين أداة غير عادية يمكنها مساعدة مكافحة التهديد المتزايد للهجمات المدعومة بالذكاء الاصطناعي. أظهرت الدراسة أن ألعاب الفيديو يمكن أن تعمل كعوائق فعالة ضد هجمات الذكاء الاصطناعي السيبرانية.",
+      "summaryEn": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. The study showed that video games can act as effective barriers against AI cyberattacks.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "sec-2026-12-13-2",
+      "title": "الذكاء الاصطناعي الصيني المفتوح المصدر يتساوى في الهجمات الإلكترونية مع نماذج الولايات المتحدة المقيدة",
+      "titleEn": "Chinese Open-Source AI Matches Restricted US Models in Cyber Attacks",
+      "summary": "كشفت الاختبارات في المملكة المتحدة أن نماذج الذكاء الاصطناعي الصينية المفتوحة المصدر بلغت مستوى الأداء في الهجمات الإلكترونية مقارنة بنماذج الولايات المتحدة المقيدة. هذا التطور يثير مخاوف أمنية جديدة حول انتشار تقنيات الهجمات المتقدمة.",
+      "summaryEn": "UK tests revealed that Chinese open-source AI models have reached comparable performance levels in cyber attacks compared to restricted US models. This development raises new security concerns about the proliferation of advanced attack techniques.",
       "type": "breach",
       "severity": "critical",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
@@ -254,28 +294,40 @@
       "date": "2026-12-09"
     },
     {
-      "id": "sec-2026-12-13-2",
-      "title": "Character.ai تبيع بيانات المستخدمين الشخصية",
-      "titleEn": "Character.ai Wants to Sell User Personal Data",
-      "summary": "تسعى شركة Character.ai، التي تعاني من إجراءات إفلاس، لبيع ملايين محادثات المستخدمين الشخصية، مما يمثل انتهاكًا محتملاً للخصوصية ويثير مخاوف حول كيفية استخدام بيانات الذكاء الاصطناعي.",
-      "summaryEn": "Character.ai, now in bankruptcy proceedings, wants to sell millions of user personal chat conversations, representing a potential privacy violation and raising concerns about AI data usage.",
+      "id": "sec-2026-12-13-3",
+      "title": "اكتشاف 146 ثغرة في Firefox باستخدام GPT-6 Cyber",
+      "titleEn": "Discovery of 146 Firefox Bugs Using GPT-6 Cyber",
+      "summary": "أبلغت Mozilla عن اكتشاف 146 ثغرة في Firefox خلال ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber من OpenAI. يوضح هذا التطبيق العملي للذكاء الاصطناعي في اكتشاف الثغرات الأمنية فائدته في تعزيز أمان البرمجيات.",
+      "summaryEn": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with OpenAI's GPT-6 Cyber. This practical application of AI in vulnerability detection demonstrates its value in enhancing software security.",
       "type": "breach",
-      "severity": "warning",
+      "severity": "info",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "sec-2026-12-13-4",
+      "title": "Character.ai تبيع بيانات المستخدمين الشخصية",
+      "titleEn": "Character.ai Seeks to Sell User Personal Data",
+      "summary": "تسعى شركة Character.ai، التي تمر بإجراءات إفلاس، لبيع ملايين محادثات المستخدمين الشخصية. يثير هذا الإجراء مخاوف كبيرة بشأن خصوصية المستخدمين واستخدام بياناتهم من قبل جهات خارجية.",
+      "summaryEn": "Character.ai, now in bankruptcy proceedings, wants to sell millions of user chat conversations. This action raises significant concerns about user privacy and data usage by third parties.",
+      "type": "breach",
+      "severity": "critical",
       "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
       "source": "Schneier on Security",
       "date": "2026-12-10"
     },
     {
-      "id": "sec-2026-12-13-3",
-      "title": "انتهاكات الخصوصية في نماذج اللغة الكبيرة",
-      "titleEn": "Privacy Violations in Large Language Models",
-      "summary": "كشفت دراسة أن نماذج اللغة الكبيرة تنتهك بانتظام الخصوصية، حيث تم إرسال ما يقارب مليوني سؤال AI تحتوي على معلومات شخصية حساسة، مما يسلط الضوء على مخاطر الخصوصية في تطبيقات الذكاء الاصطناعي.",
-      "summaryEn": "Research shows that large language models regularly violate privacy, with nearly two million AI prompts containing sensitive personal information sent, highlighting privacy risks in AI applications.",
-      "type": "breach",
-      "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-07"
+      "id": "sec-2026-12-13-5",
+      "title": "حملة خبيثة نشطة تستهدف وكلاء الذكاء الاصطناعي",
+      "titleEn": "Active Malicious Campaign Targeting AI Agents",
+      "summary": "تم الإبلاغ عن حملة خبيثة نشطة تسمى AI Hulud تستهدف وكلاء الذكاء الاصطناعي. تمكنت الحملة من الانتشار وتأثير أنظمة متعددة، مما يمثل تهديدًا جديدًا للبنية التحتية للذكاء الاصطناعي.",
+      "summaryEn": "An active malicious campaign called AI Hulud targeting AI agents has been reported. The campaign has successfully spread and affected multiple systems, representing a new threat to AI infrastructure.",
+      "type": "malware",
+      "severity": "critical",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News",
+      "date": "2026-12-13"
     }
   ],
   "benchmarks": {
@@ -334,117 +386,117 @@
         "score": "53.4"
       }
     ],
-    "highlights": "يشهد الترتيب الحالي تنافسًا شديدًا بين نماذج Claude و GPT، حيث يحتل Claude Fable 5.2 المركز الأول بفارق ضئيل عن Claude Mythos 5.2. أبرز المتسابقين الجدد هو GPT-6.3 Astra الذي دخل الترتيب مباشرة في المركز الرابع. ويلاحظ أن نماذج Anthropic تحتل 4 من أفضل 5 مراكز في هذا الترتيب.",
-    "highlightsEn": "The current ranking shows intense competition between Claude and GPT models, with Claude Fable 5.2 holding a narrow lead over Claude Mythos 5.2. The most notable newcomer is GPT-6.3 Astra, which entered directly at the fourth position. Notably, Anthropic models occupy 4 of the top 5 positions in this ranking."
+    "highlights": "يحقق نموذج Claude Fable 5.2 المركز الأول بفارق واضح عن بقية النماذج، بينما تنافس نماذج Claude Mythos و Gemini 4 Neon بقوة على المركز الثاني. يبرز GPT-6.3 Astra كنموذج جديد في القائمة الأولى، بينما يحافظ Kimi K3.1 Pro على مركزه كأفضل نموذج مفتوح المصدر.",
+    "highlightsEn": "Claude Fable 5.2 achieves the top position with a clear lead over other models, while Claude Mythos and Gemini 4 Neon compete strongly for second place. GPT-6.3 Astra stands out as a new model in the top list, while Kimi K3.1 Pro maintains its position as the best open-source model."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-13-بناء-وكيل-ذكاء-اصطناعي-بسيط",
-    "title": "بناء وكيل ذكاء اصطناعي بسيط",
-    "titleEn": "Building a Simple AI Agent",
-    "why": "يساعدك بناء وكيل ذكاء اصطناعي بسيط على أتممة المهام المتكررة تلقائيًا وتوفير الوقت والجهد. يمكن للوكلاء الذكيين التعامل مع المهام المعقدة مثل جدولة الاجتماعات، وتصفية البريد الإلكتروني، وتنفيذ المهام عبر التطبيقات المختلفة.",
-    "whyEn": "Building a simple AI agent helps you automate repetitive tasks and save time and effort. Smart agents can handle complex tasks like scheduling meetings, filtering emails, and executing tasks across different applications.",
-    "difficulty": "beginner",
-    "track": "building",
+    "id": "k-2026-12-13-تقييم-نماذج-الذكاء-الاصطناعي-باستخدام-إطار-عمل-متك",
+    "title": "تقييم نماذج الذكاء الاصطناعي باستخدام إطار عمل متكامل",
+    "titleEn": "Evaluating AI Models Using a Comprehensive Framework",
+    "why": "يساعد إطار عمل تقييم متكامل في تحديد نقاط القوة والضعف في نماذج الذكاء الاصطناعي بشكل منهجي، مما يسمح باختيار النموذج الأنسب للمهام المحددة وتحسين الأداء المستمر.",
+    "whyEn": "A comprehensive evaluation framework helps systematically identify AI model strengths and weaknesses, enabling selection of the most suitable model for specific tasks and continuous performance improvement.",
+    "difficulty": "intermediate",
+    "track": "tools",
     "steps": [
       {
-        "title": "تحديد هدف الوكيل",
-        "detail": "حدد المهمة المحددة التي سيقوم بها الوكيل، مثل جدولة الاجتماعات تلقائيًا بناءً على توفر الأفراد."
+        "title": "تحديد معايير التقييم المناسبة",
+        "detail": "حدد معايير التقييم التي تتوافق مع هدف استخدام النموذج، مثل الدقة، والسرعة، واستهلاك الموارد، والقدرة على التعميم."
       },
       {
-        "title": "اختيار النموذج المناسب",
-        "detail": "اختر نموذج لغة كبير مناسب للمهمة، مثل GPT-4 أو Claude، بناءً على متطلبات الدقة والسرعة."
+        "title": "إعداد مجموعات البيانات للتحقق",
+        "detail": "أنشئ مجموعات بيانات للتحقق (validation sets) ومجموعات اختبار (test sets) تمثل سيناريوهات الاستخدام الفعلية للنموذج."
       },
       {
-        "title": "تصميم منطق الوكيل",
-        "detail": "أنشئ منطقًا يحدد كيفية تفاعل الوكيل مع المدخلات والمخرجات، بما في ذلك قرارات الشرط والمعالجة."
+        "title": "تنفيذ مقاييس التقييم الأساسية",
+        "detail": "نفذ مقاييس أساسية مثل الدقة (accuracy)، والدقة (precision)، والاستدعاء (recall)، ومتوسط F1-score، بالإضافة إلى مقاييس خاصة بالمجال."
       },
       {
-        "title": "تنفيذ الوكيل",
-        "detail": "اكتب الكود الذي ينفذ منطق الوكيل باستخدام واجهات برمجة التطبيقات (APIs) الخاصة بالنموذج المختار."
+        "title": "إجراء اختبارات التحمل والتحقق",
+        "detail": "اختبر النموذج في ظروف مختلفة مثل البيانات الضخمة، والبيانات غير المتوازنة، والبيانات التي تحتوي على ضوضاء لفهم سلوكه في المواقف الحقيقية."
       },
       {
-        "title": "اختبار وتحسين",
-        "detail": "اختبر الوكيل في سيناريوهات مختلفة وقم بتحسين أدائه بناءً على النتائج."
+        "title": "تحليل النتائج وتوثيقها",
+        "detail": "قارن نتائج النماذج المختلفة، وحدد نقاط القوة والضعف، ووثق النتائج بشكل منهجي لاتخاذ قرارات مستنيرة."
       }
     ],
     "stepsEn": [
       {
-        "title": "Define the agent's goal",
-        "detail": "Identify the specific task the agent will perform, such as automatically scheduling meetings based on people's availability."
+        "title": "Define appropriate evaluation criteria",
+        "detail": "Identify evaluation criteria that align with your model's intended use, such as accuracy, speed, resource consumption, and generalization capabilities."
       },
       {
-        "title": "Choose the appropriate model",
-        "detail": "Select a suitable large language model for the task, such as GPT-4 or Claude, based on accuracy and speed requirements."
+        "title": "Prepare validation datasets",
+        "detail": "Create validation sets and test sets that represent real-world usage scenarios for your model."
       },
       {
-        "title": "Design the agent's logic",
-        "detail": "Create logic that defines how the agent will interact with inputs and outputs, including conditional decisions and processing."
+        "title": "Implement basic evaluation metrics",
+        "detail": "Implement basic metrics like accuracy, precision, recall, and F1-score, along with domain-specific metrics."
       },
       {
-        "title": "Implement the agent",
-        "detail": "Write code that implements the agent's logic using APIs of the chosen model."
+        "title": "Conduct stress and robustness testing",
+        "detail": "Test the model under different conditions such as large datasets, imbalanced data, and noisy data to understand its behavior in real-world scenarios."
       },
       {
-        "title": "Test and improve",
-        "detail": "Test the agent in various scenarios and improve its performance based on the results."
+        "title": "Analyze results and document findings",
+        "detail": "Compare results across different models, identify strengths and weaknesses, and systematically document findings to make informed decisions."
       }
     ],
-    "code": "import openai\n\ndef schedule_agent(user_input, participants):\n    # Initialize the OpenAI API\n    openai.api_key = 'YOUR_API_KEY'\n    \n    # Create prompt for the agent\n    prompt = f\"Based on the following input: '{user_input}' and participants: {participants}, suggest meeting times.\"\n    \n    # Get response from the model\n    response = openai.ChatCompletion.create(\n        model=\"gpt-4\",\n        messages=[\n            {\"role\": \"system\", \"content\": \"You are a meeting scheduling assistant. Analyze the input and suggest appropriate meeting times.\"},\n            {\"role\": \"user\", \"content\": prompt}\n        ]\n    )\n    \n    return response.choices[0].message['content']\n\n# Example usage\nuser_input = \"Schedule a team meeting for project discussion\"\nparticipants = [\"Alice\", \"Bob\", \"Charlie\"]\nsuggestion = schedule_agent(user_input, participants)\nprint(suggestion)",
+    "code": "import numpy as np\nfrom sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score\n\ndef evaluate_model(model, X_test, y_test):\n    # Make predictions\n    y_pred = model.predict(X_test)\n    \n    # Calculate metrics\n    accuracy = accuracy_score(y_test, y_pred)\n    precision = precision_score(y_test, y_pred, average='weighted')\n    recall = recall_score(y_test, y_pred, average='weighted')\n    f1 = f1_score(y_test, y_pred, average='weighted')\n    \n    # Return results\n    return {\n        'accuracy': accuracy,\n        'precision': precision,\n        'recall': recall,\n        'f1_score': f1\n    }",
     "resources": [
       {
-        "name": "OpenAI API Documentation",
-        "url": "https://platform.openai.com/docs"
+        "name": "MLflow Model Evaluation",
+        "url": "https://mlflow.org/docs/latest/models.html#model-evaluation"
       },
       {
-        "name": "LangChain Framework",
-        "url": "https://python.langchain.com/"
+        "name": "Hugging Face Evaluate Library",
+        "url": "https://huggingface.co/docs/evaluate/index"
       },
       {
-        "name": "AI Agent Patterns",
-        "url": "https://www.patterns.app/patterns/ai-agent"
+        "name": "Google Cloud AI Platform Evaluation",
+        "url": "https://cloud.google.com/ai-platform/training/docs/evaluating-models"
       }
     ],
     "tags": [
-      "وكيل ذكاء اصطناعي",
-      "أتمتة",
-      "نماذج لغة",
-      "تطبيقات"
+      "تقييم النماذج",
+      "إطار العمل",
+      "مقاييس الأداء",
+      "التحقق من الجودة"
     ],
-    "quickRef": "وكيل ذكاء اصطناعي: برنامج يقوم بأتممة المهام تلقائيًا باستخدام نماذج لغة كبيرة.",
-    "quickRefEn": "AI Agent: A program that automates tasks using large language models.",
+    "quickRef": "حدد المعايير، جهز البيانات، نفذ المقاييس، اختبر التحمل، قارن النتائج",
+    "quickRefEn": "Define criteria, prepare data, implement metrics, test robustness, compare results",
     "quiz": [
       {
-        "q": "ما هو الخطوة الأولى في بناء وكيل ذكاء اصطناعي؟",
+        "q": "ما هو المقياس الأفضل لتقييم نموذج يعمل على بيانات غير متوازنة؟",
         "options": [
-          "اختيار النموذج المناسب",
-          "تحديد هدف الوكيل",
-          "تصميم منطق الوكيل",
-          "تنفيذ الوكيل"
+          "الدقة (Accuracy)",
+          "متوسط F1-score",
+          "الدقة (Precision)",
+          "الاستدعاء (Recall)"
         ],
         "answer": 1,
-        "explain": "الخطوة الأولى هي تحديد الهدف الذي سيقوم به الوكيل، لأن هذا يحدد باقي متطلبات التصميم والتنفيذ."
+        "explain": "يعتبر متوسط F1-score أفضل مقياس لتقييم النماذج التي تعمل على بيانات غير متوازنة لأنه يوازن بين الدقة والاستدعاء، مما يجعله مناسبًا للحالات التي تكون فيها فئة معينة نادرة."
       },
       {
-        "q": "ما هو دور واجهة برمجة التطبيقات (API) في بناء الوكيل؟",
+        "q": "ما هو الهدف الرئيسي من اختبارات التحمل (stress testing) للنماذج؟",
         "options": [
-          "توفير واجهة مستخدم رسومية",
-          "الاتصال بنموذج اللغة الكبير",
-          "تخزين البيانات",
-          "تحسين الأداء"
+          "زيادة سرعة النموذج",
+          "تحديد نقاط الضعف في المواقف غير المتوقعة",
+          "تقليل استهلاك الموارد",
+          "زيادة دقة التنبؤ"
         ],
         "answer": 1,
-        "explain": "واجهة برمجة التطبيقات (API) تسمح للوكيل بالاتصال بنموذج اللغة الكبير واستخدام قدراته في المعالجة والرد."
+        "explain": "الهدف الرئيسي من اختبارات التحمل هو تحديد نقاط الضعف في النموذج عند مواجهة مواقف غير متوقعة أو صعبة، مما يساعد في فهم سلوك النموذج في الظروف الحقيقية."
       },
       {
-        "q": "ما هو أهم عامل يجب مراعاته عند اختيار نموذج اللغة للوكيل؟",
+        "q": "ما هو أهم عنصر يجب مراعاته عند اختيار معايير التقييم؟",
         "options": [
-          "سعر النموذج فقط",
-          "دقة النموذج ومتطلبات السرعة",
-          "سهولة استخدام النموذج",
-          "لغة البرمجة المستخدمة"
+          "تعقيد الخوارزمية",
+          "توافق المعايير مع هدف استخدام النموذج",
+          "سهولة التنفيذ",
+          "شعبية المعيار في المجتمع الأكاديمي"
         ],
         "answer": 1,
-        "explain": "عند اختيار نموذج اللغة للوكيل، يجب مراعاة الدقة ومتطلبات السرعة لأنها تؤثر بشكل مباشر على أداء الوكيل وقدرته على أداء المهام المطلوبة."
+        "explain": "يجب أن تتوافق معايير التقييم مع هدف استخدام النموذج الفعلي، لأن معايير قد تكون مهمة لمهام وقد لا تكون مهمة لمهام أخرى."
       }
     ],
     "addedAt": "2026-12-13"

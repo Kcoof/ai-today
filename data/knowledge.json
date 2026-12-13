@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-13-تقييم-نماذج-الذكاء-الاصطناعي-باستخدام-إطار-عمل-متك",
+      "title": "تقييم نماذج الذكاء الاصطناعي باستخدام إطار عمل متكامل",
+      "titleEn": "Evaluating AI Models Using a Comprehensive Framework",
+      "why": "يساعد إطار عمل تقييم متكامل في تحديد نقاط القوة والضعف في نماذج الذكاء الاصطناعي بشكل منهجي، مما يسمح باختيار النموذج الأنسب للمهام المحددة وتحسين الأداء المستمر.",
+      "whyEn": "A comprehensive evaluation framework helps systematically identify AI model strengths and weaknesses, enabling selection of the most suitable model for specific tasks and continuous performance improvement.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "تحديد معايير التقييم المناسبة",
+          "detail": "حدد معايير التقييم التي تتوافق مع هدف استخدام النموذج، مثل الدقة، والسرعة، واستهلاك الموارد، والقدرة على التعميم."
+        },
+        {
+          "title": "إعداد مجموعات البيانات للتحقق",
+          "detail": "أنشئ مجموعات بيانات للتحقق (validation sets) ومجموعات اختبار (test sets) تمثل سيناريوهات الاستخدام الفعلية للنموذج."
+        },
+        {
+          "title": "تنفيذ مقاييس التقييم الأساسية",
+          "detail": "نفذ مقاييس أساسية مثل الدقة (accuracy)، والدقة (precision)، والاستدعاء (recall)، ومتوسط F1-score، بالإضافة إلى مقاييس خاصة بالمجال."
+        },
+        {
+          "title": "إجراء اختبارات التحمل والتحقق",
+          "detail": "اختبر النموذج في ظروف مختلفة مثل البيانات الضخمة، والبيانات غير المتوازنة، والبيانات التي تحتوي على ضوضاء لفهم سلوكه في المواقف الحقيقية."
+        },
+        {
+          "title": "تحليل النتائج وتوثيقها",
+          "detail": "قارن نتائج النماذج المختلفة، وحدد نقاط القوة والضعف، ووثق النتائج بشكل منهجي لاتخاذ قرارات مستنيرة."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define appropriate evaluation criteria",
+          "detail": "Identify evaluation criteria that align with your model's intended use, such as accuracy, speed, resource consumption, and generalization capabilities."
+        },
+        {
+          "title": "Prepare validation datasets",
+          "detail": "Create validation sets and test sets that represent real-world usage scenarios for your model."
+        },
+        {
+          "title": "Implement basic evaluation metrics",
+          "detail": "Implement basic metrics like accuracy, precision, recall, and F1-score, along with domain-specific metrics."
+        },
+        {
+          "title": "Conduct stress and robustness testing",
+          "detail": "Test the model under different conditions such as large datasets, imbalanced data, and noisy data to understand its behavior in real-world scenarios."
+        },
+        {
+          "title": "Analyze results and document findings",
+          "detail": "Compare results across different models, identify strengths and weaknesses, and systematically document findings to make informed decisions."
+        }
+      ],
+      "code": "import numpy as np\nfrom sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score\n\ndef evaluate_model(model, X_test, y_test):\n    # Make predictions\n    y_pred = model.predict(X_test)\n    \n    # Calculate metrics\n    accuracy = accuracy_score(y_test, y_pred)\n    precision = precision_score(y_test, y_pred, average='weighted')\n    recall = recall_score(y_test, y_pred, average='weighted')\n    f1 = f1_score(y_test, y_pred, average='weighted')\n    \n    # Return results\n    return {\n        'accuracy': accuracy,\n        'precision': precision,\n        'recall': recall,\n        'f1_score': f1\n    }",
+      "resources": [
+        {
+          "name": "MLflow Model Evaluation",
+          "url": "https://mlflow.org/docs/latest/models.html#model-evaluation"
+        },
+        {
+          "name": "Hugging Face Evaluate Library",
+          "url": "https://huggingface.co/docs/evaluate/index"
+        },
+        {
+          "name": "Google Cloud AI Platform Evaluation",
+          "url": "https://cloud.google.com/ai-platform/training/docs/evaluating-models"
+        }
+      ],
+      "tags": [
+        "تقييم النماذج",
+        "إطار العمل",
+        "مقاييس الأداء",
+        "التحقق من الجودة"
+      ],
+      "quickRef": "حدد المعايير، جهز البيانات، نفذ المقاييس، اختبر التحمل، قارن النتائج",
+      "quickRefEn": "Define criteria, prepare data, implement metrics, test robustness, compare results",
+      "quiz": [
+        {
+          "q": "ما هو المقياس الأفضل لتقييم نموذج يعمل على بيانات غير متوازنة؟",
+          "options": [
+            "الدقة (Accuracy)",
+            "متوسط F1-score",
+            "الدقة (Precision)",
+            "الاستدعاء (Recall)"
+          ],
+          "answer": 1,
+          "explain": "يعتبر متوسط F1-score أفضل مقياس لتقييم النماذج التي تعمل على بيانات غير متوازنة لأنه يوازن بين الدقة والاستدعاء، مما يجعله مناسبًا للحالات التي تكون فيها فئة معينة نادرة."
+        },
+        {
+          "q": "ما هو الهدف الرئيسي من اختبارات التحمل (stress testing) للنماذج؟",
+          "options": [
+            "زيادة سرعة النموذج",
+            "تحديد نقاط الضعف في المواقف غير المتوقعة",
+            "تقليل استهلاك الموارد",
+            "زيادة دقة التنبؤ"
+          ],
+          "answer": 1,
+          "explain": "الهدف الرئيسي من اختبارات التحمل هو تحديد نقاط الضعف في النموذج عند مواجهة مواقف غير متوقعة أو صعبة، مما يساعد في فهم سلوك النموذج في الظروف الحقيقية."
+        },
+        {
+          "q": "ما هو أهم عنصر يجب مراعاته عند اختيار معايير التقييم؟",
+          "options": [
+            "تعقيد الخوارزمية",
+            "توافق المعايير مع هدف استخدام النموذج",
+            "سهولة التنفيذ",
+            "شعبية المعيار في المجتمع الأكاديمي"
+          ],
+          "answer": 1,
+          "explain": "يجب أن تتوافق معايير التقييم مع هدف استخدام النموذج الفعلي، لأن معايير قد تكون مهمة لمهام وقد لا تكون مهمة لمهام أخرى."
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
       "id": "k-2026-12-13-بناء-وكيل-ذكاء-اصطناعي-بسيط",
       "title": "بناء وكيل ذكاء اصطناعي بسيط",
       "titleEn": "Building a Simple AI Agent",
