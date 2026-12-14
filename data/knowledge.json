@@ -1,6 +1,75 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-14-تشغيل-نماذج-الذكاء-الاصطناعي-محليًا",
+      "title": "تشغيل نماذج الذكاء الاصطناعي محليًا",
+      "titleEn": "Running Local AI Models",
+      "why": "يوفر تشغيل نماذج الذكاء الاصطناعي محليًا خصوصية البيانات، عدم الاعتماد على الاتصال بالإنترنت، وتكاليف تشغيل أقل على المدى الطويل.",
+      "whyEn": "Running AI models locally provides data privacy, independence from internet connectivity, and lower long-term operational costs.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "اختيار النموذج المناسب",
+          "detail": "حدد نموذجًا متوافقًا مع قدرات جهازك من حيث الحجم، المتطلبات، والأداء. النماذخ الصغيرة مثل LLaMA 3 8B أو Phi-3 تعمل بشكل جيد على أجهزة متوسطة."
+        },
+        {
+          "title": "تثبيت الأدوات اللازمة",
+          "detail": "تثبيت مكتبات مثل Transformers من Hugging Face، llama.cpp للنماذج التي تدعمها، أو Ollama لتسهيل تشغيل النماذج المختلفة."
+        },
+        {
+          "title": "تنزيل النموذج",
+          "detail": "قم بتنزيل النموذج المحدد من مصدر موثوق مثل Hugging Face Hub، مع مراعاة متطلبات التخزين والذاكرة."
+        },
+        {
+          "title": "تهيئة البيئة",
+          "detail": "إعداد البيئة البرمجية اللازمة لتشغيل النموذج، بما في ذلك إعدادات الذاكرة، المعالج، والموارد الأخرى."
+        },
+        {
+          "title": "تشغيل النموذج",
+          "detail": "تنفيذ النموذج المحلي باستخدام الكود المناسب، مع مراعاة تحسينات الأداء مثل دعم GPU إذا كان متاحًا."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Choose the appropriate model",
+          "detail": "Select a model compatible with your device's capabilities in terms of size, requirements, and performance. Small models like LLaMA 3 8B or Phi-3 work well on mid-range hardware."
+        },
+        {
+          "title": "Install necessary tools",
+          "detail": "Install libraries like Transformers from Hugging Face, llama.cpp for supported models, or Ollama to simplify running various models."
+        },
+        {
+          "title": "Download the model",
+          "detail": "Download the selected model from a trusted source like Hugging Face Hub, considering storage and memory requirements."
+        },
+        {
+          "title": "Set up the environment",
+          "detail": "Configure the necessary programming environment to run the model, including memory settings, processor, and other resources."
+        },
+        {
+          "title": "Run the model",
+          "detail": "Execute the local model using appropriate code, considering performance optimizations like GPU support if available."
+        }
+      ],
+      "code": "from transformers import AutoTokenizer, AutoModelForCausalLM\nimport torch\n\n# Load model and tokenizer\nmodel_name = \"microsoft/Phi-3-mini-4k-instruct\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.bfloat16, device_map=\"auto\")\n\n# Prepare input\nprompt = \"What are the benefits of running AI models locally?\"\ninputs = tokenizer(prompt, return_tensors=\"pt\").to(\"cuda\")\n\n# Generate response\noutputs = model.generate(**inputs, max_new_tokens=200)\nresponse = tokenizer.decode(outputs[0], skip_special_tokens=True)\n\nprint(response)",
+      "resources": [
+        {
+          "name": "Hugging Face Transformers",
+          "url": "https://huggingface.co/docs/transformers/index"
+        },
+        {
+          "name": "llama.cpp GitHub",
+          "url": "https://github.com/ggerganov/llama.cpp"
+        }
+      ],
+      "tags": [],
+      "quickRef": "",
+      "quickRefEn": "",
+      "quiz": [],
+      "addedAt": "2026-12-14"
+    },
+    {
       "id": "k-2026-12-13-تقييم-نماذج-الذكاء-الاصطناعي-باستخدام-إطار-عمل-متك",
       "title": "تقييم نماذج الذكاء الاصطناعي باستخدام إطار عمل متكامل",
       "titleEn": "Evaluating AI Models Using a Comprehensive Framework",
