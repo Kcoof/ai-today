@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-16-قواعد-البيانات-المتجهة-لتطبيقات-الذكاء-الاصطناعي",
+      "title": "قواعد البيانات المتجهة لتطبيقات الذكاء الاصطناعي",
+      "titleEn": "Vector Databases for AI Applications",
+      "why": "تعتبر قواعد البيانات المتجهة أساسية لتخزين واسترجاع البيانات غير المهيكلة مثل النصوص والصور والصوت بكفاءة عالية، مما يمكّن تطبيقات الذكاء الاصطناعي من إجراء عمليات بحث تشابه دقيقة.",
+      "whyEn": "Vector databases are essential for efficiently storing and retrieving unstructured data like text, images, and audio, enabling AI applications to perform accurate similarity search operations.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "فهم التضمينات المتجهة",
+          "detail": "تعلم كيفية تحويل البيانات غير المهيكلة إلى متجهات رقمية تمثل المعاني الدلالية للبيانات. كل متجه يمثل نقطة في فضاء متعدد الأبعاد حيث تشبه المتجهات القريبة معنى."
+        },
+        {
+          "title": "اختيار قاعدة بيانات متجهة",
+          "detail": "استكشف خيارات قواعد البيانات المتجهة مثل FAISS، Chroma، Pinecone، أو Milvus. اختر بناءً على احتياجاتك من الحجم، الأداء، والتكلفة."
+        },
+        {
+          "title": "إعداد قاعدة البيانات",
+          "detail": "قم بتثبيت المكتبات اللازمة وإعداد الاتصال بقاعدة البيانات. قم بتهيئة المعلمات الأساسية مثل أبعاد المتجهات ومساحة القياس المستخدمة للمقارنة."
+        },
+        {
+          "title": "الفهرسة والاستعلام",
+          "detail": "أضف البيانات إلى قاعدة البيانات باستخدام عمليات الفهرسة، ثم قم بإجراء استعلامات للعثور على العناصر الأكثر تشابهًا مع متجه معين باستخدام خوارزميات مثل KNN أو ANN."
+        },
+        {
+          "title": "تحسين الأداء",
+          "detail": "طبق تقنيات التحسين مثل التجزئة، التكميم، والفهرسات المتخصصة لتحسين سرعة الاستعلامات وتقليل استهلاك الذاكرة."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understanding Vector Embeddings",
+          "detail": "Learn how to convert unstructured data into numerical vectors that represent the semantic meanings of the data. Each vector represents a point in a multi-dimensional space where similar vectors have similar meanings."
+        },
+        {
+          "title": "Choosing a Vector Database",
+          "detail": "Explore vector database options like FAISS, Chroma, Pinecone, or Milvus. Choose based on your needs for scale, performance, and cost."
+        },
+        {
+          "title": "Setting Up the Database",
+          "detail": "Install necessary libraries and set up the database connection. Configure basic parameters like vector dimensions and the distance metric used for comparison."
+        },
+        {
+          "title": "Indexing and Querying",
+          "detail": "Add data to the database using indexing operations, then perform queries to find the most similar items to a given vector using algorithms like KNN or ANN."
+        },
+        {
+          "title": "Optimizing Performance",
+          "detail": "Apply optimization techniques like sharding, quantization, and specialized indexes to improve query speed and reduce memory consumption."
+        }
+      ],
+      "code": "import chromadb\n\n# Initialize Chroma client\nclient = chromadb.Client()\n\n# Create a collection\ncollection = client.create_collection(\"my_collection\")\n\n# Add some documents with embeddings\ncollection.add(\n    documents=[\"The cat sat on the mat\", \"A feline was resting on the rug\"],\n    embeddings=[[0.1, 0.2, 0.3], [0.4, 0.5, 0.6]],\n    ids=[\"doc1\", \"doc2\"]\n)\n\n# Query the collection\nresults = collection.query(\n    query_texts=[\"An animal resting on furniture\"],\n    n_results=1\n)\n\nprint(results)",
+      "resources": [
+        {
+          "name": "Chroma Documentation",
+          "url": "https://docs.trychroma.com"
+        },
+        {
+          "name": "FAISS GitHub",
+          "url": "https://github.com/facebookresearch/faiss"
+        },
+        {
+          "name": "Vector Database Guide",
+          "url": "https://www.pinecone.io/learn/vector-database/"
+        }
+      ],
+      "tags": [
+        "قواعد بيانات",
+        "متجهات",
+        "بحث التشابه",
+        "تطبيقات الذكاء الاصطناعي"
+      ],
+      "quickRef": "قواعد البيانات المتجهة تخزن البيانات كمتجهات رقمية للبحث عن التشابه بدقة. تتضمن إعداد قاعدة البيانات، الفهرسة، والاستعلام لتحسين أداء تطبيقات الذكاء الاصطناعي.",
+      "quickRefEn": "Vector databases store data as numerical vectors for accurate similarity search. Include setting up the database, indexing, and querying to optimize AI application performance.",
+      "quiz": [
+        {
+          "q": "ما هي الوظيفة الأساسية لقواعد البيانات المتجهة؟",
+          "options": [
+            "تخزين البيانات المهيكلة",
+            "البحث عن التشابه بين البيانات غير المهيكلة",
+            "تشفير البيانات",
+            "ضغط البيانات"
+          ],
+          "answer": 1,
+          "explain": "تستخدم قواعد البيانات المتجهة بشكل أساسي للبحث عن التشابه بين البيانات غير المهيكلة مثل النصوص والصور من خلال تمثيلها كمتجهات رقمية."
+        },
+        {
+          "q": "ما هي الخوارزمية الأكثر شيوعًا المستخدمة في قواعد البيانات المتجهة للاستعلام؟",
+          "options": [
+            "فرز الفقرة",
+            "البحث عن أقرب جار (KNN)",
+            "فرز الفقرة",
+            "فرز الفقرة"
+          ],
+          "answer": 1,
+          "explain": "يستخدم البحث عن أقرب جار (KNN) بشكل شائع في قواعد البيانات المتجهة للعثور على العناصر الأكثر تشابهًا مع متجه معين."
+        },
+        {
+          "q": "ما هو الفرق بين قاعدة بيانات SQL وقاعدة بيانات متجهة؟",
+          "options": [
+            "لا يوجد فرق",
+            "قواعد البيانات المتجهة مصممة للبيانات غير المهيكلة",
+            "قواعد البيانات المتجهة أسرع دائمًا",
+            "قواعد البيانات المتجهة أرخص"
+          ],
+          "answer": 1,
+          "explain": "قواعد البيانات المتجهة مصممة خصيصًا للتعامل مع البيانات غير المهيكلة وتخزينها كمتجهات للبحث عن التشابه، بينما تركز قواعد بيانات SQL على البيانات المهيكلة."
+        }
+      ],
+      "addedAt": "2026-12-16"
+    },
+    {
       "id": "k-2026-12-14-تشغيل-نماذج-الذكاء-الاصطناعي-محليًا",
       "title": "تشغيل نماذج الذكاء الاصطناعي محليًا",
       "titleEn": "Running Local AI Models",

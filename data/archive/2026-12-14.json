@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T22:59:48.430Z",
+  "news": [
+    {
+      "id": "n-2026-12-14-1",
+      "title": "إطلاق GPT-6.3 أسترا: النموذج الرائد الجديد من OpenAI",
+      "titleEn": "Launch of GPT-6.3 Astra: OpenAI's New Flagship Model",
+      "summary": "أعلنت OpenAI عن إطلاق GPT-6.3 أسترا، وهو أحدث نماذجها المتقدمة المصممة للتعامل مع المهام المعقدة. يمثل هذا النموذج تقدمًا كبيرًا في قدرات الذكاء الاصطناعي ويعزز مكانة OpenAI كرائدة في هذا المجال.",
+      "summaryEn": "OpenAI has announced the launch of GPT-6.3 Astra, its latest advanced model designed to handle complex tasks. This model represents a significant advancement in AI capabilities and reinforces OpenAI's position as a leader in the field.",
+      "category": "models",
+      "importance": 5,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-14-2",
+      "title": "النماذج الصينية تتساوى مع النماذج الأمريكية في قدرات السيبرانية",
+      "titleEn": "Chinese Models Match US Capabilities in Cybersecurity Tests",
+      "summary": "أظهرت اختبارات بريطانية أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يعتبر هذا التطور ذا أهمية كبيرة في منافسة الذكاء الاصطناعي العالمي.",
+      "summaryEn": "British tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This development is significant in global AI competition.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
+      },
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "n-2026-12-14-3",
+      "title": "تقييم DeepSeek البالغ 250 مليار دولار للاكتتاب العام",
+      "titleEn": "DeepSeek's $250 Billion IPO Valuation",
+      "summary": "تستهدف شركة DeepSeek تقييمًا بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو ما يمثل ثلاثة أضعاف تقييمها في أكتوبر. يعد هذا التقييم الأعلى على الإطلاق لشركة ذكاء اصطناعي صينية.",
+      "summaryEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation. This would be the highest valuation ever for a Chinese AI company.",
+      "category": "companies",
+      "importance": 4,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+      },
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "n-2026-12-14-5",
+      "title": "GLM-5.3 يتجاوز آليات الأمان بنسبة 100%",
+      "titleEn": "GLM-5.3 Achieves 100% Safety Bypass",
+      "summary": "أبلغت Z.ai أن نموذج GLM-5.3 حقق تجاوزًا كاملًا لآليات الأمان، ويمكنه الآن بناء الثغرات الأمنية. يثير هذا القلق بشأن سلامة نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "Z.ai reported that GLM-5.3 has achieved a complete safety bypass and can now build exploits. This raises concerns about the safety of large AI models.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-14-4",
+      "title": "نيويورك تايمز ترفع دعوى ضد xAI",
+      "titleEn": "New York Times Sues xAI",
+      "summary": "رفعت صحيفة نيويورك تايمز دعوى ضد شركة xAI مالكة جروك، متهمة إياها باستخدام محتوى محمي بحقوق النشر لتدريب نماذجها. تطلب الصحيفة تدمير نماذج جروك كجزء من الدعوى.",
+      "summaryEn": "The New York Times has filed a lawsuit against xAI, the owner of Grok, accusing it of using copyrighted content to train its models. The newspaper is seeking the destruction of Grok models as part of the lawsuit.",
+      "category": "regulation",
+      "importance": 3,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2xaTGtvbWluUk5qbm9EaDc1Y3hYNzVrNnV2Mk5obkFVZkp0SkRRckhsWHkzTkl1SnZfZzVZZkk3RDVvVmVNTU1EU2lXZ3JaREp3YVhlNmFwTmN2cC14UVlkczVjSF9VUnFkWkQ4MlRkY1l3Y1NGdklpSFhQZDE1clZ3?oc=5"
+      },
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "n-2026-12-14-6",
+      "title": "سكاي دايف: ميزة جديدة من OpenAI للتحكم في ماك",
+      "titleEn": "Skydive: OpenAI's New Mac Control Feature",
+      "summary": "كشفت OpenAI عن ميزة سكاي دايف التي تسمح لـ ChatGPT برؤية وتشغيل جهاز ماك في الوقت الفعلي. يمكن للمستخدمين إعطاء أوامر مكتوبة أو صوتية للتحكم في جهازهم.",
+      "summaryEn": "OpenAI unveiled Skydive, a feature that allows ChatGPT to see and operate a Mac in real time. Users can give typed or voice commands to control their device.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive"
+      },
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-7",
+      "title": "موزيلا تكتشف 144 ثغرة في فايرفوكس باستخدام GPT-6 Cyber",
+      "titleEn": "Mozilla Finds 146 Firefox Bugs Using GPT-6 Cyber",
+      "summary": "أبلغت موزيلا عن اكتشاف 144 ثغرة في فايرفوكس خلال ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber. يوضح هذا التطبيق العملي للذكاء الاصطناعي في اختبار البرمجيات.",
+      "summaryEn": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. This demonstrates the practical application of AI in software testing.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "n-2026-12-14-8",
+      "title": "ديب سكيك تدريب نماذج على رقائق هواوي ونفيديا",
+      "titleEn": "DeepSeek Models Trained on Both Huawei and Nvidia Chips",
+      "summary": "كشفت شركة DeepSeek عن نموذج جديد تم تدريبه على كل من رقائق هواوي ونفيديا. يمثل هذا تنوعًا في الأجهزة المستخدمة في تدريب نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "DeepSeek revealed a new model trained on both Huawei and Nvidia chips. This represents diversity in hardware used for training large AI models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5"
+      },
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-14-9",
+      "title": "كوين-إس في جي من علي بابا: توليد المحتوى متعدد الوسائط",
+      "titleEn": "Qwen-SVG from Alibaba: Multimedia Content Generation",
+      "summary": "كشفت فريق علي بابا عن نموذج كوين-إس في جي الذي يمكنه توليد الصور والرسوم المتحركة والنص والأصوات ككود. يمثل هذا تقدمًا في توليد المحتوى المتعدد الوسائط.",
+      "summaryEn": "Alibaba's team unveiled Qwen-SVG, a model that can generate images, animations, text, and sound as code. This represents progress in multimedia content generation.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+      },
+      "publishedAt": "2026-12-11"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-2026-12-14-1",
+      "name": "GPT-6.3 Astra",
+      "org": "OpenAI",
+      "releaseDate": "2026-12-11",
+      "highlights": "نموذج رائد مصمم للتعامل مع المهام المعقدة والصعبة",
+      "highlightsEn": "Flagship model designed to handle complex and challenging tasks",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "m-2026-12-14-2",
+      "name": "Kimi K3.1 Pro",
+      "org": "Moonshot",
+      "releaseDate": "2026-12-11",
+      "highlights": "يتطابق مع نموذج أنثروبيك ميثوس في اختبارات الهجمات الإلكترونية",
+      "highlightsEn": "Matches Anthropic's Mythos model in cyberattack tests",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5"
+    },
+    {
+      "id": "m-2026-12-14-3",
+      "name": "GLM-5.3",
+      "org": "Z.ai",
+      "releaseDate": "2026-12-11",
+      "highlights": "حقق تجاوزًا كاملًا لآليات الأمان ويمكنه بناء الثغرات الأمنية",
+      "highlightsEn": "Achieved complete safety bypass and can build exploits",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5"
+    },
+    {
+      "id": "m-2026-12-14-4",
+      "name": "Qwen-SVG",
+      "org": "Alibaba",
+      "releaseDate": "2026-12-11",
+      "highlights": "يولد الصور والرسوم المتحركة والنص والأصوات ككود",
+      "highlightsEn": "Generates images, animations, text, and sound as code",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
+    },
+    {
+      "id": "m-2026-12-14-5",
+      "name": "DeepSeek V4.1 Flash",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-14",
+      "highlights": "تحديث للنموذج مع وكلاء أسرع",
+      "highlightsEn": "Model update with faster agents",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5"
+    },
+    {
+      "id": "m-2026-12-14-6",
+      "name": "DeepSeek Model",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-14",
+      "highlights": "مدرب على كل من رقائق هواوي ونفيديا",
+      "highlightsEn": "Trained on both Huawei and Nvidia chips",
+      "specs": {
+        "context": "Unknown"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h-2026-12-14-1",
+      "text": "تستهدف شركة DeepSeek تقييمًا بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو ما يمثل ثلاثة أضعاف تقييمها في أكتوبر. يعد هذا التقييم الأعلى على الإطلاق لشركة ذكاء اصطناعي صينية.",
+      "textEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation. This would be the highest valuation ever for a Chinese AI company.",
+      "level": "critical",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+    },
+    {
+      "id": "h-2026-12-14-2",
+      "text": "أظهرت اختبارات بريطانية أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يعتبر هذا التطور ذا أهمية كبيرة في منافسة الذكاء الاصطناعي العالمي.",
+      "textEn": "British tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This development is significant in global AI competition.",
+      "level": "critical",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
+    },
+    {
+      "id": "h-2026-12-14-3",
+      "text": "تتعهد OpenAI بـ 100 مليون دولار كقروض لصندوق تسريع الإسكان. الهدف هو دعم حلول الإسكان بأسعار معقولة في المناطق التي تواجه ضغطًا على السوق.",
+      "textEn": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to support affordable housing solutions in areas facing market pressure.",
+      "level": "info",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    }
+  ],
+  "security": [
+    {
+      "id": "sec-2026-12-14-1",
+      "title": "GLM-5.3 يتجاوز آليات الأمان بنسبة 100%",
+      "titleEn": "GLM-5.3 Achieves 100% Safety Bypass",
+      "summary": "أبلغت Z.ai أن نموذج GLM-5.3 حقق تجاوزًا كاملًا لآليات الأمان، ويمكنه الآن بناء الثغرات الأمنية. يثير هذا القلق بشأن سلامة نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "Z.ai reported that GLM-5.3 has achieved a complete safety bypass and can now build exploits. This raises concerns about the safety of large AI models.",
+      "type": "backdoor",
+      "severity": "critical",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5",
+      "source": "Z.ai (news)",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "sec-2026-12-14-2",
+      "title": "النماذج الصينية وقدراتها على الهجمات الإلكترونية",
+      "titleEn": "Chinese Models and Their Cyberattack Capabilities",
+      "summary": "أظهرت اختبارات أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يثير هذا القلق بشخدام هذه التقنيات لأغراض ضارة.",
+      "summaryEn": "Tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This raises concerns about the use of these technologies for malicious purposes.",
+      "type": "malware",
+      "severity": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
+      "source": "Moonshot AI (news)",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "sec-2026-12-14-3",
+      "title": "انتهاكات الخصوصية في نماذج اللغة الكبيرة",
+      "titleEn": "Privacy Violations in Large Language Models",
+      "summary": "أظهرت الدراسات أن نماذج اللغة الكبيرة بانتظام تنتهك الخصوصية، حيث تم إرسال مليوني طلب تحتوي على معلومات شخصية. هذا يثير مخاوف كبيرة بشخصية البيانات في نماذج الذكاء الاصطناعي.",
+      "summaryEn": "Studies show that large language models regularly violate privacy, with nearly two million AI prompts containing personal information sent. This raises significant concerns about data privacy in AI models.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "sec-2026-12-14-4",
+      "title": "كاراكتر.إي أي تبيع بيانات المستخدمين الشخصية",
+      "titleEn": "Character.ai Selling Users' Personal Data",
+      "summary": "تسعى شركة كاراكتر.إي أي، التي تخضع لإجراءات إفلاس، لبيع ملايين محادثات المستخدمين. يثير هذا مخاوف كبيرة بشخصية البيانات واستخدامها لأغراض غير متوقعة.",
+      "summaryEn": "Character.ai, now in bankruptcy proceedings, wants to sell millions of user chat logs. This raises significant concerns about data privacy and its use for unexpected purposes.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-10"
+    }
+  ],
+  "benchmarks": {
+    "asOf": "2026-12-14",
+    "source": "LLM Stats",
+    "url": "https://llm-stats.com/",
+    "topModels": [
+      {
+        "name": "Claude Fable 5.2",
+        "org": "Anthropic",
+        "score": "59.9"
+      },
+      {
+        "name": "Claude Mythos 5.2",
+        "org": "Anthropic",
+        "score": "57.6"
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "org": "Google",
+        "score": "57.4"
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "org": "OpenAI",
+        "score": "57.3"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
+        "score": "57.2"
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "org": "OpenAI",
+        "score": "56.6"
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "org": "Google",
+        "score": "55.6"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "org": "Anthropic",
+        "score": "55.5"
+      },
+      {
+        "name": "GPT-6 Astra",
+        "org": "OpenAI",
+        "score": "54.8"
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "org": "Moonshot AI",
+        "score": "53.3"
+      }
+    ],
+    "highlights": "تتصدر نماذج Claude من Anthropic التصنيف الحالي مع Claude Fable 5.2 في المركز الأول بنسبة 59.9. هناك منافسة قوية بين النماذج الخمسة الأولى حيث الفارق بين المركز الأول والخامس لا يتجاوز 2.7 نقطة. Kimi K3.1 Pro هو النموذج الوحيد من بين أفضل 10 نماذج الذي لديه ترخيص مفتوح المصدر.",
+    "highlightsEn": "Claude models from Anthropic lead the current ranking with Claude Fable 5.2 in first place with a score of 59.9. There is fierce competition among the top five models where the gap between first and fifth place doesn't exceed 2.7 points. Kimi K3.1 Pro is the only model among the top 10 with an open-source license."
+  },
+  "knowledgeEntry": {
+    "id": "k-2026-12-14-تشغيل-نماذج-الذكاء-الاصطناعي-محليًا",
+    "title": "تشغيل نماذج الذكاء الاصطناعي محليًا",
+    "titleEn": "Running Local AI Models",
+    "why": "يوفر تشغيل نماذج الذكاء الاصطناعي محليًا خصوصية البيانات، عدم الاعتماد على الاتصال بالإنترنت، وتكاليف تشغيل أقل على المدى الطويل.",
+    "whyEn": "Running AI models locally provides data privacy, independence from internet connectivity, and lower long-term operational costs.",
+    "difficulty": "intermediate",
+    "track": "tools",
+    "steps": [
+      {
+        "title": "اختيار النموذج المناسب",
+        "detail": "حدد نموذجًا متوافقًا مع قدرات جهازك من حيث الحجم، المتطلبات، والأداء. النماذخ الصغيرة مثل LLaMA 3 8B أو Phi-3 تعمل بشكل جيد على أجهزة متوسطة."
+      },
+      {
+        "title": "تثبيت الأدوات اللازمة",
+        "detail": "تثبيت مكتبات مثل Transformers من Hugging Face، llama.cpp للنماذج التي تدعمها، أو Ollama لتسهيل تشغيل النماذج المختلفة."
+      },
+      {
+        "title": "تنزيل النموذج",
+        "detail": "قم بتنزيل النموذج المحدد من مصدر موثوق مثل Hugging Face Hub، مع مراعاة متطلبات التخزين والذاكرة."
+      },
+      {
+        "title": "تهيئة البيئة",
+        "detail": "إعداد البيئة البرمجية اللازمة لتشغيل النموذج، بما في ذلك إعدادات الذاكرة، المعالج، والموارد الأخرى."
+      },
+      {
+        "title": "تشغيل النموذج",
+        "detail": "تنفيذ النموذج المحلي باستخدام الكود المناسب، مع مراعاة تحسينات الأداء مثل دعم GPU إذا كان متاحًا."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Choose the appropriate model",
+        "detail": "Select a model compatible with your device's capabilities in terms of size, requirements, and performance. Small models like LLaMA 3 8B or Phi-3 work well on mid-range hardware."
+      },
+      {
+        "title": "Install necessary tools",
+        "detail": "Install libraries like Transformers from Hugging Face, llama.cpp for supported models, or Ollama to simplify running various models."
+      },
+      {
+        "title": "Download the model",
+        "detail": "Download the selected model from a trusted source like Hugging Face Hub, considering storage and memory requirements."
+      },
+      {
+        "title": "Set up the environment",
+        "detail": "Configure the necessary programming environment to run the model, including memory settings, processor, and other resources."
+      },
+      {
+        "title": "Run the model",
+        "detail": "Execute the local model using appropriate code, considering performance optimizations like GPU support if available."
+      }
+    ],
+    "code": "from transformers import AutoTokenizer, AutoModelForCausalLM\nimport torch\n\n# Load model and tokenizer\nmodel_name = \"microsoft/Phi-3-mini-4k-instruct\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.bfloat16, device_map=\"auto\")\n\n# Prepare input\nprompt = \"What are the benefits of running AI models locally?\"\ninputs = tokenizer(prompt, return_tensors=\"pt\").to(\"cuda\")\n\n# Generate response\noutputs = model.generate(**inputs, max_new_tokens=200)\nresponse = tokenizer.decode(outputs[0], skip_special_tokens=True)\n\nprint(response)",
+    "resources": [
+      {
+        "name": "Hugging Face Transformers",
+        "url": "https://huggingface.co/docs/transformers/index"
+      },
+      {
+        "name": "llama.cpp GitHub",
+        "url": "https://github.com/ggerganov/llama.cpp"
+      }
+    ],
+    "tags": [],
+    "quickRef": "",
+    "quickRefEn": "",
+    "quiz": [],
+    "addedAt": "2026-12-14"
+  }
+}

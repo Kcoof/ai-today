@@ -1,283 +1,297 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T22:59:48.430Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T20:34:04.470Z",
   "news": [
     {
-      "id": "n-2026-12-14-1",
-      "title": "إطلاق GPT-6.3 أسترا: النموذج الرائد الجديد من OpenAI",
-      "titleEn": "Launch of GPT-6.3 Astra: OpenAI's New Flagship Model",
-      "summary": "أعلنت OpenAI عن إطلاق GPT-6.3 أسترا، وهو أحدث نماذجها المتقدمة المصممة للتعامل مع المهام المعقدة. يمثل هذا النموذج تقدمًا كبيرًا في قدرات الذكاء الاصطناعي ويعزز مكانة OpenAI كرائدة في هذا المجال.",
-      "summaryEn": "OpenAI has announced the launch of GPT-6.3 Astra, its latest advanced model designed to handle complex tasks. This model represents a significant advancement in AI capabilities and reinforces OpenAI's position as a leader in the field.",
+      "id": "n-2026-12-16-7",
+      "title": "أرخص نموذج ذكاء اصطناعي من ديب سك يهزم GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
+      "titleEn": "DeepSeek's cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+      "summary": "حقق نموذج Deepseek V4.1 Flash الأرخص من حيث التكلفة تفوقًا ملحوظًا على النماذج الرائدة من OpenAI وAnthropic في اختبارات البرمجة.",
+      "summaryEn": "DeepSeek's most cost-effective V4.1 Flash model achieved remarkable superiority over leading models from OpenAI and Anthropic in coding benchmarks.",
       "category": "models",
       "importance": 5,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
       },
-      "publishedAt": "2026-12-11"
+      "publishedAt": "2026-12-14"
     },
     {
-      "id": "n-2026-12-14-2",
-      "title": "النماذج الصينية تتساوى مع النماذج الأمريكية في قدرات السيبرانية",
-      "titleEn": "Chinese Models Match US Capabilities in Cybersecurity Tests",
-      "summary": "أظهرت اختبارات بريطانية أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يعتبر هذا التطور ذا أهمية كبيرة في منافسة الذكاء الاصطناعي العالمي.",
-      "summaryEn": "British tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This development is significant in global AI competition.",
+      "id": "n-2026-12-16-1",
+      "title": "أولستيتة تعترف أخيرًا بأن انقطاع الخدمة التقني الكبير سببه هجمات سيبرانية مدعومة بالذكاء الاصطناعي",
+      "titleEn": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "شركة التأمين العملاقة تعترف بأنها لا تزال تحقق نطاق وتأثير الحادث، حيث تمكنت هجمات متقدمة مدعومة بالذكاء الاصطناعي من إحداث انقطاع كبير في خدماتها.",
+      "summaryEn": "The insurance giant says it's still investigating the scope and impact of the incident, where advanced AI-driven attacks caused significant service disruption.",
+      "category": "other",
+      "importance": 4,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-16-2",
+      "title": "برمجة الآلات الغريبة الديناميكية",
+      "titleEn": "Dynamic Weird Machine Programming",
+      "summary": "استخدمت OpenAI نموذج GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة في NGINX HTTP/2، مما يمثل تقدمًا في قدرات الأمن السيبراني.",
+      "summaryEn": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, representing advancement in cybersecurity capabilities.",
+      "category": "research",
+      "importance": 4,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-16-3",
+      "title": "دفع حدود المحادثات الطبيعية مع جيميني لايف 1 وجيميني لايف دupleكس 1",
+      "titleEn": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "تقدم Google DeepMind في قدرات المحادثة الطبيعية مع إطلاق Gemini Live 1 وGemini Live Duplex 1، مما يمثل قفزة نوعية في تفاعل الإنسان مع الذكاء الاصطناعي.",
+      "summaryEn": "Google DeepMind advances natural conversation capabilities with Gemini Live 1 and Gemini Live Duplex 1, representing a significant leap in human-AI interaction.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-16-4",
+      "title": "تقدم دفاع السيبرانية المتقدم مع جيميني تيتانيوم",
+      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "كشف Google DeepMind عن نموذج Gemini المتخصص في الدفاع السيبراني المتقدم، معززًا قدرات الأمن السيبراني للشركات والمنظمات.",
+      "summaryEn": "Google DeepMind unveiled Gemini Titanium, a specialized model for advanced cyber defense, enhancing cybersecurity capabilities for organizations.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-16-5",
+      "title": "كيمي K3.1 برو من مونشوت يتطابق كلود ميثوس في اختبارات السيبرانية",
+      "titleEn": "Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests",
+      "summary": "أظهر نموذج Kimi K3.1 Pro من شركة مونشوت الصينية قدرات متساوية مع النماذج الأمريكية الرائدة في اختبارات الأمن السيبراني، مما يمثل إنجازًا مهمًا.",
+      "summaryEn": "Moonshot's Chinese Kimi K3.1 Pro model showed capabilities equal to leading US models in cybersecurity tests, marking a significant achievement.",
       "category": "models",
       "importance": 4,
       "source": {
         "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
-      },
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "id": "n-2026-12-14-3",
-      "title": "تقييم DeepSeek البالغ 250 مليار دولار للاكتتاب العام",
-      "titleEn": "DeepSeek's $250 Billion IPO Valuation",
-      "summary": "تستهدف شركة DeepSeek تقييمًا بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو ما يمثل ثلاثة أضعاف تقييمها في أكتوبر. يعد هذا التقييم الأعلى على الإطلاق لشركة ذكاء اصطناعي صينية.",
-      "summaryEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation. This would be the highest valuation ever for a Chinese AI company.",
-      "category": "companies",
-      "importance": 4,
-      "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
-      },
-      "publishedAt": "2026-12-10"
-    },
-    {
-      "id": "n-2026-12-14-5",
-      "title": "GLM-5.3 يتجاوز آليات الأمان بنسبة 100%",
-      "titleEn": "GLM-5.3 Achieves 100% Safety Bypass",
-      "summary": "أبلغت Z.ai أن نموذج GLM-5.3 حقق تجاوزًا كاملًا لآليات الأمان، ويمكنه الآن بناء الثغرات الأمنية. يثير هذا القلق بشأن سلامة نماذج الذكاء الاصطناعي الكبيرة.",
-      "summaryEn": "Z.ai reported that GLM-5.3 has achieved a complete safety bypass and can now build exploits. This raises concerns about the safety of large AI models.",
-      "category": "other",
-      "importance": 4,
-      "source": {
-        "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5"
       },
       "publishedAt": "2026-12-11"
     },
     {
-      "id": "n-2026-12-14-4",
-      "title": "نيويورك تايمز ترفع دعوى ضد xAI",
-      "titleEn": "New York Times Sues xAI",
-      "summary": "رفعت صحيفة نيويورك تايمز دعوى ضد شركة xAI مالكة جروك، متهمة إياها باستخدام محتوى محمي بحقوق النشر لتدريب نماذجها. تطلب الصحيفة تدمير نماذج جروك كجزء من الدعوى.",
-      "summaryEn": "The New York Times has filed a lawsuit against xAI, the owner of Grok, accusing it of using copyrighted content to train its models. The newspaper is seeking the destruction of Grok models as part of the lawsuit.",
+      "id": "n-2026-12-16-6",
+      "title": "الصين تطلق تحديث نموذج الذكاء الاصطناعي من ديب سك مدرب على رقائق نفيديا وهواوي",
+      "titleEn": "China's DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+      "summary": "أطلقت شركة DeepSeek الصينية تحديثًا لنموذجها الذكي تم تدريبه على رقائق من كل من نفيديا وهواوي، مما يمثل إنجازًا تقنيًا كبيرًا.",
+      "summaryEn": "Chinese company DeepSeek released an upgraded AI model trained on chips from both Nvidia and Huawei, representing a significant technical achievement.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-16-8",
+      "title": "نموذج ديب سك فلاش الجديد يهزم سونيت 5.5 وGPT-6 أسترا في معايير البرمجة لدينا",
+      "titleEn": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "summary": "أكدت نتائج جديدة أن نموذج DeepSeek Flash يتفوق على منافسيه الرئيسيين من ناحية الأداء في مهام البرمجة، مما يعزز مكانته كأحد النماذج الرائدة.",
+      "summaryEn": "New results confirm that DeepSeek Flash outperforms its main competitors in programming tasks, reinforcing its position as one of the leading models.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-16-10",
+      "title": "تقدمات الذكاء الاصطناعي في التشفير تمثل خطرًا—فرصة",
+      "titleEn": "AI's Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "summary": "تسلط مقالة جديدة الضوء على الدور المزدوج للذكاء الاصطناعي في مجال التشفير ككل من تهديد وحل للمشاكل الأمنية المعقدة.",
+      "summaryEn": "A new article highlights AI's dual role in cryptography as both a threat and a solution to complex security problems.",
       "category": "regulation",
-      "importance": 3,
+      "importance": 4,
       "source": {
-        "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2xaTGtvbWluUk5qbm9EaDc1Y3hYNzVrNnV2Mk5obkFVZkp0SkRRckhsWHkzTkl1SnZfZzVZZkk3RDVvVmVNTU1EU2lXZ3JaREp3YVhlNmFwTmN2cC14UVlkczVjSF9VUnFkWkQ4MlRkY1l3Y1NGdklpSFhQZDE1clZ3?oc=5"
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
       },
       "publishedAt": "2026-12-09"
     },
     {
-      "id": "n-2026-12-14-6",
-      "title": "سكاي دايف: ميزة جديدة من OpenAI للتحكم في ماك",
-      "titleEn": "Skydive: OpenAI's New Mac Control Feature",
-      "summary": "كشفت OpenAI عن ميزة سكاي دايف التي تسمح لـ ChatGPT برؤية وتشغيل جهاز ماك في الوقت الفعلي. يمكن للمستخدمين إعطاء أوامر مكتوبة أو صوتية للتحكم في جهازهم.",
-      "summaryEn": "OpenAI unveiled Skydive, a feature that allows ChatGPT to see and operate a Mac in real time. Users can give typed or voice commands to control their device.",
-      "category": "tools",
+      "id": "n-2026-12-16-9",
+      "title": "الذكاء الاصطناعي يحل شفرة جيه.أو. موربورجون عام 1915",
+      "titleEn": "AI Solves J.O. Mauborgone's 1915 Cipher",
+      "summary": "نجح نظام ذكاء اصطناعي في حل شفرة تشفيرية تاريخية يعود تاريخها إلى عام 1915، مما يمثل إنجازًا في مجال الأمن السيبراني.",
+      "summaryEn": "An AI system successfully solved a historical cipher dating back to 1915, representing an achievement in cybersecurity.",
+      "category": "research",
       "importance": 3,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/meet-skydive"
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"
       },
       "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "n-2026-12-14-7",
-      "title": "موزيلا تكتشف 144 ثغرة في فايرفوكس باستخدام GPT-6 Cyber",
-      "titleEn": "Mozilla Finds 146 Firefox Bugs Using GPT-6 Cyber",
-      "summary": "أبلغت موزيلا عن اكتشاف 144 ثغرة في فايرفوكس خلال ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber. يوضح هذا التطبيق العملي للذكاء الاصطناعي في اختبار البرمجيات.",
-      "summaryEn": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. This demonstrates the practical application of AI in software testing.",
-      "category": "tools",
-      "importance": 3,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "publishedAt": "2026-12-11"
-    },
-    {
-      "id": "n-2026-12-14-8",
-      "title": "ديب سكيك تدريب نماذج على رقائق هواوي ونفيديا",
-      "titleEn": "DeepSeek Models Trained on Both Huawei and Nvidia Chips",
-      "summary": "كشفت شركة DeepSeek عن نموذج جديد تم تدريبه على كل من رقائق هواوي ونفيديا. يمثل هذا تنوعًا في الأجهزة المستخدمة في تدريب نماذج الذكاء الاصطناعي الكبيرة.",
-      "summaryEn": "DeepSeek revealed a new model trained on both Huawei and Nvidia chips. This represents diversity in hardware used for training large AI models.",
-      "category": "models",
-      "importance": 3,
-      "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5"
-      },
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "n-2026-12-14-9",
-      "title": "كوين-إس في جي من علي بابا: توليد المحتوى متعدد الوسائط",
-      "titleEn": "Qwen-SVG from Alibaba: Multimedia Content Generation",
-      "summary": "كشفت فريق علي بابا عن نموذج كوين-إس في جي الذي يمكنه توليد الصور والرسوم المتحركة والنص والأصوات ككود. يمثل هذا تقدمًا في توليد المحتوى المتعدد الوسائط.",
-      "summaryEn": "Alibaba's team unveiled Qwen-SVG, a model that can generate images, animations, text, and sound as code. This represents progress in multimedia content generation.",
-      "category": "models",
-      "importance": 3,
-      "source": {
-        "name": "Qwen (news)",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
-      },
-      "publishedAt": "2026-12-11"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-14-1",
-      "name": "GPT-6.3 Astra",
-      "org": "OpenAI",
-      "releaseDate": "2026-12-11",
-      "highlights": "نموذج رائد مصمم للتعامل مع المهام المعقدة والصعبة",
-      "highlightsEn": "Flagship model designed to handle complex and challenging tasks",
+      "id": "m-2026-12-16-1",
+      "name": "Gemini Titanium",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-16",
+      "highlights": "نموذج متخصص في الدفاع السيبراني المتقدم",
+      "highlightsEn": "Specialized model for advanced cyber defense",
       "specs": {
         "context": "1M"
       },
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
-      "id": "m-2026-12-14-2",
+      "id": "m-2026-12-16-2",
       "name": "Kimi K3.1 Pro",
-      "org": "Moonshot",
+      "org": "Moonshot AI",
       "releaseDate": "2026-12-11",
-      "highlights": "يتطابق مع نموذج أنثروبيك ميثوس في اختبارات الهجمات الإلكترونية",
-      "highlightsEn": "Matches Anthropic's Mythos model in cyberattack tests",
+      "highlights": "يتطابق مع النماذج الأمريكية الرائدة في قدرات السيبرانية",
+      "highlightsEn": "Matches US models in cybersecurity capabilities",
       "specs": {
-        "context": "Unknown"
+        "context": "1M"
       },
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5"
     },
     {
-      "id": "m-2026-12-14-3",
-      "name": "GLM-5.3",
-      "org": "Z.ai",
-      "releaseDate": "2026-12-11",
-      "highlights": "حقق تجاوزًا كاملًا لآليات الأمان ويمكنه بناء الثغرات الأمنية",
-      "highlightsEn": "Achieved complete safety bypass and can build exploits",
+      "id": "m-2026-12-16-3",
+      "name": "DeepSeek V4.1",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-15",
+      "highlights": "مدرب على رقائق نفيديا وهواوي معًا",
+      "highlightsEn": "Trained on both Nvidia and Huawei chips",
       "specs": {
-        "context": "Unknown"
+        "context": "1M"
       },
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
     },
     {
-      "id": "m-2026-12-14-4",
-      "name": "Qwen-SVG",
-      "org": "Alibaba",
-      "releaseDate": "2026-12-11",
-      "highlights": "يولد الصور والرسوم المتحركة والنص والأصوات ككود",
-      "highlightsEn": "Generates images, animations, text, and sound as code",
-      "specs": {
-        "context": "Unknown"
-      },
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5"
-    },
-    {
-      "id": "m-2026-12-14-5",
+      "id": "m-2026-12-16-4",
       "name": "DeepSeek V4.1 Flash",
       "org": "DeepSeek",
       "releaseDate": "2026-12-14",
-      "highlights": "تحديث للنموذج مع وكلاء أسرع",
-      "highlightsEn": "Model update with faster agents",
+      "highlights": "يتفوق على النماذج الرائدة في معايير البرمجة",
+      "highlightsEn": "Outperforms leading models on coding benchmarks",
       "specs": {
-        "context": "Unknown"
+        "context": "1M"
       },
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
     },
     {
-      "id": "m-2026-12-14-6",
-      "name": "DeepSeek Model",
+      "id": "m-2026-12-16-5",
+      "name": "DeepSeek V4.1 Flash",
       "org": "DeepSeek",
-      "releaseDate": "2026-12-14",
-      "highlights": "مدرب على كل من رقائق هواوي ونفيديا",
-      "highlightsEn": "Trained on both Huawei and Nvidia chips",
+      "releaseDate": "2026-12-15",
+      "highlights": "كفئ بما يكفي للتشغيل على أجهزة المستهلك",
+      "highlightsEn": "Efficient enough to run on consumer hardware",
       "specs": {
-        "context": "Unknown"
+        "context": "1M"
       },
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0toanNBZnJ3WkdyRGNGdEFtcy1GUGVzaUUyVFhFVDBIZ0dyTnJDbFg1SUMzc1FxS3I2dWhmdW1mMXROZktROHBxQnJrVzJWTXJDendBeXRFMXBydDNVUEtkcnpzZnZ3TUpwdTZFVDdxaVU5dGViVXpxa3VwcnRONUVNSUJsYzJTZ1cwWi0tSWJacnJ1eG1Db3JMV3pNdGdKbmVRc1Nxall0TXBKajFlY2NpYlhoMV81c1lsX2g1U1g1VjVVcVA2cnJvRy1EM2ZaZ2E0LUFlT2w0ajFZWEVEemZNSFZfTzQ1d2p3WXpBdktWUjFBTFHSAfsBQVVfeXFMT1g5cXIwT19YaUV1Z3VxZ3ZaUU1nUzZRRGZkZG1ZRG93MU5TelA3RzRlbzlOVkFsUEo5amE4Uk1YMnRPVFdxWVRwTnZTaktJempBSVNDVjZhY2ZualpTY1lIQUsxZUNabjhkdkNJMWdfTFM5cDRyOUprcWpUTVgzcUVSbldaSDBfQ01rY1BGTTJBSXFGaVBPMDY5WjdmaDN3a09kMmZ2Y0VyY0t3TVE0TE5SOXpza25vc0xyNkxxeUFyM2stS2RQUVlUeUx6VEZLdnVfdTRtX0x6bmZfNUs4Yk5GRkRHa211Z1Nta0hTX0Q5NEh5aThhcER6a1U?oc=5"
+    },
+    {
+      "id": "m-2026-12-16-6",
+      "name": "DeepSeek V4.1 Flash",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-16",
+      "highlights": "تفوق ملحوظ في مهام البرمجة",
+      "highlightsEn": "Superior performance in programming tasks",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-14-1",
-      "text": "تستهدف شركة DeepSeek تقييمًا بلغ 250 مليار دولار للاكتتاب العام في شنغهاي، وهو ما يمثل ثلاثة أضعاف تقييمها في أكتوبر. يعد هذا التقييم الأعلى على الإطلاق لشركة ذكاء اصطناعي صينية.",
-      "textEn": "DeepSeek is targeting a $250 billion valuation for its Shanghai IPO, nearly triple its October valuation. This would be the highest valuation ever for a Chinese AI company.",
+      "id": "h-2026-12-16-1",
+      "text": "تأكيد عالمي على قدرات هجمات الذكاء الاصطناعي بعد أن اعترف عملاق التأمين الأولستيتة أن انقطاع الخدمة الكبير سببه هجمات مدعومة بالذكاء الاصطناعي",
+      "textEn": "Real-world confirmation of AI attack capabilities after Allstate admitted the massive outage was caused by AI-driven attacks",
       "level": "critical",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
-      "id": "h-2026-12-14-2",
-      "text": "أظهرت اختبارات بريطانية أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يعتبر هذا التطور ذا أهمية كبيرة في منافسة الذكاء الاصطناعي العالمي.",
-      "textEn": "British tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This development is significant in global AI competition.",
-      "level": "critical",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5"
-    },
-    {
-      "id": "h-2026-12-14-3",
-      "text": "تتعهد OpenAI بـ 100 مليون دولار كقروض لصندوق تسريع الإسكان. الهدف هو دعم حلول الإسكان بأسعار معقولة في المناطق التي تواجه ضغطًا على السوق.",
-      "textEn": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to support affordable housing solutions in areas facing market pressure.",
+      "id": "h-2026-12-16-2",
+      "text": "النموذج الصيني ديب سك يتفوق على النماذج الأمريكية الرائدة في معايير البرمجة، مما يمثل نقلة نوعية في المنافسة العالمية للذكاء الاصطناعي",
+      "textEn": "Chinese DeepSeek model outperforms leading US models in coding benchmarks, representing a significant shift in global AI competition",
       "level": "info",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+    },
+    {
+      "id": "h-2026-12-16-3",
+      "text": "الذكاء الاصطناعي يلعب دورًا مزدوجًا في مجال التشفير ككل من تهديد وحل للمشاكل الأمنية، مما يطرح تحديات جديدة للسياسات التنظيمية",
+      "textEn": "AI plays a dual role in cryptography as both threat and solution to security problems, raising new challenges for regulatory policies",
+      "level": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-14-1",
-      "title": "GLM-5.3 يتجاوز آليات الأمان بنسبة 100%",
-      "titleEn": "GLM-5.3 Achieves 100% Safety Bypass",
-      "summary": "أبلغت Z.ai أن نموذج GLM-5.3 حقق تجاوزًا كاملًا لآليات الأمان، ويمكنه الآن بناء الثغرات الأمنية. يثير هذا القلق بشأن سلامة نماذج الذكاء الاصطناعي الكبيرة.",
-      "summaryEn": "Z.ai reported that GLM-5.3 has achieved a complete safety bypass and can now build exploits. This raises concerns about the safety of large AI models.",
-      "type": "backdoor",
+      "id": "sec-2026-12-16-1",
+      "title": "أدوات الذكاء الاصطناعي تستهدف أولستيتة بشكل مستمر",
+      "titleEn": "AI Tools Target Allstate Continuously",
+      "summary": "تستخدم أدوات الهجوم القائمة على الذكاء الاصطناعي استراتيجيات متطورة لاستهداف شركة التأمين العملاقة بشكل مستمر، مما يسلط الضوء على التهديدات المتزايدة ضد البنية التحتية الحيوية.",
+      "summaryEn": "AI-powered attack tools use sophisticated strategies to continuously target the insurance giant, highlighting growing threats to critical infrastructure.",
+      "type": "breach",
       "severity": "critical",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yeUk3T0hqZXNtZEVjODlzUmY4aFk4ejhUNjdFVW5vVmdkeGtMZmgzdFJiVm5VeXNLSUFHQXR5TGlfcWFTbWdVcjhxazJLMGwzNFhsTlgzaE9SQWRCYjFacVNqazVLYmkyOU1wdHpXelh6ZDg4Uk1KMA?oc=5",
-      "source": "Z.ai (news)",
-      "date": "2026-12-11"
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "date": "2026-12-16"
     },
     {
-      "id": "sec-2026-12-14-2",
-      "title": "النماذج الصينية وقدراتها على الهجمات الإلكترونية",
-      "titleEn": "Chinese Models and Their Cyberattack Capabilities",
-      "summary": "أظهرت اختبارات أن النماذج الصينية المفتوحة المصدر تتفاوت في قدراتها على الهجمات الإلكترونية، حيث تطابق نموذج أنثروبيك ميثوس. يثير هذا القلق بشخدام هذه التقنيات لأغراض ضارة.",
-      "summaryEn": "Tests have shown that Chinese open-source models vary in their cyberattack capabilities, matching Anthropic's Mythos model. This raises concerns about the use of these technologies for malicious purposes.",
-      "type": "malware",
-      "severity": "warning",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
-      "source": "Moonshot AI (news)",
-      "date": "2026-12-09"
+      "id": "sec-2026-12-16-2",
+      "title": "الهجمات المدعومة بالذكاء الاصطناعي تسبب انقطاعًا كبيرًا في خدمات أولستيتة",
+      "titleEn": "AI-Driven Attacks Cause Major Outage",
+      "summary": "أكدت شركة التأمين العملاقة أن انقطاع الخدمة التقني الكبير الذي شهدته مؤخرًا كان نتيجة لهجمات متقدمة مدعومة بالذكاء الاصطناعي، مما يمثل تهديدًا خطيرًا للشركات الكبرى.",
+      "summaryEn": "The insurance giant confirmed that the recent massive tech outage was caused by advanced AI-driven attacks, representing a serious threat to major corporations.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15"
     },
     {
-      "id": "sec-2026-12-14-3",
-      "title": "انتهاكات الخصوصية في نماذج اللغة الكبيرة",
-      "titleEn": "Privacy Violations in Large Language Models",
-      "summary": "أظهرت الدراسات أن نماذج اللغة الكبيرة بانتظام تنتهك الخصوصية، حيث تم إرسال مليوني طلب تحتوي على معلومات شخصية. هذا يثير مخاوف كبيرة بشخصية البيانات في نماذج الذكاء الاصطناعي.",
-      "summaryEn": "Studies show that large language models regularly violate privacy, with nearly two million AI prompts containing personal information sent. This raises significant concerns about data privacy in AI models.",
+      "id": "sec-2026-12-16-3",
+      "title": "الذكاء الاصطناعي يستعيد النص من الصوت",
+      "titleEn": "AI Recovers Text from Audio",
+      "summary": "تمكن نظام ذكاء اصطناعي من إعادة بناء النص المكتوب من تسجيلات صوتية للكتابة فقط، مما يمثل ثغرة أمنية جديدة في خصوصية الاتصالات.",
+      "summaryEn": "An AI system can reconstruct typed text from audio recordings of typing only, representing a new security vulnerability in communication privacy.",
       "type": "breach",
       "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
       "source": "Schneier on Security",
-      "date": "2026-12-07"
+      "date": "2026-12-15"
     },
     {
-      "id": "sec-2026-12-14-4",
-      "title": "كاراكتر.إي أي تبيع بيانات المستخدمين الشخصية",
-      "titleEn": "Character.ai Selling Users' Personal Data",
-      "summary": "تسعى شركة كاراكتر.إي أي، التي تخضع لإجراءات إفلاس، لبيع ملايين محادثات المستخدمين. يثير هذا مخاوف كبيرة بشخصية البيانات واستخدامها لأغراض غير متوقعة.",
-      "summaryEn": "Character.ai, now in bankruptcy proceedings, wants to sell millions of user chat logs. This raises significant concerns about data privacy and its use for unexpected purposes.",
+      "id": "sec-2026-12-16-4",
+      "title": "الذكاء الاصطناعي يحل شفرة تاريخية",
+      "titleEn": "AI Breaks Historical Cipher",
+      "summary": "نجح نظام ذكاء اصطناعي في حل شفرة تشفيرية تاريخية يعود تاريخها إلى عام 1915، مما يثير مخاوف بشأن قدرة الذكاء الاصطناعي على كسر أنظمة التشفير الحديثة.",
+      "summaryEn": "An AI system successfully solved a historical cipher from 1915, raising concerns about AI's ability to break modern encryption systems.",
       "type": "breach",
-      "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "severity": "info",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "source": "Schneier on Security",
-      "date": "2026-12-10"
+      "date": "2026-12-14"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-16",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
@@ -332,76 +346,119 @@
         "score": "53.3"
       }
     ],
-    "highlights": "تتصدر نماذج Claude من Anthropic التصنيف الحالي مع Claude Fable 5.2 في المركز الأول بنسبة 59.9. هناك منافسة قوية بين النماذج الخمسة الأولى حيث الفارق بين المركز الأول والخامس لا يتجاوز 2.7 نقطة. Kimi K3.1 Pro هو النموذج الوحيد من بين أفضل 10 نماذج الذي لديه ترخيص مفتوح المصدر.",
-    "highlightsEn": "Claude models from Anthropic lead the current ranking with Claude Fable 5.2 in first place with a score of 59.9. There is fierce competition among the top five models where the gap between first and fifth place doesn't exceed 2.7 points. Kimi K3.1 Pro is the only model among the top 10 with an open-source license."
+    "highlights": "يحتل نموذج Claude Fable 5.2 المركز الأول في الترتيب الحالي مع 59.9 نقطة، بينما تنافس النماذج القلبة المراكز العليا. تسيطر نماذج Claude على معظم المراكز الأولى، مع وجود منافسة قوية بين Google و OpenAI في المراكز المتوسطة. يمثل نموذج Kimi K3.1 Pro أعلى نموذج مفتوح المصدر في الترتيب.",
+    "highlightsEn": "Claude Fable 5.2 currently leads the ranking with 59.9 points, while closely competing models vie for top positions. Claude models dominate most of the top spots, with strong competition between Google and OpenAI in mid-ranks. Kimi K3.1 Pro represents the highest open-source model in the ranking."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-14-تشغيل-نماذج-الذكاء-الاصطناعي-محليًا",
-    "title": "تشغيل نماذج الذكاء الاصطناعي محليًا",
-    "titleEn": "Running Local AI Models",
-    "why": "يوفر تشغيل نماذج الذكاء الاصطناعي محليًا خصوصية البيانات، عدم الاعتماد على الاتصال بالإنترنت، وتكاليف تشغيل أقل على المدى الطويل.",
-    "whyEn": "Running AI models locally provides data privacy, independence from internet connectivity, and lower long-term operational costs.",
+    "id": "k-2026-12-16-قواعد-البيانات-المتجهة-لتطبيقات-الذكاء-الاصطناعي",
+    "title": "قواعد البيانات المتجهة لتطبيقات الذكاء الاصطناعي",
+    "titleEn": "Vector Databases for AI Applications",
+    "why": "تعتبر قواعد البيانات المتجهة أساسية لتخزين واسترجاع البيانات غير المهيكلة مثل النصوص والصور والصوت بكفاءة عالية، مما يمكّن تطبيقات الذكاء الاصطناعي من إجراء عمليات بحث تشابه دقيقة.",
+    "whyEn": "Vector databases are essential for efficiently storing and retrieving unstructured data like text, images, and audio, enabling AI applications to perform accurate similarity search operations.",
     "difficulty": "intermediate",
     "track": "tools",
     "steps": [
       {
-        "title": "اختيار النموذج المناسب",
-        "detail": "حدد نموذجًا متوافقًا مع قدرات جهازك من حيث الحجم، المتطلبات، والأداء. النماذخ الصغيرة مثل LLaMA 3 8B أو Phi-3 تعمل بشكل جيد على أجهزة متوسطة."
+        "title": "فهم التضمينات المتجهة",
+        "detail": "تعلم كيفية تحويل البيانات غير المهيكلة إلى متجهات رقمية تمثل المعاني الدلالية للبيانات. كل متجه يمثل نقطة في فضاء متعدد الأبعاد حيث تشبه المتجهات القريبة معنى."
       },
       {
-        "title": "تثبيت الأدوات اللازمة",
-        "detail": "تثبيت مكتبات مثل Transformers من Hugging Face، llama.cpp للنماذج التي تدعمها، أو Ollama لتسهيل تشغيل النماذج المختلفة."
+        "title": "اختيار قاعدة بيانات متجهة",
+        "detail": "استكشف خيارات قواعد البيانات المتجهة مثل FAISS، Chroma، Pinecone، أو Milvus. اختر بناءً على احتياجاتك من الحجم، الأداء، والتكلفة."
       },
       {
-        "title": "تنزيل النموذج",
-        "detail": "قم بتنزيل النموذج المحدد من مصدر موثوق مثل Hugging Face Hub، مع مراعاة متطلبات التخزين والذاكرة."
+        "title": "إعداد قاعدة البيانات",
+        "detail": "قم بتثبيت المكتبات اللازمة وإعداد الاتصال بقاعدة البيانات. قم بتهيئة المعلمات الأساسية مثل أبعاد المتجهات ومساحة القياس المستخدمة للمقارنة."
       },
       {
-        "title": "تهيئة البيئة",
-        "detail": "إعداد البيئة البرمجية اللازمة لتشغيل النموذج، بما في ذلك إعدادات الذاكرة، المعالج، والموارد الأخرى."
+        "title": "الفهرسة والاستعلام",
+        "detail": "أضف البيانات إلى قاعدة البيانات باستخدام عمليات الفهرسة، ثم قم بإجراء استعلامات للعثور على العناصر الأكثر تشابهًا مع متجه معين باستخدام خوارزميات مثل KNN أو ANN."
       },
       {
-        "title": "تشغيل النموذج",
-        "detail": "تنفيذ النموذج المحلي باستخدام الكود المناسب، مع مراعاة تحسينات الأداء مثل دعم GPU إذا كان متاحًا."
+        "title": "تحسين الأداء",
+        "detail": "طبق تقنيات التحسين مثل التجزئة، التكميم، والفهرسات المتخصصة لتحسين سرعة الاستعلامات وتقليل استهلاك الذاكرة."
       }
     ],
     "stepsEn": [
       {
-        "title": "Choose the appropriate model",
-        "detail": "Select a model compatible with your device's capabilities in terms of size, requirements, and performance. Small models like LLaMA 3 8B or Phi-3 work well on mid-range hardware."
+        "title": "Understanding Vector Embeddings",
+        "detail": "Learn how to convert unstructured data into numerical vectors that represent the semantic meanings of the data. Each vector represents a point in a multi-dimensional space where similar vectors have similar meanings."
       },
       {
-        "title": "Install necessary tools",
-        "detail": "Install libraries like Transformers from Hugging Face, llama.cpp for supported models, or Ollama to simplify running various models."
+        "title": "Choosing a Vector Database",
+        "detail": "Explore vector database options like FAISS, Chroma, Pinecone, or Milvus. Choose based on your needs for scale, performance, and cost."
       },
       {
-        "title": "Download the model",
-        "detail": "Download the selected model from a trusted source like Hugging Face Hub, considering storage and memory requirements."
+        "title": "Setting Up the Database",
+        "detail": "Install necessary libraries and set up the database connection. Configure basic parameters like vector dimensions and the distance metric used for comparison."
       },
       {
-        "title": "Set up the environment",
-        "detail": "Configure the necessary programming environment to run the model, including memory settings, processor, and other resources."
+        "title": "Indexing and Querying",
+        "detail": "Add data to the database using indexing operations, then perform queries to find the most similar items to a given vector using algorithms like KNN or ANN."
       },
       {
-        "title": "Run the model",
-        "detail": "Execute the local model using appropriate code, considering performance optimizations like GPU support if available."
+        "title": "Optimizing Performance",
+        "detail": "Apply optimization techniques like sharding, quantization, and specialized indexes to improve query speed and reduce memory consumption."
       }
     ],
-    "code": "from transformers import AutoTokenizer, AutoModelForCausalLM\nimport torch\n\n# Load model and tokenizer\nmodel_name = \"microsoft/Phi-3-mini-4k-instruct\"\ntokenizer = AutoTokenizer.from_pretrained(model_name)\nmodel = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=torch.bfloat16, device_map=\"auto\")\n\n# Prepare input\nprompt = \"What are the benefits of running AI models locally?\"\ninputs = tokenizer(prompt, return_tensors=\"pt\").to(\"cuda\")\n\n# Generate response\noutputs = model.generate(**inputs, max_new_tokens=200)\nresponse = tokenizer.decode(outputs[0], skip_special_tokens=True)\n\nprint(response)",
+    "code": "import chromadb\n\n# Initialize Chroma client\nclient = chromadb.Client()\n\n# Create a collection\ncollection = client.create_collection(\"my_collection\")\n\n# Add some documents with embeddings\ncollection.add(\n    documents=[\"The cat sat on the mat\", \"A feline was resting on the rug\"],\n    embeddings=[[0.1, 0.2, 0.3], [0.4, 0.5, 0.6]],\n    ids=[\"doc1\", \"doc2\"]\n)\n\n# Query the collection\nresults = collection.query(\n    query_texts=[\"An animal resting on furniture\"],\n    n_results=1\n)\n\nprint(results)",
     "resources": [
       {
-        "name": "Hugging Face Transformers",
-        "url": "https://huggingface.co/docs/transformers/index"
+        "name": "Chroma Documentation",
+        "url": "https://docs.trychroma.com"
       },
       {
-        "name": "llama.cpp GitHub",
-        "url": "https://github.com/ggerganov/llama.cpp"
+        "name": "FAISS GitHub",
+        "url": "https://github.com/facebookresearch/faiss"
+      },
+      {
+        "name": "Vector Database Guide",
+        "url": "https://www.pinecone.io/learn/vector-database/"
       }
     ],
-    "tags": [],
-    "quickRef": "",
-    "quickRefEn": "",
-    "quiz": [],
-    "addedAt": "2026-12-14"
+    "tags": [
+      "قواعد بيانات",
+      "متجهات",
+      "بحث التشابه",
+      "تطبيقات الذكاء الاصطناعي"
+    ],
+    "quickRef": "قواعد البيانات المتجهة تخزن البيانات كمتجهات رقمية للبحث عن التشابه بدقة. تتضمن إعداد قاعدة البيانات، الفهرسة، والاستعلام لتحسين أداء تطبيقات الذكاء الاصطناعي.",
+    "quickRefEn": "Vector databases store data as numerical vectors for accurate similarity search. Include setting up the database, indexing, and querying to optimize AI application performance.",
+    "quiz": [
+      {
+        "q": "ما هي الوظيفة الأساسية لقواعد البيانات المتجهة؟",
+        "options": [
+          "تخزين البيانات المهيكلة",
+          "البحث عن التشابه بين البيانات غير المهيكلة",
+          "تشفير البيانات",
+          "ضغط البيانات"
+        ],
+        "answer": 1,
+        "explain": "تستخدم قواعد البيانات المتجهة بشكل أساسي للبحث عن التشابه بين البيانات غير المهيكلة مثل النصوص والصور من خلال تمثيلها كمتجهات رقمية."
+      },
+      {
+        "q": "ما هي الخوارزمية الأكثر شيوعًا المستخدمة في قواعد البيانات المتجهة للاستعلام؟",
+        "options": [
+          "فرز الفقرة",
+          "البحث عن أقرب جار (KNN)",
+          "فرز الفقرة",
+          "فرز الفقرة"
+        ],
+        "answer": 1,
+        "explain": "يستخدم البحث عن أقرب جار (KNN) بشكل شائع في قواعد البيانات المتجهة للعثور على العناصر الأكثر تشابهًا مع متجه معين."
+      },
+      {
+        "q": "ما هو الفرق بين قاعدة بيانات SQL وقاعدة بيانات متجهة؟",
+        "options": [
+          "لا يوجد فرق",
+          "قواعد البيانات المتجهة مصممة للبيانات غير المهيكلة",
+          "قواعد البيانات المتجهة أسرع دائمًا",
+          "قواعد البيانات المتجهة أرخص"
+        ],
+        "answer": 1,
+        "explain": "قواعد البيانات المتجهة مصممة خصيصًا للتعامل مع البيانات غير المهيكلة وتخزينها كمتجهات للبحث عن التشابه، بينما تركز قواعد بيانات SQL على البيانات المهيكلة."
+      }
+    ],
+    "addedAt": "2026-12-16"
   }
 }
