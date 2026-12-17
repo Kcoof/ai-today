@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-17-تنفيذ-أخلاقيات-الذكاء-الاصطناعي-في-التطبيقات",
+      "title": "تنفيذ أخلاقيات الذكاء الاصطناعي في التطبيقات",
+      "titleEn": "Implementing AI Ethics in Applications",
+      "why": "مع تزايد استخدام الذكاء الاصطناعي في جميع جوانب الحياة، أصبحت أخلاقيات الذكاء الاصطناعي ضرورة لضمان أن الأنظمة الذكية تعمل بشكل عادل ومسؤول.",
+      "whyEn": "As AI systems become more powerful and pervasive, implementing ethical considerations is crucial to prevent harm, ensure fairness, and maintain public trust in AI technologies.",
+      "difficulty": "intermediate",
+      "track": "security",
+      "steps": [
+        {
+          "title": "تحديد القيم الأخلاقية الأساسية",
+          "detail": "حدد القيم الأساسية التي يجب أن تعكسها نظامك الذكي مثل العدالة والشفافية والمساءلة. تأكد من أن هذه القيم تتوافق مع المعايير الأخلاقية الصناعية والقانونية."
+        },
+        {
+          "title": "تقييم المخاطر الأخلاقية",
+          "detail": "قم بتقييم كيفية تأثير نظامك الذكي على مختلف المجموعات. ابحث عن تحيزات محتملة في البيانات أو الخوارزميات التي قد تؤدي إلى نتائج غير عادلة."
+        },
+        {
+          "title": "تصميم معايير أخلاقية",
+          "detail": "أنشئ معايير واضحة لاتخاذ القرارات الأخلاقية في نظامك. يجب أن تشمل هذه المعايير كيفية التعامل مع البيانات الحساسة والخصوصية والشفافية في العمليات."
+        },
+        {
+          "title": "دمج آليات الرقابة",
+          "detail": "قم بدمج آليات للمراجعة والرقابة المستمرة على أداء النظام. يجب أن تشمل هذه الآليات إمكانية الإبلاغ عن المشاكل الأخلاقية وتصحيحها."
+        },
+        {
+          "title": "التدريب المستمر",
+          "detail": "قدم تدريباً مستمراً لمطوري المستخدمين حول الأخلاقيات المتعلقة بالذكاء الاصطناعي. يجب أن يشمل هذا التدريب كيفية التعامل مع المواقف الأخلاقية المعقدة."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Identify Core Ethical Values",
+          "detail": "Determine the core values that your AI system should reflect, such as fairness, transparency, and accountability. Ensure these values align with industry and ethical standards."
+        },
+        {
+          "title": "Assess Ethical Risks",
+          "detail": "Evaluate how your AI system might impact different groups. Look for potential biases in data or algorithms that could lead to unfair outcomes."
+        },
+        {
+          "title": "Design Ethical Guidelines",
+          "detail": "Create clear guidelines for ethical decision-making in your system. These guidelines should include handling sensitive data, privacy considerations, and operational transparency."
+        },
+        {
+          "title": "Implement Oversight Mechanisms",
+          "detail": "Integrate mechanisms for ongoing review and monitoring of your system's performance. These should include channels for reporting and addressing ethical issues."
+        },
+        {
+          "title": "Continuous Training",
+          "detail": "Provide ongoing training for developers and users on AI-related ethics. This should cover how to handle complex ethical situations that may arise."
+        }
+      ],
+      "code": "",
+      "resources": [
+        {
+          "name": "IEEE Ethically Aligned Design",
+          "url": "https://ethicsinaction.ieee.org/"
+        },
+        {
+          "name": "EU AI Ethics Guidelines",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/european-ai-alliance"
+        },
+        {
+          "name": "Google AI Principles",
+          "url": "https://ai.google/principles"
+        }
+      ],
+      "tags": [
+        "أخلاقيات الذكاء الاصطناعي",
+        "الشفافية",
+        "العدالة",
+        "المساءلة"
+      ],
+      "quickRef": "تنفيذ أخلاقيات الذكاء الاصطناعي يتضمن تحديد القيم الأساسية، تقييم المخاطر، تصميم المعايير، دمج آليات الرقابة، والتدريب المستمر.",
+      "quickRefEn": "Implementing AI ethics involves identifying core values, assessing risks, designing guidelines, implementing oversight mechanisms, and continuous training.",
+      "quiz": [
+        {
+          "q": "ما هو الخطوة الأولى في تنفيذ أخلاقيات الذكاء الاصطناعي؟",
+          "options": [
+            "تقييم المخاطر الأخلاقية",
+            "تحديد القيم الأخلاقية الأساسية",
+            "تصميم معايير أخلاقية",
+            "دمج آليات الرقابة"
+          ],
+          "answer": 1,
+          "explain": "الخطوة الأولى هي تحديد القيم الأخلاقية الأساسية التي يجب أن تعكسها النظام الذكي، ثم تتبعها باقي الخطوات."
+        },
+        {
+          "q": "ما هو الهدف من دمج آليات الرقابة في أنظمة الذكاء الاصطناعي؟",
+          "options": [
+            "زيادة السرعة",
+            "ضمان المساءلة والشفافية",
+            "تقليل التكاليف",
+            "زيادة الدقة"
+          ],
+          "answer": 1,
+          "explain": "آليات الرقابة تضمن أن النظام يعمل بشكل أخلاقي من خلال السماح بالمراجعة المستمرة والإبلاغ عن المشاكل الأخلاقية."
+        },
+        {
+          "q": "ما هو أحد المخاطر الأخلاقية الرئيسية التي يجب مراعاتها؟",
+          "options": [
+            "زيادة استخدام الموارد",
+            "التحيز في البيانات أو الخوارزميات",
+            "زيادة وقت التطوير",
+            "زيادة تعقيد النظام"
+          ],
+          "answer": 1,
+          "explain": "التحيز في البيانات أو الخوارزميات هو أحد المخاطر الأخلاقية الرئيسية التي يمكن أن تؤدي إلى نتائج غير عادلة وتعزز التمييز."
+        }
+      ],
+      "addedAt": "2026-12-17"
+    },
+    {
       "id": "k-2026-12-16-قواعد-البيانات-المتجهة-لتطبيقات-الذكاء-الاصطناعي",
       "title": "قواعد البيانات المتجهة لتطبيقات الذكاء الاصطناعي",
       "titleEn": "Vector Databases for AI Applications",
