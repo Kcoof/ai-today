@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:41:42.880Z",
+  "news": [
+    {
+      "id": "n-2026-12-17-9",
+      "title": "أرخص نموذج ذكاء اصطناعي من ديب سك يهزم GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
+      "titleEn": "DeepSeek's cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+      "summary": "حقق أرخص نموذج ذكاء اصطناعي من DeepSeek تفوقًا كبيرًا على GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة، مما يمثل إنجازًا كبيرًا في تطوير نماذج الذكاء الاصطناعي.",
+      "summaryEn": "DeepSeek's cheapest AI model has significantly outperformed GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks, representing a major achievement in AI model development.",
+      "category": "models",
+      "importance": 5,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+      },
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "n-2026-12-17-1",
+      "title": "تطلق جوجل التيتانيوم، أول نموذج متخصص في الأمن السيبراني",
+      "titleEn": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "أطلقت جوجل نموذج التيتانيوم، وهو أول نموذج متخصص في مجال الأمن السيبراني المتقدم، يمتلك قدرات هائلة في اكتشاف التهديدات والاستجابة لها.",
+      "summaryEn": "Google has launched Titanium, its first dedicated frontier cyber model, boasting significant powers in threat detection and response.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-17-3",
+      "title": "دفع حدود المحادثات الطبيعية مع جيميني لايف 1 وجيميني لايف دupleكس 1",
+      "titleEn": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "قدمت Google Deep نماذج جيميني لايف 1 وجيميني لايف دupleكس 1 التي تدعم المحادثات الطبيعية المعقدة والفورية، مما يمثل تقدمًا كبيرًا في تفاعل الإنسان مع الآلات.",
+      "summaryEn": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1 models that support complex and real-time natural conversations, representing significant progress in human-machine interaction.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-17-4",
+      "title": "تقدم دفاع السيبرانية المتقدم مع جيميني تيتانيوم",
+      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "يقدم نموذج جيميني تيتانيوم من Google DeepMind تقدمًا كبيرًا في الدفاع السيبراني المتقدم، مع قدرات فريدة في اكتشاف التهديدات والاستجابة لها.",
+      "summaryEn": "Gemini Titanium from Google DeepMind offers significant advancement in frontier cyber defense, with unique capabilities in threat detection and response.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "n-2026-12-17-10",
+      "title": "يطلق ديب سك ترقية ذكاء اصطناعي مدربة على شريحة Nvidia وHuawei",
+      "titleEn": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+      "summary": "أطلقت DeepSeek ترقية لنموذجها الذكي مدربة على شريحة Nvidia وHuawei، مما يمثل تقدمًا كبيرًا في القدرة على العمل على منصات متنوعة.",
+      "summaryEn": "DeepSeek released an upgrade to its AI model trained on both Nvidia and Huawei chips, representing significant progress in multi-platform capabilities.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-17-2",
+      "title": "برمجة الآلات الغريبة الديناميكية",
+      "titleEn": "Dynamic Weird Machine Programming",
+      "summary": "استخدمت OpenAI تقنية برمجة الآلات الغريبة الديناميكية مع GPT-6 Cyber لتقييم ثغرة في NGINX HTTP/2، مما يمثل تقدمًا في هندسة الأمن السيبراني.",
+      "summaryEn": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, representing progress in cybersecurity engineering.",
+      "category": "research",
+      "importance": 3,
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-17-5",
+      "title": "ليريا 4: تطوير إنشاء الموسيقى إلى إنتاج مشترك",
+      "titleEn": "Lyria 4: Evolving music generation into co-production",
+      "summary": "قدمت Google Deep نموذج ليريا 4 الذي يمثل تطورًا كبيرًا في إنشاء الموسيقى، حيث ينتقل من توليد الموسيقى إلى الإنتاج المشترك للمحتوى الموسيقي.",
+      "summaryEn": "Google DeepMind introduced Lyria 4, representing a significant evolution in music generation, transitioning from music creation to collaborative music production.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-17-6",
+      "title": "ديناميكيات تصادم مISTRAL",
+      "titleEn": "Mistral Crash Dynamics",
+      "summary": "أطلقت Mistral AI نموذج ديناميكيات تصادم متخصص في تحليل وتنبؤ تصادم السيارات، مما يمثل تقدمًا في تقنيات السلامة على الطرق.",
+      "summaryEn": "Mistral AI launched a specialized crash dynamics model for analyzing and predicting vehicle crashes, representing progress in road safety technologies.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+      },
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "n-2026-12-17-7",
+      "title": "بحث لي تشونك: مُصمم للمبرمجين، موثوق به من قبل المدافعين",
+      "titleEn": "Research Le Chonk: Built for Coders, Trusted by Defenders",
+      "summary": "أطلقت Mistral AI نموذج لي تشونك المفتوح المصدر الذي تم تصميمه خصيصًا للمبرمجين ويتمتع بثقة خبراء الأمن، مما يمثل تقدمًا في نماذج الذكاء الاصطناعي المفتوحة.",
+      "summaryEn": "Mistral AI released the open-source Le Chonk model, specifically designed for programmers and trusted by security experts, representing progress in open AI models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-large-4-oss/"
+      },
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "n-2026-12-17-8",
+      "title": "بحث: تقديم مISTRAL لارج 4",
+      "titleEn": "Research Introducing Mistral Large 4",
+      "summary": "أعلنت Mistral AI عن نموذجها الكبير الجديد مISTRAL لارج 4، الذي يمثل تقدمًا كبيرًا في نماذج الذكاء الاصطناعي الكبيرة.",
+      "summaryEn": "Mistral AI announced its new large model Mistral Large 4, representing significant progress in large AI models.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Mistral AI",
+        "url": "https://mistral.ai/news/mistral-large-4/"
+      },
+      "publishedAt": "2026-12-17"
+    }
+  ],
+  "models": [
+    {
+      "id": "m-2026-12-17-1",
+      "name": "Gemini Titanium",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-16",
+      "highlights": "نموذج متخصص في الأمن السيبراني مع قدرات متقدمة في اكتشاف التهديدات والاستجابة لها",
+      "highlightsEn": "A specialized cybersecurity model with advanced capabilities in threat detection and response",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "id": "m-2026-12-17-2",
+      "name": "Gemini Live 1 and Gemini Live Duplex 1",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-16",
+      "highlights": "نماذج محادثة طبيعية متقدمة تدعم المحادثات الفورية والمعقدة",
+      "highlightsEn": "Advanced natural conversation models supporting real-time and complex dialogues",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "id": "m-2026-12-17-3",
+      "name": "Lyria 4",
+      "org": "Google DeepMind",
+      "releaseDate": "2026-12-15",
+      "highlights": "نموذج موسيقي متطور يدعم الإنتاج المشترك للمحتوى الموسيقي",
+      "highlightsEn": "An evolved music model supporting collaborative music production",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "id": "m-2026-12-17-4",
+      "name": "Mistral Crash Dynamics",
+      "org": "Mistral AI",
+      "releaseDate": "2026-12-17",
+      "highlights": "نموذج متخصص في تحليل وتنبؤ تصادم السيارات",
+      "highlightsEn": "A model specialized in analyzing and predicting vehicle crashes",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    },
+    {
+      "id": "m-2026-12-17-5",
+      "name": "Le Chonk",
+      "org": "Mistral AI",
+      "releaseDate": "2026-12-17",
+      "highlights": "نموذج مفتوح المصدر مصمم للمبرمجين وموثوق به من قبل خبراء الأمن",
+      "highlightsEn": "An open-source model designed for programmers and trusted by security experts",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://mistral.ai/news/mistral-large-4-oss/"
+    },
+    {
+      "id": "m-2026-12-17-6",
+      "name": "Voxtral 3",
+      "org": "Mistral AI",
+      "releaseDate": "2026-10-20",
+      "highlights": "نموذج وكلاء متعدد الأغراض يمكنه الاستماع والتفكير والتحدث والعمل",
+      "highlightsEn": "A multi-purpose agent model that can listen, reason, speak, and act",
+      "specs": {
+        "context": "unknown"
+      },
+      "url": "https://mistral.ai/news/voxtral-3/"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h-2026-12-17-1",
+      "text": "أرخص نموذج ذكاء اصطناعي من ديب سك يتفوق على GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
+      "textEn": "DeepSeek's cheapest AI model outperforms GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+    },
+    {
+      "id": "h-2026-12-17-2",
+      "text": "يفتتس مISTRAL مكتبة في ميونخ لتطوير الذكاء الاصطناعي الصناعي في ألمانيا",
+      "textEn": "Mistral opens German Hub in Munich to advance industrial AI in Germany",
+      "level": "info",
+      "url": "https://mistral.ai/news/hallo-deutschland/"
+    },
+    {
+      "id": "h-2026-12-17-3",
+      "text": "يطلق Apple Intelligence في الصين مع نموذج Qwen من علي بابا",
+      "textEn": "Apple Intelligence launches in China with Alibaba's Qwen",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KNGI1Yy10OVFiQ0RoUXFZSENNM1RlbWdLZ2dOTHlBNldjc0FoNTRLVndsajRYTVNpMjlReE5xVlF4cVloWVdMYVVvVXdUVGI2YkJGUVlBMG5TN2FnTFQxQklR?oc=5"
+    }
+  ],
+  "security": [
+    {
+      "id": "sec-2026-12-17-1",
+      "title": "تعرضت شركة Allstate لهجمات مستمرة تقريبًا باستخدام أدوات الذكاء الاصطناعي",
+      "titleEn": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "تعرضت شركة Allstate لهجمات مستمرة تقريبًا باستخدام أدوات الذكاء الاصطناعي، مما يشير إلى تطور هجمات السيبرانية المدعومة بالذكاء الاصطناعي.",
+      "summaryEn": "Allstate has been attacked almost continuously by AI tools, indicating the evolution of AI-powered cyber attacks.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "sec-2026-12-17-2",
+      "title": "أدوات الهجوم بالذكاء الاصطناعي تؤدي إلى استدعيات هامشية على ديون التقنية",
+      "titleEn": "AI attack tools are making margin calls on tech debt",
+      "summary": "تستخدم أدوات الهجوم بالذكاء الاصطناعي الآن لاستهداف ديون التقنية، مما يؤدي إلى استدعيات هامشية واضطرابات في الأسواق التقنية.",
+      "summaryEn": "AI attack tools are now being used to target tech debt, leading to margin calls and disruptions in tech markets.",
+      "type": "malware",
+      "severity": "warning",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "sec-2026-12-17-3",
+      "title": "اختراق القانون: كيف تجد الذكاء الاصطناعي الثغرات والثغرات في الأنظمة القانونية",
+      "titleEn": "Hacking the Law: How AIs are finding loopholes and vulnerabilities in legal systems",
+      "summary": "يستخدم الذكاء الاصطناعي الآن لاكتشاف الثغرات والثغرات في الأنظمة القانونية، مما يمثل تحديًا جديدًا للأنظمة القانونية العالمية.",
+      "summaryEn": "AI is now being used to find loopholes and vulnerabilities in legal systems, presenting a new challenge to global legal frameworks.",
+      "type": "prompt-injection",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "sec-2026-12-17-4",
+      "title": "استعادة الكتابة من الصوت باستخدام الذكاء الاصطناعي: ثغرة أمنية محتملة",
+      "titleEn": "AI Recovers Typing from Audio: A potential security vulnerability",
+      "summary": "تمكن الذكاء الاصطناعي من استعادة النصوص المكتوبة من تسجيلات الصوت فقط، مما يمثل ثغرة أمنية محتملة لخصوصية البيانات.",
+      "summaryEn": "AI has been able to recover typed text from audio recordings only, representing a potential security vulnerability for data privacy.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-15"
+    }
+  ],
+  "benchmarks": {
+    "asOf": "2026-12-17",
+    "source": "LLM Stats",
+    "url": "https://llm-stats.com/",
+    "topModels": [
+      {
+        "name": "Claude Fable 5.2",
+        "org": "Anthropic",
+        "score": "59.3"
+      },
+      {
+        "name": "Claude Mythos 5.2",
+        "org": "Anthropic",
+        "score": "57.1"
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "org": "Google",
+        "score": "57.0"
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "org": "OpenAI",
+        "score": "56.9"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
+        "score": "56.6"
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "org": "OpenAI",
+        "score": "56.2"
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "org": "Google",
+        "score": "55.1"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "org": "Anthropic",
+        "score": "54.9"
+      },
+      {
+        "name": "GPT-6 Astra",
+        "org": "OpenAI",
+        "score": "54.3"
+      },
+      {
+        "name": "Kimi K3.1 Pro",
+        "org": "Moonshot AI",
+        "score": "52.9"
+      }
+    ],
+    "highlights": "يلاحظ أن نماذج Claude تسيطر على الترتيب الأعلى مع 4 نماذج في المراكز الخمسة الأولى. هناك سباق محموم بين Claude Fable 5.2 و Gemini 4 Neon حيث الفارق فقط 0.3 نقطة. Kimi K3.1 Pro هو النموذج الوحيد من بين أفضل 10 نماذج الذي يعتمد على الأوزان المفتوحة.",
+    "highlightsEn": "Notably, Claude models dominate the top rankings with 4 models in the top 5 positions. There's a tight race between Claude Fable 5.2 and Gemini 4 Neon with only a 0.3 point difference. Kimi K3.1 Pro is the only model among the top 10 that uses open weights."
+  },
+  "knowledgeEntry": {
+    "id": "k-2026-12-17-تنفيذ-أخلاقيات-الذكاء-الاصطناعي-في-التطبيقات",
+    "title": "تنفيذ أخلاقيات الذكاء الاصطناعي في التطبيقات",
+    "titleEn": "Implementing AI Ethics in Applications",
+    "why": "مع تزايد استخدام الذكاء الاصطناعي في جميع جوانب الحياة، أصبحت أخلاقيات الذكاء الاصطناعي ضرورة لضمان أن الأنظمة الذكية تعمل بشكل عادل ومسؤول.",
+    "whyEn": "As AI systems become more powerful and pervasive, implementing ethical considerations is crucial to prevent harm, ensure fairness, and maintain public trust in AI technologies.",
+    "difficulty": "intermediate",
+    "track": "security",
+    "steps": [
+      {
+        "title": "تحديد القيم الأخلاقية الأساسية",
+        "detail": "حدد القيم الأساسية التي يجب أن تعكسها نظامك الذكي مثل العدالة والشفافية والمساءلة. تأكد من أن هذه القيم تتوافق مع المعايير الأخلاقية الصناعية والقانونية."
+      },
+      {
+        "title": "تقييم المخاطر الأخلاقية",
+        "detail": "قم بتقييم كيفية تأثير نظامك الذكي على مختلف المجموعات. ابحث عن تحيزات محتملة في البيانات أو الخوارزميات التي قد تؤدي إلى نتائج غير عادلة."
+      },
+      {
+        "title": "تصميم معايير أخلاقية",
+        "detail": "أنشئ معايير واضحة لاتخاذ القرارات الأخلاقية في نظامك. يجب أن تشمل هذه المعايير كيفية التعامل مع البيانات الحساسة والخصوصية والشفافية في العمليات."
+      },
+      {
+        "title": "دمج آليات الرقابة",
+        "detail": "قم بدمج آليات للمراجعة والرقابة المستمرة على أداء النظام. يجب أن تشمل هذه الآليات إمكانية الإبلاغ عن المشاكل الأخلاقية وتصحيحها."
+      },
+      {
+        "title": "التدريب المستمر",
+        "detail": "قدم تدريباً مستمراً لمطوري المستخدمين حول الأخلاقيات المتعلقة بالذكاء الاصطناعي. يجب أن يشمل هذا التدريب كيفية التعامل مع المواقف الأخلاقية المعقدة."
+      }
+    ],
+    "stepsEn": [
+      {
+        "title": "Identify Core Ethical Values",
+        "detail": "Determine the core values that your AI system should reflect, such as fairness, transparency, and accountability. Ensure these values align with industry and ethical standards."
+      },
+      {
+        "title": "Assess Ethical Risks",
+        "detail": "Evaluate how your AI system might impact different groups. Look for potential biases in data or algorithms that could lead to unfair outcomes."
+      },
+      {
+        "title": "Design Ethical Guidelines",
+        "detail": "Create clear guidelines for ethical decision-making in your system. These guidelines should include handling sensitive data, privacy considerations, and operational transparency."
+      },
+      {
+        "title": "Implement Oversight Mechanisms",
+        "detail": "Integrate mechanisms for ongoing review and monitoring of your system's performance. These should include channels for reporting and addressing ethical issues."
+      },
+      {
+        "title": "Continuous Training",
+        "detail": "Provide ongoing training for developers and users on AI-related ethics. This should cover how to handle complex ethical situations that may arise."
+      }
+    ],
+    "code": "",
+    "resources": [
+      {
+        "name": "IEEE Ethically Aligned Design",
+        "url": "https://ethicsinaction.ieee.org/"
+      },
+      {
+        "name": "EU AI Ethics Guidelines",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/european-ai-alliance"
+      },
+      {
+        "name": "Google AI Principles",
+        "url": "https://ai.google/principles"
+      }
+    ],
+    "tags": [
+      "أخلاقيات الذكاء الاصطناعي",
+      "الشفافية",
+      "العدالة",
+      "المساءلة"
+    ],
+    "quickRef": "تنفيذ أخلاقيات الذكاء الاصطناعي يتضمن تحديد القيم الأساسية، تقييم المخاطر، تصميم المعايير، دمج آليات الرقابة، والتدريب المستمر.",
+    "quickRefEn": "Implementing AI ethics involves identifying core values, assessing risks, designing guidelines, implementing oversight mechanisms, and continuous training.",
+    "quiz": [
+      {
+        "q": "ما هو الخطوة الأولى في تنفيذ أخلاقيات الذكاء الاصطناعي؟",
+        "options": [
+          "تقييم المخاطر الأخلاقية",
+          "تحديد القيم الأخلاقية الأساسية",
+          "تصميم معايير أخلاقية",
+          "دمج آليات الرقابة"
+        ],
+        "answer": 1,
+        "explain": "الخطوة الأولى هي تحديد القيم الأخلاقية الأساسية التي يجب أن تعكسها النظام الذكي، ثم تتبعها باقي الخطوات."
+      },
+      {
+        "q": "ما هو الهدف من دمج آليات الرقابة في أنظمة الذكاء الاصطناعي؟",
+        "options": [
+          "زيادة السرعة",
+          "ضمان المساءلة والشفافية",
+          "تقليل التكاليف",
+          "زيادة الدقة"
+        ],
+        "answer": 1,
+        "explain": "آليات الرقابة تضمن أن النظام يعمل بشكل أخلاقي من خلال السماح بالمراجعة المستمرة والإبلاغ عن المشاكل الأخلاقية."
+      },
+      {
+        "q": "ما هو أحد المخاطر الأخلاقية الرئيسية التي يجب مراعاتها؟",
+        "options": [
+          "زيادة استخدام الموارد",
+          "التحيز في البيانات أو الخوارزميات",
+          "زيادة وقت التطوير",
+          "زيادة تعقيد النظام"
+        ],
+        "answer": 1,
+        "explain": "التحيز في البيانات أو الخوارزميات هو أحد المخاطر الأخلاقية الرئيسية التي يمكن أن تؤدي إلى نتائج غير عادلة وتعزز التمييز."
+      }
+    ],
+    "addedAt": "2026-12-17"
+  }
+}

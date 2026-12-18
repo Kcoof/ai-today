@@ -1,6 +1,110 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-18-استخدام-واجهات-برمجة-التطبيقات-متعددة-الوسائط-للذك",
+      "title": "استخدام واجهات برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي",
+      "titleEn": "Using Multimodal AI APIs",
+      "why": "تتيح لك واجهات برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي دمج أنواع مختلفة من البيانات (نص، صور، صوت، فيديو) في تطبيقاتك، مما يمنحها قدرة فهم وتفاعل أقرب إلى الإنسان.",
+      "whyEn": "Multimodal AI APIs allow you to integrate different types of data (text, images, audio, video) into your applications, giving them human-like understanding and interaction capabilities.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "اختيار واجهة برمجة التطبيقات المناسبة",
+          "detail": "حدد واجهة برمجة التطبيقات التي تدعم النوع المطلوب من البيانات المتعددة الوسائط (مثل OpenAI's GPT-4V, Google's Gemini API, أو Microsoft's Azure AI Vision)."
+        },
+        {
+          "title": "إعداد البيانات المدخلة",
+          "detail": "تنسيق البيانات التي ستتم معالجتها حسب متطلبات واجهة برمجة التطبيقات، مثل تحويل الصور إلى base64 أو تحديد تنسيق الملفات الصوتية المقبول."
+        },
+        {
+          "title": "إرسال الطلب ومعالجة الاستجابة",
+          "detail": "إرسال البيانات إلى واجهة برمجة التطبيقات باستخدام طلب HTTP مناسب، ثم معالجة الاستجابة التي قد تحتوي على تحليل نصي، أو توليد صور، أو تحويل صوت إلى نص."
+        },
+        {
+          "title": "دمج النتائج في التطبيق",
+          "detail": "دمج النتائج التي تم الحصول عليها من واجهة برمجة التطبيقات في واجهة المستخدم أو منطق التطبيق لتحسين تجربة المستخدم."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Choose the appropriate API",
+          "detail": "Select an API that supports the required type of multimodal data (such as OpenAI's GPT-4V, Google's Gemini API, or Microsoft's Azure AI Vision)."
+        },
+        {
+          "title": "Prepare input data",
+          "detail": "Format the data to be processed according to the API's requirements, such as converting images to base64 or specifying acceptable audio file formats."
+        },
+        {
+          "title": "Send request and process response",
+          "detail": "Send the data to the API using an appropriate HTTP request, then process the response which may contain text analysis, image generation, or speech-to-text conversion."
+        },
+        {
+          "title": "Integrate results into application",
+          "detail": "Integrate the results obtained from the API into the user interface or application logic to enhance the user experience."
+        }
+      ],
+      "code": "import openai\nimport base64\n\n# Set your API key\nopenai.api_key = 'your-api-key'\n\n# Function to process image with text\ndef analyze_image_with_text(image_path, text_prompt):\n    # Read and encode the image\n    with open(image_path, 'rb') as image_file:\n        image_data = base64.b64encode(image_file.read()).decode('utf-8')\n    \n    # Make API request\n    response = openai.chat.completions.create(\n        model=\"gpt-4-vision-preview\",\n        messages=[\n            {\n                \"role\": \"user\",\n                \"content\": [\n                    {\"type\": \"text\", \"text\": text_prompt},\n                    {\"type\": \"image_url\", \"image_url\": {\"url\": f\"data:image/jpeg;base64,{image_data}\"}}\n                ]\n            }\n        ],\n        max_tokens=300\n    )\n    \n    return response.choices[0].message.content\n\n# Example usage\nresult = analyze_image_with_text(\"example.jpg\", \"Describe what you see in this image\")\nprint(result)",
+      "resources": [
+        {
+          "name": "OpenAI API Documentation",
+          "url": "https://platform.openai.com/docs"
+        },
+        {
+          "name": "Google Gemini API Documentation",
+          "url": "https://ai.google.dev/docs"
+        },
+        {
+          "name": "Microsoft Azure AI Vision Documentation",
+          "url": "https://docs.microsoft.com/en-us/azure/ai-vision/"
+        }
+      ],
+      "tags": [
+        "واجهات برمجة التطبيقات",
+        "وسائط متعددة",
+        "معالجة البيانات",
+        "تطبيقات الذكاء الاصطناعي"
+      ],
+      "quickRef": "استخدم واجهات برمجة التطبيقات متعددة الوسائط لدمج أنواع مختلفة من البيانات في تطبيقاتك، مما يمنحها قدرة فهم وتفاعل أقرب إلى الإنسان.",
+      "quickRefEn": "Use multimodal APIs to integrate different types of data into your applications, giving them human-like understanding and interaction capabilities.",
+      "quiz": [
+        {
+          "q": "ما هي الخطوة الأولى عند استخدام واجهة برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي؟",
+          "options": [
+            "إعداد البيانات المدخلة",
+            "اختيار واجهة برمجة التطبيقات المناسبة",
+            "إرسال الطلب إلى الخادم",
+            "دمج النتائج في التطبيق"
+          ],
+          "answer": 1,
+          "explain": "يجب أن تبدأ باختيار واجهة برمجة التطبيقات التي تدعم النوع المطلوب من البيانات المتعددة الوسائط قبل المضي قدماً في الخطوات الأخرى."
+        },
+        {
+          "q": "كيف يجب تحويل الصور عند إرسالها إلى معظم واجهات برمجة التطبيقات متعددة الوسائط؟",
+          "options": [
+            "كملف JPEG مباشرة",
+            "كنصوص وصفية",
+            "ككود base64",
+            "كملف JSON"
+          ],
+          "answer": 2,
+          "explain": "معظم واجهات برمجة التطبيقات تتطلب تحويل الصور إلى base64 قبل إرسالها كجزء من الطلب."
+        },
+        {
+          "q": "ما هو الفائدة الرئيسية لاستخدام واجهات برمجة التطبيقات متعددة الوسائط؟",
+          "options": [
+            "تقليل تكلفة التطوير",
+            "زيادة سرعة المعالجة",
+            "السماح للتطبيق بفهم ومعالجة أنواع مختلفة من البيانات",
+            "تقليل استخدام الذاكرة"
+          ],
+          "answer": 2,
+          "explain": "الفائدة الرئيسية هي السماح للتطبيق بفهم ومعالجة أنواع مختلفة من البيانات (نص، صور، صوت، فيديو) مما يمنحه قدرة تفاعل أقرب إلى الإنسان."
+        }
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
       "id": "k-2026-12-17-تنفيذ-أخلاقيات-الذكاء-الاصطناعي-في-التطبيقات",
       "title": "تنفيذ أخلاقيات الذكاء الاصطناعي في التطبيقات",
       "titleEn": "Implementing AI Ethics in Applications",
