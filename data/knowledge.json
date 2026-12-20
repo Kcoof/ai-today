@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-20-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
+      "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
+      "titleEn": "Writing Effective AI Model Prompts",
+      "why": "تؤثر جودة الأوامر التي نقدمها لنماذج الذكاء الاصطناعي بشكل مباشر على دقة وملاءمة النتائج التي نحصل عليها. أوامر جيدة توفر الوقت وتحسن جودة العمل.",
+      "whyEn": "The quality of prompts we provide to AI models directly affects the accuracy and relevance of the results we obtain. Good prompts save time and improve work quality.",
+      "difficulty": "beginner",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "حدد الهدف بوضوح",
+          "detail": "كن محدداً فيما تريد تحقيقه من النموذج. اذكر نوع المعلومات أو المساعدة التي تحتاجها بدقة."
+        },
+        {
+          "title": "قدم السياق الكافي",
+          "detail": "أضف معلومات كافية تساعد النموذج على فهم طلبك بشكل أفضل. قد يشمل ذلك الخلفية، المعرفة المسبقة، أو المعايير المحددة."
+        },
+        {
+          "title": "استخدم هيكل واضح",
+          "detail": "استخدم نقاطاً، ترقيم، أو عناوين فرعية لتنظيم طلبك. هذا يساعد النموذج على متابعة تعليماتك بشكل أفضل."
+        },
+        {
+          "title": "اطلب تنسيق المخرجات",
+          "detail": "حدد كيف تريد أن تكون النتائج منظمة، مثل جدول، قائمة، فقرة، أو أي تنسيق آخر يناسب طلبك."
+        },
+        {
+          "title": "اجعل الأوامر قابلة للتعديل",
+          "detail": "استخدم جمل مثل 'إذا كان هذا غير واضح، اسأل للمزيد من التفاصيل' أو 'قدم إجابة قصيرة ثم توسعها إذا لزم الأمر'."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define Your Goal Clearly",
+          "detail": "Be specific about what you want the model to achieve. Mention the type of information or assistance you need precisely."
+        },
+        {
+          "title": "Provide Adequate Context",
+          "detail": "Add sufficient information to help the model better understand your request. This may include background, prior knowledge, or specific criteria."
+        },
+        {
+          "title": "Use Clear Structure",
+          "detail": "Use bullet points, numbering, or subheadings to organize your request. This helps the model follow your instructions better."
+        },
+        {
+          "title": "Request Output Format",
+          "detail": "Specify how you want the results organized, such as as a table, list, paragraph, or any other format suitable for your request."
+        },
+        {
+          "title": "Make Prompts Adjustable",
+          "detail": "Use phrases like 'If this is unclear, ask for more details' or 'Provide a short answer then expand if needed'."
+        }
+      ],
+      "code": "def create_effective_prompt(goal, context, structure, format):\n    \"\"\"\n    Create an effective prompt for an AI model.\n    \n    Args:\n        goal (str): The specific objective of the prompt\n        context (str): Background information needed\n        structure (str): How the prompt should be organized\n        format (str): Desired output format\n        \n    Returns:\n        str: A well-structured prompt\n    \"\"\"\n    prompt = f\"Goal: {goal}\\n\\n\"\n    prompt += f\"Context: {context}\\n\\n\"\n    prompt += f\"Structure: {structure}\\n\\n\"\n    prompt += f\"Format: {format}\\n\\n\"\n    prompt += \"Please provide a detailed response following these guidelines.\"\n    \n    return prompt",
+      "resources": [
+        {
+          "name": "OpenAI Prompt Engineering Guide",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+        },
+        {
+          "name": "Anthropic Prompt Library",
+          "url": "https://www.anthropic.com/prompt-library"
+        },
+        {
+          "name": "Prompt Engineering Best Practices",
+          "url": "https://www.promptingguide.ai/"
+        }
+      ],
+      "tags": [
+        "ذكاء اصطناعي",
+        "كتابة أوامر",
+        "مهارات رقمية",
+        "إنتاجية"
+      ],
+      "quickRef": "أوامر فعالة: هدف واضح، سياف كافي، هيكل منظم، تنسيق محدد، قابل للتعديل",
+      "quickRefEn": "Effective prompts: clear goal, adequate context, organized structure, specified format, adjustable",
+      "quiz": [
+        {
+          "q": "ما هو العامل الأهم في كتابة أمر فعال لنموذج الذكاء الاصطناعي؟",
+          "options": [
+            "استخدام لغة معقدة",
+            "تحديد الهدف بوضوح",
+            "إطالة النص قدر الإمكان",
+            "عدم تقديم أي سياق"
+          ],
+          "answer": 1,
+          "explain": "تحديد الهدف بوضوح هو العامل الأهم لأنه يوجه النموذج نحو ما تريد تحقيقه بدقة، بينما العوامل الأخرى قد تؤدي إلى نتائج غير مرغوبة."
+        },
+        {
+          "q": "كيف يمكن تحسين فهم النموذج لطلبك؟",
+          "options": [
+            "تقديم السياق الكافي",
+            "استخدام لغة غامضة",
+            "تقليل التفاصيل",
+            "عدم ذكر أي خلفية"
+          ],
+          "answer": 0,
+          "explain": "تقديم السياق الكافي يساعد النموذج على فهم طلبك بشكل أفضل وتقديم إجابات أكثر دقة وملاءمة للوضع."
+        },
+        {
+          "q": "ما هي أفضل طريقة لتنظيم طلبك لنموذج الذكاء الاصطناعي؟",
+          "options": [
+            "استخدام نقاط أو ترقيم",
+            "كتابة كل شيء في فقرة واحدة",
+            "استخدام رموز غير قياسية",
+            "عدم استخدام أي هيكل"
+          ],
+          "answer": 0,
+          "explain": "استخدام نقاط أو ترقيم يساعد على تنظيم الطلب بشكل واضح، مما يجعل من الأسهل على النموذج متابعة التعليمات وتقديم إجابة منظمة."
+        }
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
       "id": "k-2026-12-20-تحسين-النتائج-باستخدام-إعادة-التغذية-الراجعة",
       "title": "تحسين النتائج باستخدام إعادة التغذية الراجعة",
       "titleEn": "Improving Results Using Feedback",
