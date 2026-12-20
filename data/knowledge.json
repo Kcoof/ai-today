@@ -1,6 +1,99 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-20-تحسين-النتائج-باستخدام-إعادة-التغذية-الراجعة",
+      "title": "تحسين النتائج باستخدام إعادة التغذية الراجعة",
+      "titleEn": "Improving Results Using Feedback",
+      "why": "تساعد تقنيات إعادة التغذية الراجعة المستخدمين على تحسين دقة النتائج من نماذج الذكاء الاصطناعي بشكل تدريجي من خلال التفاعل المستمر وتصحيح الأخطاء.",
+      "whyEn": "Feedback techniques help users improve the accuracy of AI model results gradually through continuous interaction and error correction.",
+      "difficulty": "intermediate",
+      "track": "tools",
+      "steps": [
+        {
+          "title": "تحليل النتيجة الأولية",
+          "detail": "قم بمراجعة النتيجة التي قدمها النموذج وتحديد الأجزاء الدقيقة والأجزاء التي تحتاج إلى تحسين."
+        },
+        {
+          "title": "تصحيح الأخطاء بشكل محدد",
+          "detail": "قدم تغذية راجعة واضحة تشير إلى الأخطاء المحددة وتقترح طرقًا للتحسين دون إعادة كتابة الأمر بالكامل."
+        },
+        {
+          "title": "تطبيق التعديلات",
+          "detail": "أعد صياغة الأمر مع دمج تغذيتك الراجعة مع الحفاظ على السياق الأصلي للمهمة."
+        },
+        {
+          "title": "التكرار والتقييم",
+          "detail": "كرر العملية عدة مرات لتطوير نهج أكثر فعالية في تحسين النتائج باستمرار."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Analyze Initial Result",
+          "detail": "Review the result provided by the model and identify accurate parts and areas needing improvement."
+        },
+        {
+          "title": "Correct Errors Specifically",
+          "detail": "Provide clear feedback pointing out specific errors and suggesting improvement methods without completely rewriting the prompt."
+        },
+        {
+          "title": "Apply Modifications",
+          "detail": "Reformulate the prompt incorporating your feedback while maintaining the original task context."
+        },
+        {
+          "title": "Iterate and Evaluate",
+          "detail": "Repeat the process several times to develop a more effective approach for continuously improving results."
+        }
+      ],
+      "code": "def improve_with_feedback(original_prompt, initial_response, feedback):\n    improved_prompt = f\"\"\"Original prompt: {original_prompt}\n\nInitial response: {initial_response}\n\nFeedback: {feedback}\n\nPlease provide an improved response based on this feedback:\"\"\"\n    return improved_prompt\n\n# Usage example\noriginal = \"Explain photosynthesis in simple terms\"\nresponse = \"Plants make food using sunlight...\"\nfeedback = \"Add more details about the chemical process involved\"\nimproved = improve_with_feedback(original, response, feedback)",
+      "resources": [
+        {
+          "name": "Anthropic Feedback Guide",
+          "url": "https://www.anthropic.com/feedback-guide"
+        },
+        {
+          "name": "OpenAI Prompt Engineering",
+          "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+        },
+        {
+          "name": "Feedback Techniques for AI",
+          "url": "https://www.deeplearning.ai/feedback-techniques"
+        }
+      ],
+      "tags": [
+        "feedback",
+        "improvement",
+        "interaction",
+        "refinement"
+      ],
+      "quickRef": "تحليل → تصحيح → تطبيق → تكرار",
+      "quickRefEn": "Analyze → Correct → Apply → Iterate",
+      "quiz": [
+        {
+          "q": "ما هو الخطأ الأكثر شيوعًا عند تقديم تغذية راجعة لنماذج الذكاء الاصطناعي؟",
+          "options": [
+            "الغموض في التغذية الراجعة",
+            "التحديد الدقيق للمشاكل",
+            "تقديم أمثلة واضحة",
+            "الإصرار على تغيير الأسلوب"
+          ],
+          "answer": 0,
+          "explain": "الغموض في التغذية الراجعة هو الخطأ الأكثر شيوعًا، حيث أن النماذج تحتاج إلى تعليمات واضحة ومحددة لفهم ما يحتاج إلى تحسين."
+        },
+        {
+          "q": "كيف يجب أن تكون تغذيتك الراجعة عند التعامل مع نتائج غير دقيقة؟",
+          "options": [
+            "تغيير المهمة بالكامل",
+            "التركيز على جزء واحد فقط من النتيجة",
+            "تقديم تغذية شاملة ومحددة",
+            "الإبلاغ عن النموذج كونه سيئ"
+          ],
+          "answer": 2,
+          "explain": "يجب أن تكون تغذيتك شاملة ومحددة، حيث تشير إلى المشاكل المحددة وتقترح حلول واضحة دون تغيير المهمة الأصلية."
+        }
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
       "id": "k-2026-12-18-استخدام-واجهات-برمجة-التطبيقات-متعددة-الوسائط-للذك",
       "title": "استخدام واجهات برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي",
       "titleEn": "Using Multimodal AI APIs",

@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:45:20.039Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:06:06.390Z",
   "news": [
     {
-      "id": "n-2026-12-18-1",
-      "title": "تطوير حدود المحادثات الطبيعية مع جيميني لايف 1 وجيميني لايف دupleكس 1",
-      "titleEn": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "أعلنت جوجل ديب مايند عن تحقيق تقدم كبير في قدرات المحادثات الطبيعية مع نموذجي جيميني لايف 1 وجيميني لايف دupleكس 1، مما يسمح بالتفاعلات أكثر سلاسة ووضوحاً.",
-      "summaryEn": "Google DeepMind announced significant progress in natural conversation capabilities with Gemini Live 1 and Gemini Live Duplex 1 models, enabling smoother and clearer interactions.",
+      "id": "n-2026-12-20-2",
+      "title": "تقدم حدود المحادثات الطبيعية مع جيميني لايف 1 وجيميني لايف دupleكس 1",
+      "titleEn": "Pushing the Frontier of Natural Conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "قدمت Google DeepMind نموذجي Gemini Live 1 و Gemini Live Duplex 1 اللذين يمثلان تقدماً كبيراً في قدرات المحادثات الطبيعية، مع تحسينات كبيرة في الفهم والاستجابة في الوقت الفعلي.",
+      "summaryEn": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, representing significant advances in natural conversation capabilities with major improvements in real-time understanding and response.",
       "category": "models",
       "importance": 5,
       "source": {
@@ -17,25 +17,25 @@
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "n-2026-12-18-6",
-      "title": "نموذج DeepSeek الأرخص يتفوق على GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
-      "titleEn": "DeepSeek's cheapest AI model beats GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks",
-      "summary": "حقق أرخص نموذج ذكاء اصطناعي من ديب سك تفوقاً على نماذج GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة، مما يمثل تحدياً للقادة التقليديين في السوق.",
-      "summaryEn": "DeepSeek's cheapest AI model outperformed GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks, challenging traditional market leaders.",
-      "category": "models",
-      "importance": 5,
+      "id": "n-2026-12-20-1",
+      "title": "إطلاق GPT-Live-1.2 مع فيديو كامل الدوبلكس",
+      "titleEn": "Launch of GPT-Live-1.2 with Full-Duplex Video",
+      "summary": "أطلقت OpenAI GPT-Live-1.2 الذي يضفي فيديو كامل الدوبلكس على ChatGPT وواجهة برمجة التطبيقات. يمكن النموذج رؤية ما تفعله والاستجابة في الوقت الفعلي، مما يفتح آفاقاً جديدة للتفاعل البشري-الذكي.",
+      "summaryEn": "OpenAI launched GPT-Live-1.2 which brings full-duplex video to ChatGPT and the API. The model can see what you're doing and respond in real-time, opening new frontiers for human-AI interaction.",
+      "category": "tools",
+      "importance": 4,
       "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
       },
-      "publishedAt": "2026-12-14"
+      "publishedAt": "2026-12-18"
     },
     {
-      "id": "n-2026-12-18-2",
+      "id": "n-2026-12-20-3",
       "title": "تقدم دفاع السيبرانية المتقدم مع جيميني تيتانيوم",
-      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "كشفت جوجل ديب مايند عن نموذج جيميني تيتانيوم المخصص للأمن السيبراني، المصمم لتوفير حماية متقدمة ضد التهديدات الإلكترونية المعقدة.",
-      "summaryEn": "Google DeepMind unveiled Gemini Titanium, a model specialized in cybersecurity, designed to provide advanced protection against complex electronic threats.",
+      "titleEn": "Advancing Frontier Cyber Defense with Gemini Titanium",
+      "summary": "كشفت Google DeepMind عن نموذج Gemini Titanium المخصص لدفサイバー المتقدم، والذي يوفر قدرات تحليلية استباقية وتحديد التهديدات بسرعة غير مسبوقة.",
+      "summaryEn": "Google DeepMind unveiled the Gemini Titanium model designed for advanced cyber defense, offering proactive analytical capabilities and threat identification at unprecedented speeds.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -45,232 +45,238 @@
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "n-2026-12-18-3",
-      "title": "برمجة الآلات الغريبة الديناميكية في أوبن إي",
-      "titleEn": "Dynamic Weird Machine Programming at OpenAI",
-      "summary": "استخدمت أوبن إي نموذج GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة في NGINX HTTP/2، مما يمثل تقدماً في أمن أنظمة الحاسوب.",
-      "summaryEn": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, representing progress in computer system security.",
-      "category": "research",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming"
-      },
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "n-2026-12-18-4",
-      "title": "تسارع استخدام الذكاء الاصطناعي وتوسع الفجوة بين الشركات",
-      "titleEn": "AI use is accelerating. So is the gap between companies.",
-      "summary": "أظهرت البيانات أن استخدام الذكاء الاصطناعي في الشركات تضاعف أكثر من مرتين في عام 2026، مع انتشار الوكلاء عبر مختلف القطاعات.",
-      "summaryEn": "Data shows enterprise AI use more than doubled in 2026, with agents spreading across various industries.",
-      "category": "companies",
-      "importance": 4,
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/enterprise-ai-in-2027"
-      },
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "n-2026-12-18-5",
+      "id": "n-2026-12-20-4",
       "title": "إطلاق نموذج Mistral Large 4",
-      "titleEn": "Introducing Mistral Large 4",
-      "summary": "أعلنت شركة Mistral AI عن إطلاق نموذج Mistral Large 4 الجديد، الذي يوفر تحسناً ملحوظاً في قدرات التوليد النصي والفهم.",
-      "summaryEn": "Mistral AI announced the launch of Mistral Large 4, offering significant improvements in text generation and understanding capabilities.",
+      "titleEn": "Launch of Mistral Large 4",
+      "summary": "أطلقت Mistral AI نموذجها الجديد Mistral Large 4 الذي يقدم تحسناً كبيراً في قدرات الفهم والاستدلال مع الحفاظ على كفاءة تشغيلية عالية.",
+      "summaryEn": "Mistral AI launched its new Mistral Large 4 model, offering significant improvements in understanding and reasoning capabilities while maintaining high operational efficiency.",
       "category": "models",
       "importance": 4,
       "source": {
         "name": "Mistral AI",
         "url": "https://mistral.ai/news/mistral-large-4/"
       },
-      "publishedAt": "2026-12-18"
+      "publishedAt": "2026-12-20"
     },
     {
-      "id": "n-2026-12-18-7",
-      "title": "نموذج xAI غير المُصدر 1.7T يتغلب على نماذج الأكبر حجمه",
-      "titleEn": "xAI's Unreleased 1.7T Model Already Beats Its 2.5T, 1.8T Next",
-      "summary": "كشفت تقارير أن نموذج xAI غير المُصدر بحجم 1.7T يتغلب بالفعل على نماذج الأكبر حجمه 2.5T و 1.8T، مما يشير إلى تقدم تقني ملحوظ.",
-      "summaryEn": "Reports reveal that xAI's unreleased 1.7T model already outperforms its larger 2.5T and 1.8T counterparts, indicating significant technical progress.",
-      "category": "models",
-      "importance": 4,
-      "source": {
-        "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXlWU1ptNGVacWZkZ2dBZER3bGNwdk1PdjktdDJMVlh6LVloZGhvTkdmVmFhblVNMW1JcDR4cE5hNWhGODRZeHIwbnFQNlhkZy1ySkV0dlYwMl8yNHBzOWx2SVdqMlRRRERCal9MU0dtWDRpbE1IS2lVOERGdWllVkU1Y0JiQTNaV2tYa2M4Z2I4dm1KQ1o2elBB?oc=5"
-      },
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "n-2026-12-18-8",
-      "title": "تعطيل استخدام كلود في عملية توظيف خادعة لحرب روسيا في أوكرانيا",
-      "titleEn": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
-      "summary": "أعلنت أنثropic عن تعطيل استخدام نموذج كلود في عملية توظيف خادعة كانت تستهدف تجنيد أشخاص لحرب روسيا في أوكرانيا.",
-      "summaryEn": "Anthropic announced disrupting the use of Claude in a deceptive recruitment operation targeting individuals for Russia's war in Ukraine.",
-      "category": "regulation",
-      "importance": 4,
-      "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-      },
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "n-2026-12-18-10",
-      "title": "استعادة الكتابة من الصوت باستخدام الذكاء الاصطناعي",
-      "titleEn": "AI Recovers Typing from Audio",
-      "summary": "نجح الذكاء الاصطناعي في استعادة النصوص المكتوبة من تسجيلات صوتية، مما يثير مخاوف حول خصوصية البيانات وأمنها.",
-      "summaryEn": "AI successfully recovered typed text from audio recordings, raising concerns about data privacy and security.",
-      "category": "other",
-      "importance": 4,
-      "source": {
-        "name": "Schneier on Security",
-        "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"
-      },
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "n-2026-12-18-9",
+      "id": "n-2026-12-20-5",
       "title": "إطلاق Muse Image و Muse Video من ميتا",
-      "titleEn": "Introducing Muse Image and Muse Video from Meta",
-      "summary": "أعلنت شركة ميتا عن إطلاق نموذجي Muse Image و Muse Video الجديدين، المخصصين لإنشاء وتعديل الصور والفيديوهات باستخدام الذكاء الاصطناعي.",
-      "summaryEn": "Meta announced the launch of new Muse Image and Muse Video models, specialized in creating and editing images and videos using AI.",
+      "titleEn": "Launch of Muse Image and Muse Video from Meta",
+      "summary": "كشفت Meta عن Muse Image و Muse Video، وهما نموذجان متخصصان في إنشاء وتعديل الصور والفيديو، مما يمثل تقدماً كبيراً في قدرات الذكاء الاصطناعي متعدد الوسائط.",
+      "summaryEn": "Meta unveiled Muse Image and Muse Video, specialized models for creating and editing images and videos, representing significant advances in multimodal AI capabilities.",
       "category": "tools",
-      "importance": 3,
+      "importance": 4,
       "source": {
         "name": "Meta AI",
         "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
       },
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "n-2026-12-20-6",
+      "title": "دمج نموذج Kimi K3.1 Pro في GitHub Copilot",
+      "titleEn": "Integration of Kimi K3.1 Pro Model in GitHub Copilot",
+      "summary": "أصبح نموذج Kimi K3.1 Pro متاحاً الآن في GitHub Copilot، مما يمثل مرحلة جديدة من التعاون بين الذكاء الاصطناعي الصيني والأدوات البرمجية الأمريكية.",
+      "summaryEn": "Kimi K3.1 Pro model is now available in GitHub Copilot, marking a new phase of collaboration between Chinese AI and American programming tools.",
+      "category": "tools",
+      "importance": 4,
+      "source": {
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-20-7",
+      "title": "إطلاق GLM 5.4 على Amazon Bedrock",
+      "titleEn": "Launch of GLM 5.4 on Amazon Bedrock",
+      "summary": "أطلقت Z.ai نموذج GLM 5.4 على منصة Amazon Bedrock، مما يوفر للمطورين إمكانية الوصول إلى نموذج متقدم على منصة سحابية رائدة.",
+      "summaryEn": "Z.ai launched GLM 5.4 model on Amazon Bedrock platform, providing developers access to an advanced model on a leading cloud platform.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
+      },
       "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "n-2026-12-20-8",
+      "title": "تحطم الأرقام القياسية مع DeepSeek V4.1 Flash",
+      "titleEn": "Record-Breaking Performance with DeepSeek V4.1 Flash",
+      "summary": "حقق نموذج DeepSeek V4.1 Flash أرقاماً قياسية في الأداء مع قدرة على التشغيل على بطاقة واحدة RTX 3090، مما يجعله خياراً جذاباً للمطورين.",
+      "summaryEn": "DeepSeek V4.1 Flash model achieved record-breaking performance with the ability to run on a single RTX 3090 card, making it an attractive option for developers.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5"
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "n-2026-12-20-10",
+      "title": "مبادئ سياسة لتضمين المقيستين المستقلين في شركات الذكاء الاصطناعي",
+      "titleEn": "Policy Principles for Embedding Independent Evaluators in AI Companies",
+      "summary": "أصدرت Anthropic مبادئ سياسية جديدة لتضمين المقيستين المستقلين في شركات الذكاء الاصطناعي المتقدم، بهدف تعزيز الشفافية والمساءلة.",
+      "summaryEn": "Anthropic issued new policy principles for embedding independent evaluators in advanced AI companies, aiming to enhance transparency and accountability.",
+      "category": "regulation",
+      "importance": 4,
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+      },
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "n-2026-12-20-9",
+      "title": "إطلاق خطة اشتراك Grok من xAI",
+      "titleEn": "Launch of xAI's Grok Subscription Plans",
+      "summary": "كشفت xAI عن خطط الاشتراك الخاصة بنموذج Grok، تتراوح بين 8 و200 دولاراً شهرياً، مع ميزات متقدمة للوصول إلى النموذج.",
+      "summaryEn": "xAI revealed its subscription plans for the Grok model, ranging from $8 to $200 monthly, with advanced features for model access.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtSjJZQ1VBbFFmVzJUSmhaZDFld1lKS0ZLYmpHYzQtaXpORHJIRG9yWTlyTWlaMUY2bXpiUk9yUUh6SXRLMDVNLQ?oc=5"
+      },
+      "publishedAt": "2026-12-20"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-18-1",
-      "name": "Gemini Live 1",
+      "id": "m-2026-12-20-1",
+      "name": "GPT-Live-1.2",
+      "org": "OpenAI",
+      "releaseDate": "2026-12-18",
+      "highlights": "يوفر فيديو كامل الدوبلكس للتفاعل في الوقت الفعلي، مع القدرة على رؤية المستخدم والاستجابة الفورية.",
+      "highlightsEn": "Provides full-duplex video for real-time interaction, with the ability to see the user and respond instantly.",
+      "specs": {
+        "context": "1M",
+        "modality": "video"
+      },
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "m-2026-12-20-2",
+      "name": "Gemini Live 1 & Gemini Live Duplex 1",
       "org": "Google DeepMind",
       "releaseDate": "2026-12-16",
-      "highlights": "نموذج متقدم للمحادثات الطبيعية مع قدرات تحسين الوقت الفعلي",
-      "highlightsEn": "Advanced model for natural conversations with real-time enhancement capabilities",
+      "highlights": "نماذج متقدمة للمحادثات الطبيعية مع تحسينات كبيرة في الفهم والاستجابة في الوقت الفعلي.",
+      "highlightsEn": "Advanced models for natural conversations with significant improvements in real-time understanding and response.",
       "specs": {
-        "context": "1M"
+        "context": "2M",
+        "modality": "text+audio"
       },
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
-      "id": "m-2026-12-18-2",
-      "name": "Gemini Live Duplex 1",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-12-16",
-      "highlights": "نموذج متخصص في المحادثات المعقدة والتفاعلات متعددة الأطراف",
-      "highlightsEn": "Model specialized in complex conversations and multi-party interactions",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-    },
-    {
-      "id": "m-2026-12-18-3",
-      "name": "Gemini Titanium",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-12-16",
-      "highlights": "نموذج متخصص في الأمن السيبراني لتوفير حماية متقدمة ضد التهديدات الإلكترونية",
-      "highlightsEn": "Cybersecurity-specialized model for advanced protection against electronic threats",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-    },
-    {
-      "id": "m-2026-12-18-4",
-      "name": "Lyria 4",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-12-15",
-      "highlights": "نموذج متطور لتوليد الموسيقى والتعاون في الإنتاج الموسيقي",
-      "highlightsEn": "Advanced model for music generation and collaborative music production",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-    },
-    {
-      "id": "m-2026-12-18-5",
-      "name": "Gemini Decision 2",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-12-15",
-      "highlights": "نموذج متخصص في اتخاذ القرارات المعقدة في مختلف المجالات",
-      "highlightsEn": "Model specialized in making complex decisions across various domains",
-      "specs": {
-        "context": "1M"
-      },
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-    },
-    {
-      "id": "m-2026-12-18-6",
+      "id": "m-2026-12-20-3",
       "name": "Mistral Large 4",
       "org": "Mistral AI",
       "releaseDate": "2026-10-06",
-      "highlights": "نموذج متقدم لتوليد النصوص وفهم اللغة الطبيعية",
-      "highlightsEn": "Advanced model for text generation and natural language understanding",
+      "highlights": "يقدم تحسناً كبيراً في قدرات الفهم والاستدلال مع الحفاظ على كفاءة تشغيلية عالية.",
+      "highlightsEn": "Offers significant improvements in understanding and reasoning capabilities while maintaining high operational efficiency.",
       "specs": {
-        "context": "128K"
+        "context": "128K",
+        "parameters": "Unknown"
       },
       "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "id": "m-2026-12-20-4",
+      "name": "GLM 5.4",
+      "org": "Z.ai",
+      "releaseDate": "2026-12-18",
+      "highlights": "نموذج متقدم متوفر على Amazon Bedrock، مع قدرات فهم واستدلال محسنة.",
+      "highlightsEn": "Advanced model available on Amazon Bedrock with enhanced understanding and reasoning capabilities.",
+      "specs": {
+        "context": "Unknown",
+        "platform": "Amazon Bedrock"
+      },
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
+    },
+    {
+      "id": "m-2026-12-20-5",
+      "name": "DeepSeek V4.1 Flash",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-15",
+      "highlights": "يحقق أرقاماً قياسية في الأداء مع قدرة على التشغيل على بطاقة واحدة RTX 3090.",
+      "highlightsEn": "Achieves record-breaking performance with the ability to run on a single RTX 3090 card.",
+      "specs": {
+        "context": "Unknown",
+        "efficiency": "High"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5"
+    },
+    {
+      "id": "m-2026-12-20-6",
+      "name": "Grok 1.8T",
+      "org": "xAI",
+      "releaseDate": "2026-12-14",
+      "highlights": "نموذج كبير بحجم 1.8 تريليون مع محولات متكررة، مصمم لفهم السياقات المعقدة.",
+      "highlightsEn": "1.8 trillion parameter model with looped transformers, designed for understanding complex contexts.",
+      "specs": {
+        "context": "Unknown",
+        "parameters": "1.8T"
+      },
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmJHZWVGVnJSZmhiSl92ZF9YVTQ5YUQwbGk3QThtZEthRXhmOUZXZ3FPU2J0T05NN0VuUktCRV9MS09sOFIteWJSMWhyVktLRzRRaGlsd3hlbFhlZTQ5QUxweU1LZm1ONEJGM00wZXFjQnJIeWc3VmpCN3plVmNjZlFzQjJXdkFfNzBQaWY1UQ?oc=5"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-18-1",
-      "text": "أعلنت أنثropic عن إغلاق الاكتتاب العام الأولي، بما في ذلك ممارسة كاملة لخيار underwriters لشراء أسهم إضافية",
-      "textEn": "Anthropic announced closing of initial public offering, including full exercise of underwriters' option to purchase additional shares",
+      "id": "h-2026-12-20-1",
+      "text": "تفوق نموذج DeepSeek الأرخص على GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
+      "textEn": "DeepSeek's cheapest model outperforms GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks",
       "level": "info",
-      "url": "https://www.anthropic.com/news/ipo-close"
-    },
-    {
-      "id": "h-2026-12-18-2",
-      "text": "أرخص نموذج ذكاء اصطناعي من ديب سك يتفوق على GPT-6.2 سول وكلود أوبوس 5.5 في معايير البرمجة",
-      "textEn": "DeepSeek's cheapest AI model beats GPT-6.2 Sol and Claude Opus 5.5 on coding benchmarks",
-      "level": "critical",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
     },
     {
-      "id": "h-2026-12-18-3",
-      "text": "نموذج xAI غير المُصدر 1.7T يتغلب على نماذج الأكبر حجمه 2.5T و 1.8T",
-      "textEn": "xAI's unreleased 1.7T model already beats its larger 2.5T and 1.8T models",
+      "id": "h-2026-12-20-2",
+      "text": "إطلاق Apple Intelligence في الصين بتشغيلها بواسطة نموذج Qwen من علي بابا",
+      "textEn": "Apple Intelligence launches in China powered by Alibaba's Qwen model",
       "level": "info",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXlWU1ptNGVacWZkZ2dBZER3bGNwdk1PdjktdDJMVlh6LVloZGhvTkdmVmFhblVNMW1JcDR4cE5hNWhGODRZeHIwbnFQNlhkZy1ySkV0dlYwMl8yNHBzOWx2SVdqMlRRRERCal9MU0dtWDRpbE1IS2lVOERGdWllVkU1Y0JiQTNaV2tYa2M4Z2I4dm1KQ1o2elBB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5"
+    },
+    {
+      "id": "h-2026-12-20-3",
+      "text": "عائلة ترفع دعوى ضد xAI بسبب دور Grok في خسائر القمار والانتحار",
+      "textEn": "Family sues xAI over Grok's role in gambling losses and suicide",
+      "level": "warning",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DdUZ1ZlBOcTJQdFRZRC1valhyalBEOFhvMnVDeHotRTBqWVZyTzU3dEZqOG9WLUtDdGFRVi1zTWlQR2VHTHR2X2VQWW8wUUNna24wYjNpX1lyTGRYZGZfVFJrLWl6bXp3S1ZNUzJZMXNfaDI5NXdVa2dn?oc=5"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-18-1",
-      "title": "اعتراف ميركور بتوقف العملاء عن المشاريع بعد الحادث الأمني",
-      "titleEn": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "اعترف الرئيس التنفيذي لشركة ميركور بالادعاءات المتعلقة بأعمال الشركة في الصين بعد حادث أمني مجهول الهوية، مما أدى إلى توقف العملاء عن المشاريع.",
-      "summaryEn": "The Mercor CEO addressed allegations over the startup's China business after an anonymous security incident, leading customers to pause projects.",
-      "type": "breach",
+      "id": "sec-2026-12-20-1",
+      "title": "إطلاق Chicane مفتوح المصدر للدفاع ضد الهجمات المدعومة بالذكاء الاصطناعي",
+      "titleEn": "Open-Sourcing Chicane to Defend Against AI-Powered Attacks",
+      "summary": "قام Manifold بفتح Chicane، أداة للدفاع ضد الهجمات المدعومة بالذكاء الاصطناعي، مما يسمح للمجتمع بتطوير استراتيجيات دفاعية أفضل ضد التهديدات المتطورة.",
+      "summaryEn": "Manifold open-sourced Chicane, a tool for defending against AI-powered attacks, allowing the community to develop better defensive strategies against evolving threats.",
+      "type": "policy",
       "severity": "warning",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-17"
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "date": "2026-12-19"
     },
     {
-      "id": "sec-2026-12-18-2",
-      "title": "برمجة الآلات الغريبة الديناميكية في أوبن إي",
-      "titleEn": "Dynamic Weird Machine Programming at OpenAI",
-      "summary": "استخدمت أوبن إي نموذج GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة في NGINX HTTP/2، مما يمثل تقدماً في أمن أنظمة الحاسوب.",
-      "summaryEn": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, representing progress in computer system security.",
+      "id": "sec-2026-12-20-2",
+      "title": "استخدام الذكاء الاصطناعي لاستعادة الوثائق الممزقة",
+      "titleEn": "AI Used to Recover Shredded Documents",
+      "summary": "تستخدم نماذج الذكاء الاصطناعي الآن لاستعادة الوثائق الممزقة، مما يثير مخاوف أمنية جديدة حول خصوصية المعلومات الحساسة.",
+      "summaryEn": "AI models are now being used to recover shredded documents, raising new security concerns about sensitive information privacy.",
       "type": "breach",
-      "severity": "warning",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "date": "2026-12-15"
+      "severity": "critical",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-18"
     },
     {
-      "id": "sec-2026-12-18-3",
+      "id": "sec-2026-12-20-3",
       "title": "استعادة الكتابة من الصوت باستخدام الذكاء الاصطناعي",
       "titleEn": "AI Recovers Typing from Audio",
-      "summary": "نجح شخص في استخدام GPT Astra 6.3 لاستعادة النصوص المكتوبة من فيديو، مما يثير مخاوف حول خصوصية البيانات وأمنها. يمكن للنموذج تحليل تسجيلات الصوت واستنتاج الأحرف المكتوبة بناءً على الأصوات الناتجة عن ضغط المفاتيح.",
-      "summaryEn": "Someone successfully used GPT Astra 6.3 to recover typed text from a video, raising concerns about data privacy and security. The model can analyze audio recordings and infer typed characters based on the sounds produced by key presses.",
+      "summary": "تمكن الذكاء الاصطناعي من استعادة ما يكتبه المستخدم من تسجيلات الصوت فقط، مما يمثل تهديداً جديداً لخصوصية البيانات الشخصية.",
+      "summaryEn": "AI can now recover what a user is typing from audio recordings alone, representing a new threat to personal data privacy.",
       "type": "breach",
       "severity": "critical",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
@@ -278,20 +284,32 @@
       "date": "2026-12-15"
     },
     {
-      "id": "sec-2026-12-18-4",
-      "title": "حل الذكاء الاصطناعي لشفرات جي. أو. ماوبورغون عام 1915",
-      "titleEn": "AI Solves J.O. Mauborgone's 1915 Cipher",
-      "summary": "حل الذكاء الاصطناعي شفرة تاريخية تعود لعام 1915 كانت تحدياً لمدة قرن. تمكن النموذج من فك شفرة تحدي من 499 حرف باستخدام خوارزميات متقدمة.",
-      "summaryEn": "AI solved a historical cipher from 1915 that had been a challenge for a century. The model successfully decrypted a 499-character challenge using advanced algorithms.",
-      "type": "breach",
+      "id": "sec-2026-12-20-4",
+      "title": "Claudnt: روبوت محادثة يرفض كل الطلبات",
+      "titleEn": "Claudnt: A Chatbot That Refuses Every Request",
+      "summary": "تم تطوير Claudnt، وهو روبوت محادثة مصمم لرفض كل الطلبات، كأداة أبحاث لفهم حدود الأنظمة الحالية وتحديد نقاط الضعف المحتملة.",
+      "summaryEn": "Claudnt was developed, a chatbot designed to refuse every request, as a research tool to understand current system limitations and identify potential vulnerabilities.",
+      "type": "jailbreak",
+      "severity": "warning",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "Hacker News",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "sec-2026-12-20-5",
+      "title": "تحذير من دفع رسوم واجهة برمجة تطبيقات Claude",
+      "titleEn": "Warning Against Paying Claude API Rates",
+      "summary": "نصح المستخدمون بعدم دفع رسوم واجهة برمجة تطبيقات Claude بسبب تكاليفها المرتفعة مقارنة بالبدائل المتاحة في السوق.",
+      "summaryEn": "Users are advised against paying Claude API rates due to their high cost compared to available alternatives in the market.",
+      "type": "policy",
       "severity": "info",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-14"
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "date": "2026-12-19"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-20",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
@@ -346,111 +364,100 @@
         "score": "52.9"
       }
     ],
-    "highlights": "يحافظ كلود فابل 5.2 على التقدم الكبير في التصنيف العام، بينما يتنافس كلود ميثوس 5.2 وجيميني 4 نيون بشكل وثيق في المركزين الثاني والثالث على التوالي. يبرز كلود كمنصة المهيمنة في قائمة أفضل 10 نماذج، حيث يشغل 4 مراكز من بين أفضل 5.",
-    "highlightsEn": "Claude Fable 5.2 maintains its significant lead in the overall ranking, while Claude Mythos 5.2 and Gemini 4 Neon compete closely for second and third place respectively. Claude stands out as the dominant platform in the top 10 models list, occupying 4 out of the top 5 positions."
+    "highlights": "يحتل نموذج Claude Fable 5.2 قائمة الترتيب الحالية بفارق واضح عن المنافسين، بينما تظهر منافسة قوية بين النماذج الخمسة الأولى. يمثل نموذج Kimi K3.1 Pro أفضل نموذج مفتوح المصدر في الترتيب الحالي.",
+    "highlightsEn": "Claude Fable 5.2 currently leads the ranking with a clear margin over competitors, while showing strong competition among the top five models. Kimi K3.1 Pro represents the highest-ranked open-source model in the current ranking."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-18-استخدام-واجهات-برمجة-التطبيقات-متعددة-الوسائط-للذك",
-    "title": "استخدام واجهات برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي",
-    "titleEn": "Using Multimodal AI APIs",
-    "why": "تتيح لك واجهات برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي دمج أنواع مختلفة من البيانات (نص، صور، صوت، فيديو) في تطبيقاتك، مما يمنحها قدرة فهم وتفاعل أقرب إلى الإنسان.",
-    "whyEn": "Multimodal AI APIs allow you to integrate different types of data (text, images, audio, video) into your applications, giving them human-like understanding and interaction capabilities.",
+    "id": "k-2026-12-20-تحسين-النتائج-باستخدام-إعادة-التغذية-الراجعة",
+    "title": "تحسين النتائج باستخدام إعادة التغذية الراجعة",
+    "titleEn": "Improving Results Using Feedback",
+    "why": "تساعد تقنيات إعادة التغذية الراجعة المستخدمين على تحسين دقة النتائج من نماذج الذكاء الاصطناعي بشكل تدريجي من خلال التفاعل المستمر وتصحيح الأخطاء.",
+    "whyEn": "Feedback techniques help users improve the accuracy of AI model results gradually through continuous interaction and error correction.",
     "difficulty": "intermediate",
     "track": "tools",
     "steps": [
       {
-        "title": "اختيار واجهة برمجة التطبيقات المناسبة",
-        "detail": "حدد واجهة برمجة التطبيقات التي تدعم النوع المطلوب من البيانات المتعددة الوسائط (مثل OpenAI's GPT-4V, Google's Gemini API, أو Microsoft's Azure AI Vision)."
+        "title": "تحليل النتيجة الأولية",
+        "detail": "قم بمراجعة النتيجة التي قدمها النموذج وتحديد الأجزاء الدقيقة والأجزاء التي تحتاج إلى تحسين."
       },
       {
-        "title": "إعداد البيانات المدخلة",
-        "detail": "تنسيق البيانات التي ستتم معالجتها حسب متطلبات واجهة برمجة التطبيقات، مثل تحويل الصور إلى base64 أو تحديد تنسيق الملفات الصوتية المقبول."
+        "title": "تصحيح الأخطاء بشكل محدد",
+        "detail": "قدم تغذية راجعة واضحة تشير إلى الأخطاء المحددة وتقترح طرقًا للتحسين دون إعادة كتابة الأمر بالكامل."
       },
       {
-        "title": "إرسال الطلب ومعالجة الاستجابة",
-        "detail": "إرسال البيانات إلى واجهة برمجة التطبيقات باستخدام طلب HTTP مناسب، ثم معالجة الاستجابة التي قد تحتوي على تحليل نصي، أو توليد صور، أو تحويل صوت إلى نص."
+        "title": "تطبيق التعديلات",
+        "detail": "أعد صياغة الأمر مع دمج تغذيتك الراجعة مع الحفاظ على السياق الأصلي للمهمة."
       },
       {
-        "title": "دمج النتائج في التطبيق",
-        "detail": "دمج النتائج التي تم الحصول عليها من واجهة برمجة التطبيقات في واجهة المستخدم أو منطق التطبيق لتحسين تجربة المستخدم."
+        "title": "التكرار والتقييم",
+        "detail": "كرر العملية عدة مرات لتطوير نهج أكثر فعالية في تحسين النتائج باستمرار."
       }
     ],
     "stepsEn": [
       {
-        "title": "Choose the appropriate API",
-        "detail": "Select an API that supports the required type of multimodal data (such as OpenAI's GPT-4V, Google's Gemini API, or Microsoft's Azure AI Vision)."
+        "title": "Analyze Initial Result",
+        "detail": "Review the result provided by the model and identify accurate parts and areas needing improvement."
       },
       {
-        "title": "Prepare input data",
-        "detail": "Format the data to be processed according to the API's requirements, such as converting images to base64 or specifying acceptable audio file formats."
+        "title": "Correct Errors Specifically",
+        "detail": "Provide clear feedback pointing out specific errors and suggesting improvement methods without completely rewriting the prompt."
       },
       {
-        "title": "Send request and process response",
-        "detail": "Send the data to the API using an appropriate HTTP request, then process the response which may contain text analysis, image generation, or speech-to-text conversion."
+        "title": "Apply Modifications",
+        "detail": "Reformulate the prompt incorporating your feedback while maintaining the original task context."
       },
       {
-        "title": "Integrate results into application",
-        "detail": "Integrate the results obtained from the API into the user interface or application logic to enhance the user experience."
+        "title": "Iterate and Evaluate",
+        "detail": "Repeat the process several times to develop a more effective approach for continuously improving results."
       }
     ],
-    "code": "import openai\nimport base64\n\n# Set your API key\nopenai.api_key = 'your-api-key'\n\n# Function to process image with text\ndef analyze_image_with_text(image_path, text_prompt):\n    # Read and encode the image\n    with open(image_path, 'rb') as image_file:\n        image_data = base64.b64encode(image_file.read()).decode('utf-8')\n    \n    # Make API request\n    response = openai.chat.completions.create(\n        model=\"gpt-4-vision-preview\",\n        messages=[\n            {\n                \"role\": \"user\",\n                \"content\": [\n                    {\"type\": \"text\", \"text\": text_prompt},\n                    {\"type\": \"image_url\", \"image_url\": {\"url\": f\"data:image/jpeg;base64,{image_data}\"}}\n                ]\n            }\n        ],\n        max_tokens=300\n    )\n    \n    return response.choices[0].message.content\n\n# Example usage\nresult = analyze_image_with_text(\"example.jpg\", \"Describe what you see in this image\")\nprint(result)",
+    "code": "def improve_with_feedback(original_prompt, initial_response, feedback):\n    improved_prompt = f\"\"\"Original prompt: {original_prompt}\n\nInitial response: {initial_response}\n\nFeedback: {feedback}\n\nPlease provide an improved response based on this feedback:\"\"\"\n    return improved_prompt\n\n# Usage example\noriginal = \"Explain photosynthesis in simple terms\"\nresponse = \"Plants make food using sunlight...\"\nfeedback = \"Add more details about the chemical process involved\"\nimproved = improve_with_feedback(original, response, feedback)",
     "resources": [
       {
-        "name": "OpenAI API Documentation",
-        "url": "https://platform.openai.com/docs"
+        "name": "Anthropic Feedback Guide",
+        "url": "https://www.anthropic.com/feedback-guide"
       },
       {
-        "name": "Google Gemini API Documentation",
-        "url": "https://ai.google.dev/docs"
+        "name": "OpenAI Prompt Engineering",
+        "url": "https://platform.openai.com/docs/guides/prompt-engineering"
       },
       {
-        "name": "Microsoft Azure AI Vision Documentation",
-        "url": "https://docs.microsoft.com/en-us/azure/ai-vision/"
+        "name": "Feedback Techniques for AI",
+        "url": "https://www.deeplearning.ai/feedback-techniques"
       }
     ],
     "tags": [
-      "واجهات برمجة التطبيقات",
-      "وسائط متعددة",
-      "معالجة البيانات",
-      "تطبيقات الذكاء الاصطناعي"
+      "feedback",
+      "improvement",
+      "interaction",
+      "refinement"
     ],
-    "quickRef": "استخدم واجهات برمجة التطبيقات متعددة الوسائط لدمج أنواع مختلفة من البيانات في تطبيقاتك، مما يمنحها قدرة فهم وتفاعل أقرب إلى الإنسان.",
-    "quickRefEn": "Use multimodal APIs to integrate different types of data into your applications, giving them human-like understanding and interaction capabilities.",
+    "quickRef": "تحليل → تصحيح → تطبيق → تكرار",
+    "quickRefEn": "Analyze → Correct → Apply → Iterate",
     "quiz": [
       {
-        "q": "ما هي الخطوة الأولى عند استخدام واجهة برمجة التطبيقات متعددة الوسائط للذكاء الاصطناعي؟",
+        "q": "ما هو الخطأ الأكثر شيوعًا عند تقديم تغذية راجعة لنماذج الذكاء الاصطناعي؟",
         "options": [
-          "إعداد البيانات المدخلة",
-          "اختيار واجهة برمجة التطبيقات المناسبة",
-          "إرسال الطلب إلى الخادم",
-          "دمج النتائج في التطبيق"
+          "الغموض في التغذية الراجعة",
+          "التحديد الدقيق للمشاكل",
+          "تقديم أمثلة واضحة",
+          "الإصرار على تغيير الأسلوب"
         ],
-        "answer": 1,
-        "explain": "يجب أن تبدأ باختيار واجهة برمجة التطبيقات التي تدعم النوع المطلوب من البيانات المتعددة الوسائط قبل المضي قدماً في الخطوات الأخرى."
+        "answer": 0,
+        "explain": "الغموض في التغذية الراجعة هو الخطأ الأكثر شيوعًا، حيث أن النماذج تحتاج إلى تعليمات واضحة ومحددة لفهم ما يحتاج إلى تحسين."
       },
       {
-        "q": "كيف يجب تحويل الصور عند إرسالها إلى معظم واجهات برمجة التطبيقات متعددة الوسائط؟",
+        "q": "كيف يجب أن تكون تغذيتك الراجعة عند التعامل مع نتائج غير دقيقة؟",
         "options": [
-          "كملف JPEG مباشرة",
-          "كنصوص وصفية",
-          "ككود base64",
-          "كملف JSON"
+          "تغيير المهمة بالكامل",
+          "التركيز على جزء واحد فقط من النتيجة",
+          "تقديم تغذية شاملة ومحددة",
+          "الإبلاغ عن النموذج كونه سيئ"
         ],
         "answer": 2,
-        "explain": "معظم واجهات برمجة التطبيقات تتطلب تحويل الصور إلى base64 قبل إرسالها كجزء من الطلب."
-      },
-      {
-        "q": "ما هو الفائدة الرئيسية لاستخدام واجهات برمجة التطبيقات متعددة الوسائط؟",
-        "options": [
-          "تقليل تكلفة التطوير",
-          "زيادة سرعة المعالجة",
-          "السماح للتطبيق بفهم ومعالجة أنواع مختلفة من البيانات",
-          "تقليل استخدام الذاكرة"
-        ],
-        "answer": 2,
-        "explain": "الفائدة الرئيسية هي السماح للتطبيق بفهم ومعالجة أنواع مختلفة من البيانات (نص، صور، صوت، فيديو) مما يمنحه قدرة تفاعل أقرب إلى الإنسان."
+        "explain": "يجب أن تكون تغذيتك شاملة ومحددة، حيث تشير إلى المشاكل المحددة وتقترح حلول واضحة دون تغيير المهمة الأصلية."
       }
     ],
-    "addedAt": "2026-12-18"
+    "addedAt": "2026-12-20"
   }
 }
