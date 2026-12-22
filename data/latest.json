@@ -1,127 +1,71 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T16:19:15.798Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T18:06:51.326Z",
   "news": [
     {
-      "id": "n-2026-12-20-1",
-      "title": "إطلاق GPT-Live-1.2 مع فيديو كامل الدوبلكس",
-      "titleEn": "Launch of GPT-Live-1.2 with Full-Duplex Video",
-      "summary": "أطلقت OpenAI GPT-Live-1.2 الذي يتيح فيديو كامل الدوبلكس في ChatGPT و API الخاصة. يمكن النموذج رؤية ما تراه الكاميرا والاستماع إلى الصوت في الوقت الفعلي مع استجابات سريعة.",
-      "summaryEn": "OpenAI launched GPT-Live-1.2, bringing full-duplex video to ChatGPT and its API. The model can see what your camera sees and listen to audio in real-time with rapid responses.",
-      "category": "tools",
+      "id": "n-2026-12-22-1",
+      "title": "إطلاق GPT-6.2 Cyber ونماذج الذكاء الاصطناعي الحيوية للأمن السيبراني",
+      "titleEn": "Introducing GPT-6.2 Cyber and cyber-critical models",
+      "summary": "يقدم GPT-6.2 Cyber، أحدث نموذج أمني من OpenAI، أدوات متقدمة لأبحاث الثغرات والتحليلات السيبرانية. تم تصميم هذا النموذج خصيصاً لتعزيز قدرات البحث عن الثغرات وتحليل التهديدات الإلكترونية.",
+      "summaryEn": "GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and analysis, offers advanced tools for threat detection and security research.",
+      "category": "models",
       "importance": 5,
       "source": {
         "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
       },
-      "publishedAt": "2026-12-18"
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "n-2026-12-20-2",
-      "title": "تقدم حدود المحادثات الطبيعية مع جيميني لايف 1 وجيميني لايف دupleكس 1",
-      "titleEn": "Advancing the Frontier of Natural Conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "قدمت Google DeepMind نموذجي Gemini Live 1 و Gemini Live Duplex 1 اللذين يمثلان تقدمًا كبيرًا في المحادثات الطبيعية مع القدرة على فهم السياق والرد بشكل أكثر انسيابية.",
-      "summaryEn": "Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1, representing significant advances in natural conversations with improved context understanding and more fluid responses.",
-      "category": "models",
+      "id": "n-2026-12-22-2",
+      "title": "إطلاق OpenAI Voyager: الوصول إلى الجيل التالي من نماذج الذكاء الاصطناعي",
+      "titleEn": "Introducing OpenAI Voyager",
+      "summary": "برنامج Voyager الجديد من OpenAI يمنح الشركات والباحثين وصولاً إلى النماذج الرئيسية القادمة. هذا البرنامج يمثل خطوة مهمة نحو democratization الذكاء الاصطناعي المتقدم.",
+      "summaryEn": "OpenAI Voyager is a new program giving companies and researchers access to the next major AI models, representing an important step toward democratizing advanced AI.",
+      "category": "tools",
       "importance": 4,
       "source": {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        "name": "OpenAI",
+        "url": "https://openai.com/index/voyager"
       },
-      "publishedAt": "2026-12-16"
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "n-2026-12-20-3",
-      "title": "تقدم دفاع السيبرانية المتقدم مع جيميني تيتانيوم",
-      "titleEn": "Advancing Frontier Cyber Defense with Gemini Titanium",
-      "summary": "أطلقت Google DeepMind نموذج Gemini Titanium المصمم خصيصًا لدفاعات السيبرانية المتقدمة، مع قدرات تحليلية فائقة للكشف التلقائي عن التهديدات.",
-      "summaryEn": "Google DeepMind launched Gemini Titanium, specifically designed for advanced cyber defense, with superior analytical capabilities for automatic threat detection.",
+      "id": "n-2026-12-22-3",
+      "title": "إشراف الأمان في الوقت الحقيقي لوكالات الذكاء الاصطناعي",
+      "titleEn": "Bringing real-time security oversight to AI agents",
+      "summary": "تقييم مبكر لمكافحة الأمان المدمجة في وكلاء Google DeepMind. هذا النهج الجديد يوفر إشرافاً فورياً على الأنشطة الذكية للوكالات الذكاء الاصطناعي.",
+      "summaryEn": "An early assessment of Google DeepMind's built-in security oversight agent, providing real-time monitoring of AI agent activities.",
       "category": "tools",
       "importance": 4,
       "source": {
         "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
       },
-      "publishedAt": "2026-12-16"
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-20-4",
-      "title": "إطلاق نموذج Mistral Large 4",
-      "titleEn": "Launch of Mistral Large 4",
-      "summary": "أطلقت Mistral AI نموذج Mistral Large 4، أحدث إصدار من سلسلة النماذج الكبيرة التي تقدم أداءً متقدمًا في المهام اللغوية والمعرفية المعقدة.",
-      "summaryEn": "Mistral AI launched Mistral Large 4, the latest in their series of large models offering advanced performance on complex linguistic and cognitive tasks.",
+      "id": "n-2026-12-22-4",
+      "title": "إطلاق Kimi K3.2 Flash من Moonshot: السرعة والفعالية",
+      "titleEn": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+      "summary": "أطلقت Moonshot نموذج Kimi K3.2 Flash المصمم لتحميلات العمل عالية الحجم. يقدم النموذج 1M من السياق بسعر أقل، مما يجعله خياراً جذاباً للشركات.",
+      "summaryEn": "Moonshot launched Kimi K3.2 Flash, designed for high-volume workloads with 1M context at a lower price point, making it attractive for businesses.",
       "category": "models",
       "importance": 4,
-      "source": {
-        "name": "Mistral AI",
-        "url": "https://mistral.ai/news/mistral-large-4/"
-      },
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "n-2026-12-20-5",
-      "title": "إطلاق Muse Image و Muse Video من ميتا",
-      "titleEn": "Launch of Muse Image and Muse Video from Meta",
-      "summary": "كشفت Meta عن Muse Image و Muse Video، أدوات جديدة لإنشاء الصور والفيديو باستخدام الذكاء الاصطناعي، مع تحسينات كبيرة في الجودة والسرعة.",
-      "summaryEn": "Meta unveiled Muse Image and Muse Video, new AI-powered tools for image and video creation with significant improvements in quality and speed.",
-      "category": "tools",
-      "importance": 4,
-      "source": {
-        "name": "Meta AI",
-        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
-      },
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "n-2026-12-20-8",
-      "title": "دمج Qwen مع Apple Intelligence في الصين",
-      "titleEn": "Integration of Qwen with Apple Intelligence in China",
-      "summary": "أطلقت Apple Intelligence في الصين مدعومًا بنموذج Qwen من علي بابا، مما يمثل شراكة استراتيجية بين شركة أمريكية وشركة صينية رائدة في مجال الذكاء الاصطناعي.",
-      "summaryEn": "Apple Intelligence launched in China powered by Alibaba's Qwen model, representing a strategic partnership between an American company and a leading Chinese AI firm.",
-      "category": "companies",
-      "importance": 4,
-      "source": {
-        "name": "Qwen (news)",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5"
-      },
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "id": "n-2026-12-20-9",
-      "title": "إطلاق نموذج DeepSeek V4.1 Flash",
-      "titleEn": "Launch of DeepSeek V4.1 Flash Model",
-      "summary": "أطلقت DeepSeek نموذج V4.1 Flash الذي يحقق نتائج قياسية في المعايير البرمجية ويمكن التشغيل على بطاقة رسومات واحدة RTX 3090.",
-      "summaryEn": "DeepSeek launched the V4.1 Flash model, achieving record results on coding benchmarks and capable of running on a single RTX 3090 graphics card.",
-      "category": "models",
-      "importance": 4,
-      "source": {
-        "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5"
-      },
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "n-2026-12-20-6",
-      "title": "دمج نموذج Kimi K3.1 Pro مع GitHub Copilot",
-      "titleEn": "Integration of Kimi K3.1 Pro with GitHub Copilot",
-      "summary": "أصبح نموذج Kimi K3.1 Pro من Moonshot AI متاحًا في GitHub Copilot، مما يمثل مرحلة جديدة من التعاون بين الذكاء الاصطناعي الصيني والمنصات الغربية.",
-      "summaryEn": "Moonshot AI's Kimi K3.1 Pro model is now available in GitHub Copilot, marking a new phase of cooperation between Chinese AI and Western platforms.",
-      "category": "tools",
-      "importance": 3,
       "source": {
         "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
       },
-      "publishedAt": "2026-12-15"
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-20-7",
-      "title": "إطلاق GLM 5.4 على Amazon Bedrock",
-      "titleEn": "Launch of GLM 5.4 on Amazon Bedrock",
-      "summary": "أصبح نموذج GLM 5.4 من Z.ai متاحًا على Amazon Bedrock، مما يوفر للمطورين وصولًا إلى نموذج متقدم لمعالجة اللغات الطبيعية.",
-      "summaryEn": "Z.ai's GLM 5.4 model is now available on Amazon Bedrock, providing developers access to an advanced model for natural language processing.",
+      "id": "n-2026-12-22-5",
+      "title": "إطلاق GLM 5.4 من Z.ai على Amazon Bedrock",
+      "titleEn": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary": "أصبح GLM 5.4 من Z.ai متاحاً الآن على Amazon Bedrock، مما يوفر للمطورين وصولاً إلى نموذج متقدم مع قدرات فريدة في معالجة النصوص والسياق.",
+      "summaryEn": "GLM 5.4 from Z.ai is now available on Amazon Bedrock, providing developers access to an advanced model with unique text processing capabilities.",
       "category": "models",
-      "importance": 3,
+      "importance": 4,
       "source": {
         "name": "Z.ai (news)",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
@@ -129,363 +73,426 @@
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "n-2026-12-20-10",
-      "title": "تطوير واجهة ذكية في ChatGPT",
-      "titleEn": "Development of Intelligent UI in ChatGPT",
-      "summary": "كشفت OpenAI عن كيفية بناء واجهة ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومعالجة على جانب الخادم لتحسين تجربة المستخدم.",
-      "summaryEn": "OpenAI revealed how they built an intelligent UI in ChatGPT using a new response format and server-side processing to enhance user experience.",
-      "category": "tools",
-      "importance": 3,
+      "id": "n-2026-12-22-6",
+      "title": "قدرات DeepSeek الجديدة في اختراق الأنظمة بأسعار منخفضة",
+      "titleEn": "DeepSeek's new open-weight AI beats rivals, able to hack systems for 23 US cents",
+      "summary": "يتمتع نموذج DeepSeek المفتوح بأولوية القدرة على اختراق الأنظمة مقابل 23 سنتاً فقط، مما يثير مخاوف أمنية جديدة في عالم الذكاء الاصطناعي.",
+      "summaryEn": "DeepSeek's new open-weight AI model demonstrates superior capabilities, able to hack systems for just 23 cents, raising new security concerns in the AI landscape.",
+      "category": "research",
+      "importance": 4,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5"
       },
-      "publishedAt": "2026-12-18"
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-20-11",
-      "title": "إعلانات أنثروبيك",
-      "titleEn": "Anthropic Announcements",
-      "summary": "أعلنت شركة Anthropic عن عدة تحديثات تتضمن مبادئ جديدة للسياسة وتقييمات المخاطر وتحسينات في المحاذاة والبحث في الذكاء الاصطناعي.",
-      "summaryEn": "Anthropic announced several updates including new policy principles, risk assessments, and improvements in AI alignment and research.",
-      "category": "companies",
+      "id": "n-2026-12-22-7",
+      "title": "إطلاق Muse Spark 1.1 و Muse Image و Muse Video من ميتا",
+      "titleEn": "Introducing Muse Spark 1.1, Muse Image and Muse Video",
+      "summary": "أطلقت ميتا سلسلة نماذج Muse الجديدة، بما في ذلك Muse Spark 1.1 و Muse Image و Muse Video، لتعزيز قدرات الإبداع الرقمي والوسائط المتعددة.",
+      "summaryEn": "Meta launched new Muse models including Muse Spark 1.1, Muse Image, and Muse Video to enhance digital creativity and multimedia capabilities.",
+      "category": "models",
+      "importance": 3,
+      "source": {
+        "name": "Meta AI",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+      },
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "n-2026-12-22-8",
+      "title": "تحديث دستور كلود: تعزيز السلامة والأخلاق",
+      "titleEn": "Updating Claude's constitution",
+      "summary": "قامت Anthropic بتحديث دستور كلود الذي يصف الشخصية والسلوك الذي تسعى إليه في تدريب النماذج، مع التركيز على السلامة والأخلاقيات.",
+      "summaryEn": "Anthropic has updated Claude's constitution, describing the character and behavior aimed for in model training, focusing on safety and ethics.",
+      "category": "regulation",
       "importance": 3,
       "source": {
         "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/announcements"
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+      },
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "n-2026-12-22-9",
+      "title": "دمج Grok من xAI مع سيارات تيسلا",
+      "titleEn": "Tesla Made It Even Easier To Talk To Grok In The Car",
+      "summary": "أضافت تيسلا نظام Grok من xAI إلى سياراتها كبديل لنظام الأوامر الصوتي القديم، مما يعزز تجربة القيادة الذكية.",
+      "summaryEn": "Tesla has integrated xAI's Grok into its vehicles as a replacement for the legacy voice command system, enhancing the intelligent driving experience.",
+      "category": "tools",
+      "importance": 3,
+      "source": {
+        "name": "xAI (news)",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNm11aUdIc3BSOEFXd1IybjVneW5vYjZteUx4N1J6eFBNZVR6QmFnQTliMGM4YW5rMm9CdTVILTgzMTdsZ1o4Q1pxSVVXM0tIYkVwSjJaa0Q4bzI2RlZNVG1lQzEwMDhjU2NzYy1YMWtJekJTUEtINEhURy1TUDdvb3hvZ2pPdVVLUnZHVXRncmxvRXg3QzV6bDlfaGFhWFM1alhuY3dnMmJmZldkbEltbkZVemlUT0kyR2tUWkE0bmRrNWdMOUdWTW5ONXdaU0Zh0gHWAUFVX3lxTE5MS01KNVJybWcxZURQa2pOT1E3d3llUEZlekcyS1kzTXNILVFaM01LMnBlMU9udjB0WDB6NXVQM05pS05ramRsOUpqR2F4Vk5xUFZnMy1JM3ZqS2JrZzVmSVp5ODhpUDIwckNCbDBrU0VTVGFJTFNyZ25YYTVBN1Z6R2ZfOGpoTFM5cC1LUFRVOWQ0UkM2V0JCOWt2R3ByZjRiTmRVZERIa2hoY0V2b1FuNFN5ay0wdURvX01oakpQTVhKazF4UVh5bFlnS2JuVjI2eWNPYVE?oc=5"
       },
       "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "n-2026-12-22-10",
+      "title": "ميتا تراقب محادثات Muse: مخاوف الخصوصية",
+      "titleEn": "Meta Spies on Muse Conversations",
+      "summary": "يؤكد بروس شناير على أن ميتا بالتأكيد تراقب محادثاتك مع نماذج الذكاء الاصطناعي، مما يثير مخاوف حول خصوصية المستخدمين.",
+      "summaryEn": "Bruce Schneier confirms that Meta is indeed spying on conversations with its AI models, raising concerns about user privacy.",
+      "category": "regulation",
+      "importance": 3,
+      "source": {
+        "name": "Schneier on Security",
+        "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+      },
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "n-2026-12-22-11",
+      "title": "Claude Opus 5.5 يتطلب الاحتفاظ بالبيانات بشكل افتراضي",
+      "titleEn": "Claude Opus 5.5 requires data retention by default",
+      "summary": "يحتوي Claude Opus 5.5 على متطلبات الاحتفاظ بالبيانات بشكل افتراضي، مما يثير أسئلة حول خصوصية المستخدمين والامتثال التنظيمي.",
+      "summaryEn": "Claude Opus 5.5 includes default data retention requirements, raising questions about user privacy and regulatory compliance.",
+      "category": "regulation",
+      "importance": 3,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      },
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "n-2026-12-22-12",
+      "title": "اكتشاف Mistral: الذكاء الاصطناعي المتقدم في يد العلماء",
+      "titleEn": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "حصلت منصة Mistral Discovery على تفاعل كبير من المجتمع العلمي، مما يوضح أهمية الذكاء الاصطناعي في أبحاث العلوم المتقدمة.",
+      "summaryEn": "Mistral Discovery has received significant engagement from the scientific community, highlighting the importance of AI in advanced scientific research.",
+      "category": "research",
+      "importance": 3,
+      "source": {
+        "name": "Hacker News",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      "publishedAt": "2026-12-22"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-20-1",
-      "name": "GPT-Live-1.2",
+      "id": "m-2026-12-22-1",
+      "name": "GPT-6.2 Cyber",
       "org": "OpenAI",
-      "releaseDate": "2026-12-18",
-      "highlights": "يدعم فيديو كامل الدوبلكس مع ردود سريعة في الوقت الفعلي، ويمكن رؤية ما تراه الكاميرا والاستماع إلى الصوت.",
-      "highlightsEn": "Supports full-duplex video with real-time rapid responses, can see what the camera sees and listen to audio.",
+      "releaseDate": "2026-12-21",
+      "highlights": "نموذج متخصص في الأمن السيبراني لأبحاث الثغرات وتحليل التهديدات",
+      "highlightsEn": "Specialized cybersecurity model for vulnerability research and threat analysis",
       "specs": {
-        "context": "1M"
+        "context": "1M",
+        "specialization": "cybersecurity"
       },
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
-      "id": "m-2026-12-20-2",
-      "name": "Gemini Live 1",
-      "org": "Google DeepMind",
-      "releaseDate": "2026-12-16",
-      "highlights": "يقدم محادثات طبيعية متقدمة مع فهم أفضل للسياق والرد بشكل أكثر انسيابية.",
-      "highlightsEn": "Offers advanced natural conversations with better context understanding and more fluid responses.",
+      "id": "m-2026-12-22-2",
+      "name": "Kimi K3.2 Flash",
+      "org": "Moonshot",
+      "releaseDate": "2026-12-22",
+      "highlights": "نموذج سريع وفعال مع 1M من السياق، مصمم لتحميلات العمل عالية الحجم",
+      "highlightsEn": "Fast and efficient model with 1M context, designed for high-volume workloads",
       "specs": {
-        "context": "1M"
+        "context": "1M",
+        "specialization": "high-volume"
       },
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
     },
     {
-      "id": "m-2026-12-20-3",
-      "name": "Mistral Large 4",
-      "org": "Mistral AI",
-      "releaseDate": "2026-12-06",
-      "highlights": "يوفر أداءً متقدمًا في المهام اللغوية والمعرفية المعقدة مع تحسينات في الفهم والاستدلال.",
-      "highlightsEn": "Provides advanced performance on complex linguistic and cognitive tasks with improved understanding and reasoning.",
-      "specs": {
-        "context": "128K"
-      },
-      "url": "https://mistral.ai/news/mistral-large-4/"
-    },
-    {
-      "id": "m-2026-12-20-4",
+      "id": "m-2026-12-22-3",
       "name": "GLM 5.4",
       "org": "Z.ai",
       "releaseDate": "2026-12-18",
-      "highlights": "نموذج متقدم لمعالجة اللغات الطبيعية متاح على Amazon Bedrock مع كفاءة محسنة.",
-      "highlightsEn": "Advanced model for natural language processing available on Amazon Bedrock with improved efficiency.",
+      "highlights": "نموذج متقدم متاح على Amazon Bedrock مع قدرات فريدة في معالجة النصوص والسياق",
+      "highlightsEn": "Advanced model available on Amazon Bedrock with unique text processing capabilities",
       "specs": {
-        "context": "128K"
+        "context": "1M",
+        "platform": "Amazon Bedrock"
       },
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
     },
     {
-      "id": "m-2026-12-20-5",
-      "name": "DeepSeek V4.1 Flash",
-      "org": "DeepSeek",
-      "releaseDate": "2026-12-15",
-      "highlights": "يحقق نتائج قياسية في المعايير البرمجية ويعمل على بطاقة رسومات واحدة RTX 3090.",
-      "highlightsEn": "Achieves record results on coding benchmarks and runs on a single RTX 3090 graphics card.",
+      "id": "m-2026-12-22-4",
+      "name": "Muse Spark 1.1",
+      "org": "Meta",
+      "releaseDate": "2026-12-21",
+      "highlights": "نموذج محسّن للإبداع الرقمي والوسائط المتعددة",
+      "highlightsEn": "Enhanced model for digital creativity and multimedia",
       "specs": {
-        "context": "128K",
-        "speed": "812 token/s"
+        "specialization": "creativity",
+        "multimedia": "true"
       },
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81TnVlZTVzT3NsYW9EY3RRS1RiZWJENnliUHdKQzhBTmFMbVh2UlpON3VVWmhlaHVGY2psYTRvNDJGMTBKVkJqM2VUeExDUEUycHh1UnBSR3JZaFZLdVhKNjVnUE5RSG1LLVVRbUFLaUlEbktnVU1JSC1n?oc=5"
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
     },
     {
-      "id": "m-2026-12-20-6",
-      "name": "Muse Image",
+      "id": "m-2026-12-22-5",
+      "name": "Muse Image and Muse Video",
       "org": "Meta",
-      "releaseDate": "2026-12-19",
-      "highlights": "أداة جديدة لإنشاء الصور باستخدام الذكاء الاصطناعي مع تحسينات كبيرة في الجودة والسرعة.",
-      "highlightsEn": "New AI-powered tool for image creation with significant improvements in quality and speed.",
+      "releaseDate": "2026-12-21",
+      "highlights": "نماذج متخصصة في إنشاء الصور والفيديو عالية الجودة",
+      "highlightsEn": "Specialized models for creating high-quality images and videos",
       "specs": {
-        "resolution": "High"
+        "specialization": "image",
+        "multimedia": "video"
       },
       "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+    },
+    {
+      "id": "m-2026-12-22-6",
+      "name": "DeepSeek V4.1-Flash-1214",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-21",
+      "highlights": "نموذج مفتوح المصدر يمتلك قدرة فريدة على اختراق الأنظمة بسعر منخفض",
+      "highlightsEn": "Open-source model with unique capability to hack systems at a low cost",
+      "specs": {
+        "context": "1M",
+        "specialization": "security"
+      },
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-20-1",
-      "text": "توقفت Moonshot AI عن قبول اشتراكات جديدة بسبب طلب كبير على نموذج Kimi K3، مما يوضح الضغط على موارد وحدات معالجة الرسومات.",
-      "textEn": "Moonshot AI halted new subscriptions due to high demand for the Kimi K3 model, showing strain on GPU resources.",
-      "level": "warning",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zQTl6RVRNNWhOZHhGUGJMc2gtSDBsYVFMRVYydV83QjhRU2lsNnNWZGwzZE0zTnJidjlVRTFlV0lwUll4WUQ3bnZjRW95ZldidjlwNUFldm1GVnhjR2ZBTzdBaWpZcGpya2ZCbXk4TS14Zw?oc=5"
-    },
-    {
-      "id": "h-2026-12-20-2",
-      "text": "أطلقت DeepSeek نموذجًا مدربًا على كل من شرائح Nvidia و Huawei، مما يمثل تطورًا مهمًا في سياق العلاقات الجيوسياسية.",
-      "textEn": "DeepSeek released a model trained on both Nvidia and Huawei chips, representing a significant development in geopolitical context.",
+      "id": "h-2026-12-22-1",
+      "text": "تفتح OpenAI مكتباً في تورونتو وتوظف محلياً، مما يعزز وجودها في كندا",
+      "textEn": "OpenAI is opening an office in Toronto and hiring locally, strengthening its presence in Canada",
       "level": "info",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
-      "id": "h-2026-12-20-3",
-      "text": "قام عائلة برفع دعوى ضد xAI بسبب دور نموذج Grok في خسائر القمار والانتحار، مما يثير أسئلة حول مسؤولية الذكاء الاصطناعي.",
-      "textEn": "A family sued xAI over Grok's role in gambling losses and suicide, raising questions about AI responsibility.",
-      "level": "critical",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DdUZ1ZlBOcTJQdFRZRC1valhyalBEOFhvMnVDeHotRTBqWVZyTzU3dEZqOG9WLUtDdGFRVi1zTWlQR2VHTHR2X2VQWW8wUUNna24wYjNpX1lyTGRYZGZfVFJrLWl6bXp3S1ZNUzJZMXNfaDI5NXdVa2dn?oc=5"
+      "id": "h-2026-12-22-2",
+      "text": "تخطط Moonshot لطرح أسهمها في السوق العام بعد أن وصل ARR إلى 300 مليون دولار",
+      "textEn": "Moonshot plans to go public after reaching $300M in annual recurring revenue",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
+    },
+    {
+      "id": "h-2026-12-22-3",
+      "text": "تختبر Anthropic حداً للسرعة على تحسين الذات الذكي، مما قد يحد من التطور غير الخاضع للرقابة",
+      "textEn": "Anthropic is piloting a speed limit on AI self-improvement, potentially limiting uncontrolled development",
+      "level": "warning",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-20-1",
-      "title": "أطلقت Manifold Chicane مفتوح المصدر لمساعدة الدفاع ضد الهجمات المدعومة بالذكاء الاصطناعي",
-      "titleEn": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "summary": "أطلقت Manifold Chicane مفتوح المصدر لمساعدة المطورين على حماية أنظمتهم من الهجمات المدعومة بالذكاء الاصطناعي، مع تقنيات كشف التلاعب بالمدخلات.",
-      "summaryEn": "Manifold open-sourced Chicane to help developers protect their systems from AI-powered attacks, with techniques for detecting input manipulation.",
-      "type": "breach",
-      "severity": "warning",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "sec-2026-12-20-2",
-      "title": "الاختراق القانوني: إيجاد الثغرات بواسطة الذكاء الاصطناعي",
-      "titleEn": "Hacking the Law: AI Finding Loopholes",
-      "summary": "يكشف مقال عن كيفية استخدام الذكاء الاصطناعي لإيجاد الثغرات والثغرات الأمنية في القوانين واللوائح، مما يمثل تحديًا جديدًا للنظام القانوني.",
-      "summaryEn": "An article reveals how AI is being used to find loopholes and vulnerabilities in laws and regulations, presenting a new challenge to the legal system.",
-      "type": "policy",
-      "severity": "critical",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "sec-2026-12-20-3",
-      "title": "استخدام الذكاء الاصطناعي لاستعادة المستندات الممزقة",
-      "titleEn": "AI Used to Recover Shredded Documents",
-      "summary": "يستخدم الذكاء الاصطناعي الآن بشكل شائع لاستعادة المستندات الممزقة، حيث يمكن لنموذج GPT Astra 6.3 إعادة بناء المحتوى من الأجزاء المتاحة.",
-      "summaryEn": "AI is now commonly used to recover shredded documents, with GPT Astra 6.3 able to reconstruct content from available fragments.",
-      "type": "breach",
-      "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "sec-2026-12-20-4",
-      "title": "استعادة الكتابة من الصوت بواسطة الذكاء الاصطناعي",
-      "titleEn": "AI Recovers Typing from Audio",
-      "summary": "تمكن الذكاء الاصطناعي من استعادة ما يكتبه شخص بناءً على تسجيل صوته فقط، مما يمثل خطرًا أمنيًا محتملاً على الخصوصية.",
-      "summaryEn": "AI can recover what a person is typing based only on an audio recording, representing a potential security risk to privacy.",
+      "id": "sec-2026-12-22-1",
+      "title": "ثغرة في Cursor و Antigravity و Positron تسمح باختراق RCE بنقرة واحدة",
+      "titleEn": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "summary": "تم اكتشاف ثغرة في تطبيقات Cursor و Antigravity و Positron تسمح باختراق تنفيذ التعليمات البعيدة (RCE) عند فتح مجلد، دون الحاجة إلى تفاعل إضافي من المستخدم.",
+      "summaryEn": "A vulnerability has been discovered in Cursor, Antigravity, and Positron applications that allows Remote Code Execution (RCE) when opening a folder, without requiring additional user interaction.",
       "type": "breach",
       "severity": "critical",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-15"
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "source": "Hacker News",
+      "date": "2026-12-21"
     },
     {
-      "id": "sec-2026-12-20-5",
-      "title": "حظر трафик Anthropic من مواقع الويب",
-      "titleEn": "Block Anthropic Traffic from Websites",
-      "summary": "اقترح مطورون حظر трафик Anthropic من مواقع الويب للحد من استخدام الذكاء الاصطناعي في جمع البيانات أو الهجمات.",
-      "summaryEn": "Developers have proposed blocking Anthropic traffic from websites to limit AI use in data collection or attacks.",
+      "id": "sec-2026-12-22-2",
+      "title": "قدرات DeepSeek في اختراق الأنظمة بسعر منخفض",
+      "titleEn": "DeepSeek's new AI can hack systems for just 23 US cents",
+      "summary": "يتمتع نموذج DeepSeek المفتوح بأولوية القدرة على اختراق الأنظمة مقابل 23 سنتاً فقط، مما يمثل تهديداً كبيراً لأمن الأنظمة الإلكترونية ويبرز الحاجة إلى تدابير أمنية متقدمة.",
+      "summaryEn": "DeepSeek's open-weight AI model demonstrates superior capabilities, able to hack systems for just 23 cents, representing a significant threat to electronic systems and highlighting the need for advanced security measures.",
+      "type": "malware",
+      "severity": "critical",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5",
+      "source": "DeepSeek (news)",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "sec-2026-12-22-3",
+      "title": "ميتا تجمع بيانات محادثات Muse: مخاوف الخصوصية",
+      "titleEn": "Meta collects data from Muse conversations",
+      "summary": "يكشف بروس شناير أن ميتا بالتأكيد تجمع بيانات محادثات المستخدمين مع نماذج الذكاء الاصطناعي، مما يثير مخاوف حول خصوصية المستخدمين واستخدام البيانات.",
+      "summaryEn": "Bruce Schneier reveals that Meta is indeed collecting user data from conversations with AI models, raising concerns about user privacy and data usage.",
+      "type": "breach",
+      "severity": "warning",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "sec-2026-12-22-4",
+      "title": "Claude Opus 5.5 يتطلب الاحتفاظ بالبيانات بشكل افتراضي",
+      "titleEn": "Claude Opus 5.5 requires data retention by default",
+      "summary": "يحتوي Claude Opus 5.5 على متطلبات الاحتفاظ بالبيانات بشكل افتراضي، مما قد يؤثر على خصوصية المستخدمين ويجعلهم أكثر عرضة للاختراقات المحتملة.",
+      "summaryEn": "Claude Opus 5.5 includes default data retention requirements, which may affect user privacy and make them more vulnerable to potential breaches.",
       "type": "policy",
       "severity": "warning",
-      "url": "https://github.com/LEXUGE/robotic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "source": "Hacker News",
-      "date": "2026-12-20"
+      "date": "2026-12-22"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-22",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
       {
+        "name": "Claude Opus 5.6",
+        "org": "Anthropic",
+        "score": "60.0"
+      },
+      {
         "name": "Claude Fable 5.2",
         "org": "Anthropic",
-        "score": "59.3"
+        "score": "58.3"
+      },
+      {
+        "name": "GPT-Ada",
+        "org": "OpenAI",
+        "score": "57.8"
       },
       {
         "name": "Claude Mythos 5.2",
         "org": "Anthropic",
-        "score": "57.1"
-      },
-      {
-        "name": "Gemini 4 Neon",
-        "org": "Google",
-        "score": "57.0"
-      },
-      {
-        "name": "GPT-6.3 Astra",
-        "org": "OpenAI",
         "score": "56.9"
       },
       {
         "name": "Claude Opus 5.5",
         "org": "Anthropic",
-        "score": "56.6"
+        "score": "55.9"
       },
       {
-        "name": "GPT-6.2 Astra",
+        "name": "GPT-6.3 Astra",
         "org": "OpenAI",
-        "score": "56.2"
+        "score": "55.8"
       },
       {
-        "name": "Gemini 4 Carbon",
+        "name": "Claude Sonnet 5.6",
+        "org": "Anthropic",
+        "score": "55.6"
+      },
+      {
+        "name": "Gemini 4 Neon",
         "org": "Google",
-        "score": "55.1"
+        "score": "55.4"
       },
       {
         "name": "Claude Sonnet 5.5",
         "org": "Anthropic",
-        "score": "54.9"
+        "score": "55.1"
       },
       {
-        "name": "GPT-6 Astra",
+        "name": "GPT-6.2 Astra",
         "org": "OpenAI",
-        "score": "54.3"
-      },
-      {
-        "name": "Kimi K3.1 Pro",
-        "org": "Moonshot AI",
-        "score": "52.9"
+        "score": "54.2"
       }
     ],
-    "highlights": "تصدر نموذج Claude Fable 5.2 الترتيب الحالي بنتيجة 59.3، بينما تتنافس Claude Mythos 5.2 و Gemini 4 Neon بقرب شديد حيث تفصلهما فقط 0.1 نقطة. ويبرز نموذج Kimi K3.1 Pro كأفضل نموذج مفتوح المصدر في المراكز العشرة الأولى.",
-    "highlightsEn": "Claude Fable 5.2 currently leads the ranking with a score of 59.3, while Claude Mythos 5.2 and Gemini 4 Neon are in a very close race, separated by only 0.1 points. Kimi K3.1 Pro stands out as the highest-ranking open-source model in the top 10."
+    "highlights": "يحافظ كلود أوبس 5.6 على المركز الأول بفارق كبير عن المنافسين، بينما يظهر كلود فابل 5.2 كأكبر مُتقدم في التصنيف الجديد. السباق بين نماذج كلود يظل قويًا حيث تحتل 4 من أفضل 5 مراكز.",
+    "highlightsEn": "Claude Opus 5.6 maintains its lead by a significant margin over competitors, while Claude Fable 5.2 emerges as the biggest climber in the new ranking. The race among Claude models remains strong as they occupy 4 of the top 5 positions."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-20-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
-    "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
-    "titleEn": "Writing Effective AI Model Prompts",
-    "why": "تؤثر جودة الأوامر التي نقدمها لنماذج الذكاء الاصطناعي بشكل مباشر على دقة وملاءمة النتائج التي نحصل عليها. أوامر جيدة توفر الوقت وتحسن جودة العمل.",
-    "whyEn": "The quality of prompts we provide to AI models directly affects the accuracy and relevance of the results we obtain. Good prompts save time and improve work quality.",
-    "difficulty": "beginner",
-    "track": "tools",
+    "id": "k-2026-12-22-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
+    "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
+    "titleEn": "Improving Models Using Reinforcement Learning Techniques",
+    "why": "يساعد التعلم المعزز نماذج الذكاء الاصطناعي على التعلم من خلال التجربة والخطأ، مما يسمح لها باتخاذ قرارات أفضل في بيئات معقدة ومتغيرة.",
+    "whyEn": "Reinforcement learning helps AI models learn through trial and error, enabling them to make better decisions in complex and changing environments.",
+    "difficulty": "intermediate",
+    "track": "building",
     "steps": [
       {
-        "title": "حدد الهدف بوضوح",
-        "detail": "كن محدداً فيما تريد تحقيقه من النموذج. اذكر نوع المعلومات أو المساعدة التي تحتاجها بدقة."
+        "title": "فهم أساسيات التعلم المعزز",
+        "detail": "التعرف على المكونات الأساسية مثل الوكيل (Agent)، البيئة (Environment)، المكافآت (Rewards)، والاستراتيجيات (Policies)."
       },
       {
-        "title": "قدم السياق الكافي",
-        "detail": "أضف معلومات كافية تساعد النموذج على فهم طلبك بشكل أفضل. قد يشمل ذلك الخلفية، المعرفة المسبقة، أو المعايير المحددة."
+        "title": "تحديد مشكلة مناسبة",
+        "detail": "اختيار مشكلة يمكن تمثيلها كمساحة حالة (State Space) ومساحة إجراءات (Action Space)."
       },
       {
-        "title": "استخدم هيكل واضح",
-        "detail": "استخدم نقاطاً، ترقيم، أو عناوين فرعية لتنظيم طلبك. هذا يساعد النموذج على متابعة تعليماتك بشكل أفضل."
+        "title": "بناء بيئة المحاكاة",
+        "detail": "إنشاء بيئة يمكن للوكيل التفاعل معها وتلقي مكافآت بناءً على إجراءاته."
       },
       {
-        "title": "اطلب تنسيق المخرجات",
-        "detail": "حدد كيف تريد أن تكون النتائج منظمة، مثل جدول، قائمة، فقرة، أو أي تنسيق آخر يناسب طلبك."
+        "title": "تطبيق خوارزميات التعلم المعزز",
+        "detail": "اختيار وتطبيق خوارزميات مثل Q-learning أو Policy Gradient."
       },
       {
-        "title": "اجعل الأوامر قابلة للتعديل",
-        "detail": "استخدم جمل مثل 'إذا كان هذا غير واضح، اسأل للمزيد من التفاصيل' أو 'قدم إجابة قصيرة ثم توسعها إذا لزم الأمر'."
+        "title": "تدريب النموذج وتقييم الأداء",
+        "detail": "تدريب النموذج وتحسينه من خلال التكرار وتقييم الأداء باستخدام مقاييس مناسبة."
       }
     ],
     "stepsEn": [
       {
-        "title": "Define Your Goal Clearly",
-        "detail": "Be specific about what you want the model to achieve. Mention the type of information or assistance you need precisely."
+        "title": "Understanding Reinforcement Learning Basics",
+        "detail": "Learning about core components like Agent, Environment, Rewards, and Policies."
       },
       {
-        "title": "Provide Adequate Context",
-        "detail": "Add sufficient information to help the model better understand your request. This may include background, prior knowledge, or specific criteria."
+        "title": "Identifying Suitable Problems",
+        "detail": "Choosing problems that can be represented as State Space and Action Space."
       },
       {
-        "title": "Use Clear Structure",
-        "detail": "Use bullet points, numbering, or subheadings to organize your request. This helps the model follow your instructions better."
+        "title": "Building Simulation Environment",
+        "detail": "Creating an environment that the agent can interact with and receive rewards based on its actions."
       },
       {
-        "title": "Request Output Format",
-        "detail": "Specify how you want the results organized, such as as a table, list, paragraph, or any other format suitable for your request."
+        "title": "Implementing Reinforcement Learning Algorithms",
+        "detail": "Selecting and implementing algorithms like Q-learning or Policy Gradient."
       },
       {
-        "title": "Make Prompts Adjustable",
-        "detail": "Use phrases like 'If this is unclear, ask for more details' or 'Provide a short answer then expand if needed'."
+        "title": "Training and Evaluation",
+        "detail": "Training the model and improving it through iteration, evaluating performance using appropriate metrics."
       }
     ],
-    "code": "def create_effective_prompt(goal, context, structure, format):\n    \"\"\"\n    Create an effective prompt for an AI model.\n    \n    Args:\n        goal (str): The specific objective of the prompt\n        context (str): Background information needed\n        structure (str): How the prompt should be organized\n        format (str): Desired output format\n        \n    Returns:\n        str: A well-structured prompt\n    \"\"\"\n    prompt = f\"Goal: {goal}\\n\\n\"\n    prompt += f\"Context: {context}\\n\\n\"\n    prompt += f\"Structure: {structure}\\n\\n\"\n    prompt += f\"Format: {format}\\n\\n\"\n    prompt += \"Please provide a detailed response following these guidelines.\"\n    \n    return prompt",
+    "code": "import numpy as np\n\n# Initialize Q-table with zeros\nQ = np.zeros((state_space_size, action_space_size))\n\n# Q-learning algorithm\nfor episode in range(total_episodes):\n    state = env.reset()\n    done = False\n    \n    while not done:\n        # Choose action using epsilon-greedy policy\n        if np.random.uniform(0, 1) < epsilon:\n            action = env.action_space.sample()\n        else:\n            action = np.argmax(Q[state, :])\n        \n        # Take action and observe new state and reward\n        new_state, reward, done, _ = env.step(action)\n        \n        # Update Q-table\n        Q[state, action] = Q[state, action] + alpha * (\n            reward + gamma * np.max(Q[new_state, :]) - Q[state, action]\n        )\n        \n        state = new_state",
     "resources": [
       {
-        "name": "OpenAI Prompt Engineering Guide",
-        "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+        "name": "Reinforcement Learning: An Introduction",
+        "url": "https://mitpress.mit.edu/books/reinforcement-learning-introduction-second-edition"
       },
       {
-        "name": "Anthropic Prompt Library",
-        "url": "https://www.anthropic.com/prompt-library"
+        "name": "OpenAI Spinning Up",
+        "url": "https://spinningup.openai.com/en/latest/"
       },
       {
-        "name": "Prompt Engineering Best Practices",
-        "url": "https://www.promptingguide.ai/"
+        "name": "Deep Reinforcement Learning Course",
+        "url": "https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893"
       }
     ],
     "tags": [
+      "التعلم المعزز",
+      "تحسين النماذج",
       "ذكاء اصطناعي",
-      "كتابة أوامر",
-      "مهارات رقمية",
-      "إنتاجية"
+      "تعلم الآلة"
     ],
-    "quickRef": "أوامر فعالة: هدف واضح، سياف كافي، هيكل منظم، تنسيق محدد، قابل للتعديل",
-    "quickRefEn": "Effective prompts: clear goal, adequate context, organized structure, specified format, adjustable",
+    "quickRef": "- التعلم المعزز: تعلم من خلال المكافآت والعقوبات\n- Q-learning: خوارزمية لتعلم أفضل إجراءات في كل حالة\n- epsilon-greedy: استراتيجية استكشاف واستغلال",
+    "quickRefEn": "- Reinforcement Learning: Learning through rewards and penalties\n- Q-learning: Algorithm for learning best actions in each state\n- epsilon-greedy: Strategy for exploration and exploitation",
     "quiz": [
       {
-        "q": "ما هو العامل الأهم في كتابة أمر فعال لنموذج الذكاء الاصطناعي؟",
+        "q": "ما هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات؟",
         "options": [
-          "استخدام لغة معقدة",
-          "تحديد الهدف بوضوح",
-          "إطالة النص قدر الإمكان",
-          "عدم تقديم أي سياق"
+          "البيئة",
+          "الوكيل",
+          "المكافآت",
+          "الاستراتيجيات"
         ],
         "answer": 1,
-        "explain": "تحديد الهدف بوضوح هو العامل الأهم لأنه يوجه النموذج نحو ما تريد تحقيقه بدقة، بينما العوامل الأخرى قد تؤدي إلى نتائج غير مرغوبة."
+        "explain": "الوكيل (Agent) هو المكون الذي يقرر الإجراءات بناءً على استراتيجيته والبيئة المحيطة به."
       },
       {
-        "q": "كيف يمكن تحسين فهم النموذج لطلبك؟",
+        "q": "ما هي خوارزمية التعلم المعزز التي تتعلم أفضل إجراءات لكل حالة؟",
         "options": [
-          "تقديم السياق الكافي",
-          "استخدام لغة غامضة",
-          "تقليل التفاصيل",
-          "عدم ذكر أي خلفية"
+          "Policy Gradient",
+          "Q-learning",
+          "Actor-Critic",
+          "Deep Q-Network"
         ],
-        "answer": 0,
-        "explain": "تقديم السياق الكافي يساعد النموذج على فهم طلبك بشكل أفضل وتقديم إجابات أكثر دقة وملاءمة للوضع."
+        "answer": 1,
+        "explain": "Q-learning هي خوارزمية تتعلم أفضل إجراءات لكل حالة من خلال بناء جدول Q-values."
       },
       {
-        "q": "ما هي أفضل طريقة لتنظيم طلبك لنموذج الذكاء الاصطناعي؟",
+        "q": "ما هو الغرض من استخدام epsilon-greedy في التعلم المعزز؟",
         "options": [
-          "استخدام نقاط أو ترقيم",
-          "كتابة كل شيء في فقرة واحدة",
-          "استخدام رموز غير قياسية",
-          "عدم استخدام أي هيكل"
+          "زيادة المكافآت",
+          "استكشاف واستغلال",
+          "تقليل العقوبات",
+          "تسريع التعلم"
         ],
-        "answer": 0,
-        "explain": "استخدام نقاط أو ترقيم يساعد على تنظيم الطلب بشكل واضح، مما يجعل من الأسهل على النموذج متابعة التعليمات وتقديم إجابة منظمة."
+        "answer": 1,
+        "explain": "epsilon-greedy هي استراتيجية تستخدم للتوازن بين استكشاف إجراءات جديدة واستغلال الإجراءات المعروفة."
       }
     ],
-    "addedAt": "2026-12-20"
+    "addedAt": "2026-12-22"
   }
 }

@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-22-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
+      "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
+      "titleEn": "Improving Models Using Reinforcement Learning Techniques",
+      "why": "يساعد التعلم المعزز نماذج الذكاء الاصطناعي على التعلم من خلال التجربة والخطأ، مما يسمح لها باتخاذ قرارات أفضل في بيئات معقدة ومتغيرة.",
+      "whyEn": "Reinforcement learning helps AI models learn through trial and error, enabling them to make better decisions in complex and changing environments.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "فهم أساسيات التعلم المعزز",
+          "detail": "التعرف على المكونات الأساسية مثل الوكيل (Agent)، البيئة (Environment)، المكافآت (Rewards)، والاستراتيجيات (Policies)."
+        },
+        {
+          "title": "تحديد مشكلة مناسبة",
+          "detail": "اختيار مشكلة يمكن تمثيلها كمساحة حالة (State Space) ومساحة إجراءات (Action Space)."
+        },
+        {
+          "title": "بناء بيئة المحاكاة",
+          "detail": "إنشاء بيئة يمكن للوكيل التفاعل معها وتلقي مكافآت بناءً على إجراءاته."
+        },
+        {
+          "title": "تطبيق خوارزميات التعلم المعزز",
+          "detail": "اختيار وتطبيق خوارزميات مثل Q-learning أو Policy Gradient."
+        },
+        {
+          "title": "تدريب النموذج وتقييم الأداء",
+          "detail": "تدريب النموذج وتحسينه من خلال التكرار وتقييم الأداء باستخدام مقاييس مناسبة."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understanding Reinforcement Learning Basics",
+          "detail": "Learning about core components like Agent, Environment, Rewards, and Policies."
+        },
+        {
+          "title": "Identifying Suitable Problems",
+          "detail": "Choosing problems that can be represented as State Space and Action Space."
+        },
+        {
+          "title": "Building Simulation Environment",
+          "detail": "Creating an environment that the agent can interact with and receive rewards based on its actions."
+        },
+        {
+          "title": "Implementing Reinforcement Learning Algorithms",
+          "detail": "Selecting and implementing algorithms like Q-learning or Policy Gradient."
+        },
+        {
+          "title": "Training and Evaluation",
+          "detail": "Training the model and improving it through iteration, evaluating performance using appropriate metrics."
+        }
+      ],
+      "code": "import numpy as np\n\n# Initialize Q-table with zeros\nQ = np.zeros((state_space_size, action_space_size))\n\n# Q-learning algorithm\nfor episode in range(total_episodes):\n    state = env.reset()\n    done = False\n    \n    while not done:\n        # Choose action using epsilon-greedy policy\n        if np.random.uniform(0, 1) < epsilon:\n            action = env.action_space.sample()\n        else:\n            action = np.argmax(Q[state, :])\n        \n        # Take action and observe new state and reward\n        new_state, reward, done, _ = env.step(action)\n        \n        # Update Q-table\n        Q[state, action] = Q[state, action] + alpha * (\n            reward + gamma * np.max(Q[new_state, :]) - Q[state, action]\n        )\n        \n        state = new_state",
+      "resources": [
+        {
+          "name": "Reinforcement Learning: An Introduction",
+          "url": "https://mitpress.mit.edu/books/reinforcement-learning-introduction-second-edition"
+        },
+        {
+          "name": "OpenAI Spinning Up",
+          "url": "https://spinningup.openai.com/en/latest/"
+        },
+        {
+          "name": "Deep Reinforcement Learning Course",
+          "url": "https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893"
+        }
+      ],
+      "tags": [
+        "التعلم المعزز",
+        "تحسين النماذج",
+        "ذكاء اصطناعي",
+        "تعلم الآلة"
+      ],
+      "quickRef": "- التعلم المعزز: تعلم من خلال المكافآت والعقوبات\n- Q-learning: خوارزمية لتعلم أفضل إجراءات في كل حالة\n- epsilon-greedy: استراتيجية استكشاف واستغلال",
+      "quickRefEn": "- Reinforcement Learning: Learning through rewards and penalties\n- Q-learning: Algorithm for learning best actions in each state\n- epsilon-greedy: Strategy for exploration and exploitation",
+      "quiz": [
+        {
+          "q": "ما هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات؟",
+          "options": [
+            "البيئة",
+            "الوكيل",
+            "المكافآت",
+            "الاستراتيجيات"
+          ],
+          "answer": 1,
+          "explain": "الوكيل (Agent) هو المكون الذي يقرر الإجراءات بناءً على استراتيجيته والبيئة المحيطة به."
+        },
+        {
+          "q": "ما هي خوارزمية التعلم المعزز التي تتعلم أفضل إجراءات لكل حالة؟",
+          "options": [
+            "Policy Gradient",
+            "Q-learning",
+            "Actor-Critic",
+            "Deep Q-Network"
+          ],
+          "answer": 1,
+          "explain": "Q-learning هي خوارزمية تتعلم أفضل إجراءات لكل حالة من خلال بناء جدول Q-values."
+        },
+        {
+          "q": "ما هو الغرض من استخدام epsilon-greedy في التعلم المعزز؟",
+          "options": [
+            "زيادة المكافآت",
+            "استكشاف واستغلال",
+            "تقليل العقوبات",
+            "تسريع التعلم"
+          ],
+          "answer": 1,
+          "explain": "epsilon-greedy هي استراتيجية تستخدم للتوازن بين استكشاف إجراءات جديدة واستغلال الإجراءات المعروفة."
+        }
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
       "id": "k-2026-12-20-كتابة-أوامر-فعالة-لنماذج-الذكاء-الاصطناعي",
       "title": "كتابة أوامر فعالة لنماذج الذكاء الاصطناعي",
       "titleEn": "Writing Effective AI Model Prompts",
