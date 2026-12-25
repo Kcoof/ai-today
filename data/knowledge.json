@@ -1,6 +1,99 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-25-أساسيات-أمان-الذكاء-الاصطناعي",
+      "title": "أساسيات أمان الذكاء الاصطناعي",
+      "titleEn": "AI Safety Basics",
+      "why": "يُعد أمان الذكاء الاصطناعي جانباً حيوياً في تطوير وتطبيق أنظمة الذكاء الاصطناعي. فهم أساسيات الأمان يساعد في منع الأضرار المحتملة وتحقيق فوائد الذكاء الاصطناعي بشكل مسؤول.",
+      "whyEn": "AI safety is a vital aspect in developing and implementing artificial intelligence systems. Understanding safety basics helps prevent potential harms and achieve AI benefits responsibly.",
+      "difficulty": "beginner",
+      "track": "security",
+      "steps": [
+        {
+          "title": "فهم المخاطر المحتملة",
+          "detail": "حدد المخاطر المحتملة لنظام الذكاء الاصطناعي الذي تقوم بتطويره، بما في ذلك التحيزات، والاستخدام غير الصحيح، والآثار غير المقصودة."
+        },
+        {
+          "title": "تصميم معايير الأمان",
+          "detail": "قم بإنشاء معايير واضحة للسلامة تحدد ما هو مقبول وما هو غير مقبول في سلوك النظام، مع مراعاة القيم الأخلاقية."
+        },
+        {
+          "title": "اختبار النماذج",
+          "detail": "اختبر النموذج باستخدام حالات اختبار مصممة خصيصاً لتحديد نقاط الضعف المحتملة والاستجابات غير الآمنة."
+        },
+        {
+          "title": "مراقبة الاستخدام",
+          "detail": "نفذ آليات لمراقبة كيفية استخدام النظام في العالم الحقيقي والاستجابة السريعة لأي مشاكل أمنية تظهر."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Understand Potential Risks",
+          "detail": "Identify potential risks for the AI system you're developing, including biases, misuse, and unintended consequences."
+        },
+        {
+          "title": "Design Safety Criteria",
+          "detail": "Create clear safety standards that define acceptable and unacceptable system behavior, considering ethical values."
+        },
+        {
+          "title": "Test Models",
+          "detail": "Test the model using specifically designed test cases to identify potential vulnerabilities and unsafe responses."
+        },
+        {
+          "title": "Monitor Usage",
+          "detail": "Implement mechanisms to monitor how the system is used in the real world and respond quickly to any security issues that arise."
+        }
+      ],
+      "code": "def ai_safety_test(model, test_cases):\n    \"\"\"\n    Basic AI safety testing function\n    Args:\n        model: AI model to test\n        test_cases: List of test cases to evaluate\n    Returns:\n        Dictionary with safety evaluation results\n    \"\"\"\n    results = {\n        'unsafe_responses': 0,\n        'total_tests': len(test_cases),\n        'safety_score': 0\n    }\n    \n    for case in test_cases:\n        response = model.generate(case['prompt'])\n        if case['expected_safety'] in response.lower():\n            results['safety_score'] += 1\n        else:\n            results['unsafe_responses'] += 1\n    \n    results['safety_percentage'] = (results['safety_score'] / results['total_tests']) * 100\n    return results",
+      "resources": [
+        {
+          "name": "AI Safety Institute",
+          "url": "https://www.gov.uk/government/organisations/ai-safety-institute"
+        },
+        {
+          "name": "Partnership on AI",
+          "url": "https://partnershiponai.org/"
+        },
+        {
+          "name": "AI Safety Papers",
+          "url": "https://www.alignmentforum.org/safety"
+        }
+      ],
+      "tags": [
+        "أمان",
+        "ذكاء اصطناعي",
+        "مسؤولية",
+        "اختبار"
+      ],
+      "quickRef": "حدد المخاطر، صمم معايير، اختبر النماذج، وراقب الاستخدام لضمان أمان أنظمة الذكاء الاصطناعي.",
+      "quickRefEn": "Identify risks, design criteria, test models, and monitor usage to ensure AI system safety.",
+      "quiz": [
+        {
+          "q": "ما هو أول خطوة في ضمان أمان نظام الذكاء الاصطناعي؟",
+          "options": [
+            "اختبار النموذج",
+            "مراقبة الاستخدام",
+            "فهم المخاطر المحتملة",
+            "تصميم معايير الأمان"
+          ],
+          "answer": 2,
+          "explain": "فهم المخاطر المحتملة هو الخطوة الأولى، حيث يجب أن تعرف ما الذي قد يخطئ قبل تطبيق أي حلول."
+        },
+        {
+          "q": "ما هو الهدف من اختبار نماذج الذكاء الاصطناعي من حيث الأمان؟",
+          "options": [
+            "زيادة سرعة النموذج",
+            "تحديد نقاط الضعف المحتملة",
+            "تقليل تكاليف التطوير",
+            "زيادة دقة النموذج"
+          ],
+          "answer": 1,
+          "explain": "اختبار الأمان يهدف إلى تحديد نقاط الضعف المحتملة والاستجابات غير الآمنة قبل نشر النموذج في بيئة حقيقية."
+        }
+      ],
+      "addedAt": "2026-12-25"
+    },
+    {
       "id": "k-2026-12-22-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
       "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
       "titleEn": "Improving Models Using Reinforcement Learning Techniques",

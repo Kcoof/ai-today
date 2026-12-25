@@ -1,27 +1,55 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T18:06:51.326Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:08:27.382Z",
   "news": [
     {
-      "id": "n-2026-12-22-1",
-      "title": "إطلاق GPT-6.2 Cyber ونماذج الذكاء الاصطناعي الحيوية للأمن السيبراني",
-      "titleEn": "Introducing GPT-6.2 Cyber and cyber-critical models",
-      "summary": "يقدم GPT-6.2 Cyber، أحدث نموذج أمني من OpenAI، أدوات متقدمة لأبحاث الثغرات والتحليلات السيبرانية. تم تصميم هذا النموذج خصيصاً لتعزيز قدرات البحث عن الثغرات وتحليل التهديدات الإلكترونية.",
-      "summaryEn": "GPT-6.2 Cyber, OpenAI's newest cybersecurity model for vulnerability research and analysis, offers advanced tools for threat detection and security research.",
-      "category": "models",
+      "id": "n-2026-12-25-1",
+      "title": "استحواذ Palo Alto Networks على Terra Security لمواجهة تهديدات أمن الذكاء الاصطناعي",
+      "titleEn": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "أعلنت Palo Alto Networks عن الاستحواذ على شركة Terra Security لمساعدة المؤسسات على إصلاح الثغرات الأمنية قبل استغلالها بواسطة هجمات الذكاء الاصطناعي.",
+      "summaryEn": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attacks can exploit them.",
+      "category": "other",
       "importance": 5,
       "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
       },
-      "publishedAt": "2026-12-21"
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "n-2026-12-22-2",
-      "title": "إطلاق OpenAI Voyager: الوصول إلى الجيل التالي من نماذج الذكاء الاصطناعي",
+      "id": "n-2026-12-25-2",
+      "title": "زيادة 3000% في استدعاءات الاستجابة لهجمات السيبرانوفيس ديسمبر مع تزايد القرصنة المدعومة بالذكاء الاصطناعي",
+      "titleEn": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "أدوات القرصنة المدعومة بالذكاء الاصطناعي تسمح للمهاجمين بما في ذلك الدول الأسرعة في تسريع هجماتهم بشكل كبير.",
+      "summaryEn": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their attacks significantly.",
+      "category": "other",
+      "importance": 5,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      },
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "n-2026-12-25-3",
+      "title": "نموذج DeepSeek المفتوح الوزن يتفوق على المنافسين ويمكنه اختراق الأنظمة مقابل 23 سنتًا فقط",
+      "titleEn": "DeepSeek's new open-weight AI beats rivals, able to hack systems for 23 US cents",
+      "summary": "كشف تقرير أن نموذج DeepSeek الجديد يمكنه اختراق الأنظستم مقابل تكلفة منخفضة للغاية، مما يثير مخاوف أمنية كبيرة.",
+      "summaryEn": "DeepSeek's new model can hack systems at an extremely low cost, raising security concerns.",
+      "category": "other",
+      "importance": 5,
+      "source": {
+        "name": "DeepSeek (news)",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5"
+      },
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "n-2026-12-25-4",
+      "title": "إطلاق OpenAI Voyager: برنامج جديد للوصول إلى نماذج الذكاء الاصطناعي التالية",
       "titleEn": "Introducing OpenAI Voyager",
-      "summary": "برنامج Voyager الجديد من OpenAI يمنح الشركات والباحثين وصولاً إلى النماذج الرئيسية القادمة. هذا البرنامج يمثل خطوة مهمة نحو democratization الذكاء الاصطناعي المتقدم.",
-      "summaryEn": "OpenAI Voyager is a new program giving companies and researchers access to the next major AI models, representing an important step toward democratizing advanced AI.",
+      "summary": "برنامج جديد من OpenAI يمنح الشركات والباحثين وصولاً إلى أحدث نماذج الذكاء الاصطناعي.",
+      "summaryEn": "OpenAI Voyager is a new program giving companies and researchers access to the next major AI models.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -31,25 +59,11 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "n-2026-12-22-3",
-      "title": "إشراف الأمان في الوقت الحقيقي لوكالات الذكاء الاصطناعي",
-      "titleEn": "Bringing real-time security oversight to AI agents",
-      "summary": "تقييم مبكر لمكافحة الأمان المدمجة في وكلاء Google DeepMind. هذا النهج الجديد يوفر إشرافاً فورياً على الأنشطة الذكية للوكالات الذكاء الاصطناعي.",
-      "summaryEn": "An early assessment of Google DeepMind's built-in security oversight agent, providing real-time monitoring of AI agent activities.",
-      "category": "tools",
-      "importance": 4,
-      "source": {
-        "name": "Google DeepMind",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      },
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "n-2026-12-22-4",
+      "id": "n-2026-12-25-5",
       "title": "إطلاق Kimi K3.2 Flash من Moonshot: السرعة والفعالية",
-      "titleEn": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
-      "summary": "أطلقت Moonshot نموذج Kimi K3.2 Flash المصمم لتحميلات العمل عالية الحجم. يقدم النموذج 1M من السياق بسعر أقل، مما يجعله خياراً جذاباً للشركات.",
-      "summaryEn": "Moonshot launched Kimi K3.2 Flash, designed for high-volume workloads with 1M context at a lower price point, making it attractive for businesses.",
+      "titleEn": "Moonshot launches Kimi K3.2 Flash with focus on speed and affordability",
+      "summary": "أطلقت Moonshot نموذج Kimi K3.2 المصمم للعمل بكفاءة عالية وتكلفة منخفضة مع نافذة سياق تصل إلى مليونトークن.",
+      "summaryEn": "Moonshot has launched Kimi K3.2 Flash designed for high-volume business workloads with 1M context window.",
       "category": "models",
       "importance": 4,
       "source": {
@@ -59,11 +73,11 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-22-5",
+      "id": "n-2026-12-25-6",
       "title": "إطلاق GLM 5.4 من Z.ai على Amazon Bedrock",
       "titleEn": "Introducing GLM 5.4 on Amazon Bedrock",
-      "summary": "أصبح GLM 5.4 من Z.ai متاحاً الآن على Amazon Bedrock، مما يوفر للمطورين وصولاً إلى نموذج متقدم مع قدرات فريدة في معالجة النصوص والسياق.",
-      "summaryEn": "GLM 5.4 from Z.ai is now available on Amazon Bedrock, providing developers access to an advanced model with unique text processing capabilities.",
+      "summary": "جعلت Z.ai نموذج GLM 5.4 متاحًا على Amazon Bedrock لتسهيل الوصول السحابي.",
+      "summaryEn": "Z.ai has made GLM 5.4 available on Amazon Bedrock for easier cloud access.",
       "category": "models",
       "importance": 4,
       "source": {
@@ -73,276 +87,232 @@
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "n-2026-12-22-6",
-      "title": "قدرات DeepSeek الجديدة في اختراق الأنظمة بأسعار منخفضة",
-      "titleEn": "DeepSeek's new open-weight AI beats rivals, able to hack systems for 23 US cents",
-      "summary": "يتمتع نموذج DeepSeek المفتوح بأولوية القدرة على اختراق الأنظمة مقابل 23 سنتاً فقط، مما يثير مخاوف أمنية جديدة في عالم الذكاء الاصطناعي.",
-      "summaryEn": "DeepSeek's new open-weight AI model demonstrates superior capabilities, able to hack systems for just 23 cents, raising new security concerns in the AI landscape.",
-      "category": "research",
+      "id": "n-2026-12-25-7",
+      "title": "Muse Glimmer 1.5 من Meta يتجاوز Qwen 4 كأذكى نموذج مفتوح المصدر",
+      "titleEn": "Meta's New Muse Glimmer 1.5 Dethrones Alibaba's Qwen 4",
+      "summary": "تفوق نموذج Muse Glimmer 1.5 من Meta على Qwen 4 من Alibaba ليصبح الأذكى في فئته من النماذج المفتوحة المصدر.",
+      "summaryEn": "Meta's Muse Glimmer 1.5 has surpassed Alibaba's Qwen 4 as the most intelligent open-weight model in its class.",
+      "category": "models",
+      "importance": 4,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+      },
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "n-2026-12-25-8",
+      "title": "نموذج DeepSeek V4.1-الفلاش يمكنه الآن استخدام جهاز الكمبيوتر الخاص بك",
+      "titleEn": "DeepSeek's New V4.1-Flash Model Can Now Use Your Computer",
+      "summary": "اكتسب نموذج DeepSeek V4.1-Flash القدرة على التفاعل مع أجهزة الكمبيوتر الخاصة بالمستخدمين.",
+      "summaryEn": "DeepSeek's V4.1-Flash model now has the ability to interact with users' computers.",
+      "category": "models",
       "importance": 4,
       "source": {
         "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5"
       },
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-22-7",
-      "title": "إطلاق Muse Spark 1.1 و Muse Image و Muse Video من ميتا",
-      "titleEn": "Introducing Muse Spark 1.1, Muse Image and Muse Video",
-      "summary": "أطلقت ميتا سلسلة نماذج Muse الجديدة، بما في ذلك Muse Spark 1.1 و Muse Image و Muse Video، لتعزيز قدرات الإبداع الرقمي والوسائط المتعددة.",
-      "summaryEn": "Meta launched new Muse models including Muse Spark 1.1, Muse Image, and Muse Video to enhance digital creativity and multimedia capabilities.",
+      "id": "n-2026-12-25-9",
+      "title": "إطلاق Grok 4.7 من xAI مع نموذج 1.8T المعاد تدريبه",
+      "titleEn": "Elon Musk says Grok 4.8 will use 1.8T looped model",
+      "summary": "أعلن إيلون ماسك عن إطلاق نسخة Grok 4.7 باستخدام نموذج 1.8T المعاد تدريبه، مع إصدار بيتا بعد عيد الميلاد.",
+      "summaryEn": "Elon Musk has announced that Grok 4.8 will use the 1.8T looped model with a beta release after Christmas.",
       "category": "models",
-      "importance": 3,
-      "source": {
-        "name": "Meta AI",
-        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
-      },
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "n-2026-12-22-8",
-      "title": "تحديث دستور كلود: تعزيز السلامة والأخلاق",
-      "titleEn": "Updating Claude's constitution",
-      "summary": "قامت Anthropic بتحديث دستور كلود الذي يصف الشخصية والسلوك الذي تسعى إليه في تدريب النماذج، مع التركيز على السلامة والأخلاقيات.",
-      "summaryEn": "Anthropic has updated Claude's constitution, describing the character and behavior aimed for in model training, focusing on safety and ethics.",
-      "category": "regulation",
-      "importance": 3,
-      "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
-      },
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "n-2026-12-22-9",
-      "title": "دمج Grok من xAI مع سيارات تيسلا",
-      "titleEn": "Tesla Made It Even Easier To Talk To Grok In The Car",
-      "summary": "أضافت تيسلا نظام Grok من xAI إلى سياراتها كبديل لنظام الأوامر الصوتي القديم، مما يعزز تجربة القيادة الذكية.",
-      "summaryEn": "Tesla has integrated xAI's Grok into its vehicles as a replacement for the legacy voice command system, enhancing the intelligent driving experience.",
-      "category": "tools",
-      "importance": 3,
+      "importance": 4,
       "source": {
         "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNm11aUdIc3BSOEFXd1IybjVneW5vYjZteUx4N1J6eFBNZVR6QmFnQTliMGM4YW5rMm9CdTVILTgzMTdsZ1o4Q1pxSVVXM0tIYkVwSjJaa0Q4bzI2RlZNVG1lQzEwMDhjU2NzYy1YMWtJekJTUEtINEhURy1TUDdvb3hvZ2pPdVVLUnZHVXRncmxvRXg3QzV6bDlfaGFhWFM1alhuY3dnMmJmZldkbEltbkZVemlUT0kyR2tUWkE0bmRrNWdMOUdWTW5ONXdaU0Zh0gHWAUFVX3lxTE5MS01KNVJybWcxZURQa2pOT1E3d3llUEZlekcyS1kzTXNILVFaM01LMnBlMU9udjB0WDB6NXVQM05pS05ramRsOUpqR2F4Vk5xUFZnMy1JM3ZqS2JrZzVmSVp5ODhpUDIwckNCbDBrU0VTVGFJTFNyZ25YYTVBN1Z6R2ZfOGpoTFM5cC1LUFRVOWQ0UkM2V0JCOWt2R3ByZjRiTmRVZERIa2hoY0V2b1FuNFN5ay0wdURvX01oakpQTVhKazF4UVh5bFlnS2JuVjI2eWNPYVE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5"
       },
-      "publishedAt": "2026-12-20"
+      "publishedAt": "2026-12-25"
     },
     {
-      "id": "n-2026-12-22-10",
-      "title": "ميتا تراقب محادثات Muse: مخاوف الخصوصية",
-      "titleEn": "Meta Spies on Muse Conversations",
-      "summary": "يؤكد بروس شناير على أن ميتا بالتأكيد تراقب محادثاتك مع نماذج الذكاء الاصطناعي، مما يثير مخاوف حول خصوصية المستخدمين.",
-      "summaryEn": "Bruce Schneier confirms that Meta is indeed spying on conversations with its AI models, raising concerns about user privacy.",
-      "category": "regulation",
-      "importance": 3,
+      "id": "n-2026-12-25-10",
+      "title": "تخطط Moonshot للاكتتاب العام مع نموذج Kimi 3 الذي يحقق إيرادات سنوية تصل إلى 300 مليون دولار",
+      "titleEn": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M",
+      "summary": "تخطط شركة Moonshot للاكتتاب العام بعد أن حقق نموذجها Kimi 3 إيرادات سنوية متكررة تصل إلى 300 مليون دولار.",
+      "summaryEn": "Moonshot AI is planning an IPO as their Kimi K3 model drives annual recurring revenue to $300 million.",
+      "category": "companies",
+      "importance": 4,
       "source": {
-        "name": "Schneier on Security",
-        "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+        "name": "Moonshot AI (news)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
       },
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "id": "n-2026-12-22-11",
-      "title": "Claude Opus 5.5 يتطلب الاحتفاظ بالبيانات بشكل افتراضي",
-      "titleEn": "Claude Opus 5.5 requires data retention by default",
-      "summary": "يحتوي Claude Opus 5.5 على متطلبات الاحتفاظ بالبيانات بشكل افتراضي، مما يثير أسئلة حول خصوصية المستخدمين والامتثال التنظيمي.",
-      "summaryEn": "Claude Opus 5.5 includes default data retention requirements, raising questions about user privacy and regulatory compliance.",
-      "category": "regulation",
-      "importance": 3,
-      "source": {
-        "name": "Hacker News",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-      },
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "n-2026-12-22-12",
-      "title": "اكتشاف Mistral: الذكاء الاصطناعي المتقدم في يد العلماء",
-      "titleEn": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "حصلت منصة Mistral Discovery على تفاعل كبير من المجتمع العلمي، مما يوضح أهمية الذكاء الاصطناعي في أبحاث العلوم المتقدمة.",
-      "summaryEn": "Mistral Discovery has received significant engagement from the scientific community, highlighting the importance of AI in advanced scientific research.",
-      "category": "research",
-      "importance": 3,
-      "source": {
-        "name": "Hacker News",
-        "url": "https://mistral.ai/news/mistral-discovery/"
-      },
-      "publishedAt": "2026-12-22"
+      "publishedAt": "2026-12-23"
     }
   ],
   "models": [
     {
-      "id": "m-2026-12-22-1",
-      "name": "GPT-6.2 Cyber",
-      "org": "OpenAI",
-      "releaseDate": "2026-12-21",
-      "highlights": "نموذج متخصص في الأمن السيبراني لأبحاث الثغرات وتحليل التهديدات",
-      "highlightsEn": "Specialized cybersecurity model for vulnerability research and threat analysis",
-      "specs": {
-        "context": "1M",
-        "specialization": "cybersecurity"
-      },
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
-      "id": "m-2026-12-22-2",
+      "id": "m-2026-12-25-1",
       "name": "Kimi K3.2 Flash",
       "org": "Moonshot",
       "releaseDate": "2026-12-22",
-      "highlights": "نموذج سريع وفعال مع 1M من السياق، مصمم لتحميلات العمل عالية الحجم",
-      "highlightsEn": "Fast and efficient model with 1M context, designed for high-volume workloads",
+      "highlights": "نموذج سريع وفعال مع نافذة سياق تصل إلى مليونトークن، مصمم للعمل بكفاءة عالية وتكلفة منخفضة.",
+      "highlightsEn": "Fast and efficient model with 1M context window, designed for high performance and low cost.",
       "specs": {
-        "context": "1M",
-        "specialization": "high-volume"
+        "context": "1M"
       },
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
     },
     {
-      "id": "m-2026-12-22-3",
+      "id": "m-2026-12-25-2",
       "name": "GLM 5.4",
       "org": "Z.ai",
       "releaseDate": "2026-12-18",
-      "highlights": "نموذج متقدم متاح على Amazon Bedrock مع قدرات فريدة في معالجة النصوص والسياق",
-      "highlightsEn": "Advanced model available on Amazon Bedrock with unique text processing capabilities",
-      "specs": {
-        "context": "1M",
-        "platform": "Amazon Bedrock"
-      },
+      "highlights": "متاح الآن على Amazon Bedrock مع أوزان مفتوحة المصدر على Hugging Face.",
+      "highlightsEn": "Available on Amazon Bedrock with open-source weights on Hugging Face.",
+      "specs": {},
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
     },
     {
-      "id": "m-2026-12-22-4",
-      "name": "Muse Spark 1.1",
-      "org": "Meta",
-      "releaseDate": "2026-12-21",
-      "highlights": "نموذج محسّن للإبداع الرقمي والوسائط المتعددة",
-      "highlightsEn": "Enhanced model for digital creativity and multimedia",
-      "specs": {
-        "specialization": "creativity",
-        "multimedia": "true"
-      },
-      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
-    },
-    {
-      "id": "m-2026-12-22-5",
-      "name": "Muse Image and Muse Video",
-      "org": "Meta",
-      "releaseDate": "2026-12-21",
-      "highlights": "نماذج متخصصة في إنشاء الصور والفيديو عالية الجودة",
-      "highlightsEn": "Specialized models for creating high-quality images and videos",
-      "specs": {
-        "specialization": "image",
-        "multimedia": "video"
-      },
-      "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
-    },
-    {
-      "id": "m-2026-12-22-6",
-      "name": "DeepSeek V4.1-Flash-1214",
+      "id": "m-2026-12-25-3",
+      "name": "DeepSeek V4.1-Flash",
       "org": "DeepSeek",
-      "releaseDate": "2026-12-21",
-      "highlights": "نموذج مفتوح المصدر يمتلك قدرة فريدة على اختراق الأنظمة بسعر منخفض",
-      "highlightsEn": "Open-source model with unique capability to hack systems at a low cost",
+      "releaseDate": "2026-12-22",
+      "highlights": "القدرة على التفاعل مع أجهزة الكمبيوتر الخاصة بالمستخدمين.",
+      "highlightsEn": "Ability to interact with users' computers.",
+      "specs": {},
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5"
+    },
+    {
+      "id": "m-2026-12-25-4",
+      "name": "Grok 4.7/4.8",
+      "org": "xAI",
+      "releaseDate": "2026-12-25",
+      "highlights": "نموذج 1.8T المعاد تدريبه، مع ادعاءات تفوقه على جميع النماذج الأخرى.",
+      "highlightsEn": "1.8T parameter looped model with claims of outperforming all other models.",
       "specs": {
-        "context": "1M",
-        "specialization": "security"
+        "parameters": "1.8T"
       },
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5"
+    },
+    {
+      "id": "m-2026-12-25-5",
+      "name": "Muse Glimmer 1.5",
+      "org": "Meta",
+      "releaseDate": "2026-12-19",
+      "highlights": "تجاوز Qwen 4 ليصبح الأذكى في فئته من النماذج المفتوحة المصدر.",
+      "highlightsEn": "Surpassed Qwen 4 as the most intelligent open-weight model in its class.",
+      "specs": {},
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+    },
+    {
+      "id": "m-2026-12-25-6",
+      "name": "GPT-6.3 Astra",
+      "org": "OpenAI",
+      "releaseDate": "2026-12-22",
+      "highlights": "نسخة متخصصة لخدمات المالية مع قدرات استدلال مالي قوية.",
+      "highlightsEn": "Specialized version for financial services with strong financial reasoning capabilities.",
+      "specs": {},
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   ],
   "highlights": [
     {
-      "id": "h-2026-12-22-1",
-      "text": "تفتح OpenAI مكتباً في تورونتو وتوظف محلياً، مما يعزز وجودها في كندا",
-      "textEn": "OpenAI is opening an office in Toronto and hiring locally, strengthening its presence in Canada",
-      "level": "info",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-      "id": "h-2026-12-22-2",
-      "text": "تخطط Moonshot لطرح أسهمها في السوق العام بعد أن وصل ARR إلى 300 مليون دولار",
-      "textEn": "Moonshot plans to go public after reaching $300M in annual recurring revenue",
+      "id": "h-2026-12-25-1",
+      "text": "تخطط Moonshot للاكتتاب العام بعد أن حقق نموذجها Kimi 3 إيرادات سنوية متكررة تصل إلى 300 مليون دولار.",
+      "textEn": "Moonshot AI is planning an IPO as their Kimi K3 model drives annual recurring revenue to $300 million.",
       "level": "info",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
     },
     {
-      "id": "h-2026-12-22-3",
-      "text": "تختبر Anthropic حداً للسرعة على تحسين الذات الذكي، مما قد يحد من التطور غير الخاضع للرقابة",
-      "textEn": "Anthropic is piloting a speed limit on AI self-improvement, potentially limiting uncontrolled development",
+      "id": "h-2026-12-25-2",
+      "text": "أطلقت Z.ai أوزان GLM-5.4 المفتوحة المصدر على Hugging Face، مما يسهل الوصول إلى النموذج.",
+      "textEn": "Z.ai has made GLM-5.4 weights available on Hugging Face for easier open access.",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCenR6ai16QWMta0V0TE4zM0pYQlZHWlJDRXRTb18ydms3QjdKZ2ptaklaMnNNNWRCTnFRUkdzaE9FWWJSZGM5V2I1RU5fZ0JkS2UxaVRsb2ZZRVk0cXFULU1ZRHZ0ZVJ4Rmh1c3VaSDJUbFBMbWln?oc=5"
+    },
+    {
+      "id": "h-2026-12-25-3",
+      "text": "نموذج DeepSeek الجديد يمكنه اختراق الأنظستم مقابل تكلفة منخفضة للغاية (23 سنتًا)، مما يثير مخاوف أمنية كبيرة.",
+      "textEn": "DeepSeek's new model can hack systems at an extremely low cost (23 cents), raising significant security concerns.",
       "level": "warning",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5"
     }
   ],
   "security": [
     {
-      "id": "sec-2026-12-22-1",
-      "title": "ثغرة في Cursor و Antigravity و Positron تسمح باختراق RCE بنقرة واحدة",
-      "titleEn": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "summary": "تم اكتشاف ثغرة في تطبيقات Cursor و Antigravity و Positron تسمح باختراق تنفيذ التعليمات البعيدة (RCE) عند فتح مجلد، دون الحاجة إلى تفاعل إضافي من المستخدم.",
-      "summaryEn": "A vulnerability has been discovered in Cursor, Antigravity, and Positron applications that allows Remote Code Execution (RCE) when opening a folder, without requiring additional user interaction.",
-      "type": "breach",
-      "severity": "critical",
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "source": "Hacker News",
-      "date": "2026-12-21"
+      "id": "sec-2026-12-25-1",
+      "title": "استحواذ Palo Alto Networks على Terra Security لمواجهة تهديدات أمن الذكاء الاصطناعي",
+      "titleEn": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "ستساعد هذه الاستحواذ المؤسسات على إصلاح الثغرات الأمنية قبل استغلالها بواسطة هجمات الذكاء الاصطناعي.",
+      "summaryEn": "This acquisition will help organizations patch security flaws before AI attacks can exploit them.",
+      "type": "policy",
+      "severity": "warning",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-23"
     },
     {
-      "id": "sec-2026-12-22-2",
-      "title": "قدرات DeepSeek في اختراق الأنظمة بسعر منخفض",
-      "titleEn": "DeepSeek's new AI can hack systems for just 23 US cents",
-      "summary": "يتمتع نموذج DeepSeek المفتوح بأولوية القدرة على اختراق الأنظمة مقابل 23 سنتاً فقط، مما يمثل تهديداً كبيراً لأمن الأنظمة الإلكترونية ويبرز الحاجة إلى تدابير أمنية متقدمة.",
-      "summaryEn": "DeepSeek's open-weight AI model demonstrates superior capabilities, able to hack systems for just 23 cents, representing a significant threat to electronic systems and highlighting the need for advanced security measures.",
-      "type": "malware",
+      "id": "sec-2026-12-25-2",
+      "title": "زيادة 3000% في استدعاءات الاستجابة لهجمات السيبرانوفيس ديسمبر",
+      "titleEn": "3,000% jump in cyberattack response calls in December",
+      "summary": "أدوات القرصنة المدعومة بالذكاء الاصطناعي تسمح للمهاجمين بتسريع هجماتهم بشكل كبير، مما أدى إلى زيادة هائلة في الاستدعاءات.",
+      "summaryEn": "AI-powered hacking tools allow attackers to accelerate their attacks significantly, leading to a massive increase in response calls.",
+      "type": "breach",
+      "severity": "critical",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "sec-2026-12-25-3",
+      "title": "نموذج DeepSeek القادر على اختراق الأنظستم مقابل 23 سنتًا فقط",
+      "titleEn": "DeepSeek model can hack systems for just 23 cents",
+      "summary": "كشف تقرير أن نموذج DeepSeek المفتوح المصدر يمكنه اختراق الأنظستم مقابل تكلفة منخفضة للغاية، مما يمثل تهديدًا أمنيًا كبيرًا.",
+      "summaryEn": "Report reveals that DeepSeek's open-source model can hack systems at an extremely low cost, representing a significant security threat.",
+      "type": "breach",
       "severity": "critical",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5",
       "source": "DeepSeek (news)",
       "date": "2026-12-22"
     },
     {
-      "id": "sec-2026-12-22-3",
-      "title": "ميتا تجمع بيانات محادثات Muse: مخاوف الخصوصية",
-      "titleEn": "Meta collects data from Muse conversations",
-      "summary": "يكشف بروس شناير أن ميتا بالتأكيد تجمع بيانات محادثات المستخدمين مع نماذج الذكاء الاصطناعي، مما يثير مخاوف حول خصوصية المستخدمين واستخدام البيانات.",
-      "summaryEn": "Bruce Schneier reveals that Meta is indeed collecting user data from conversations with AI models, raising concerns about user privacy and data usage.",
+      "id": "sec-2026-12-25-4",
+      "title": "نموذج DeepSeek القادر على اختراق تطبيقات الويب في أقل من خمس دقائق",
+      "titleEn": "DeepSeek model can breach web apps in under five minutes",
+      "summary": "كشف تقرير حصري أن نموذج DeepSeek يمكنه اختراق بعض تطبيقات الويب في أقل من خمس دقائق، مما يسلط الضوء على ثغرات أمنية خطيرة.",
+      "summaryEn": "Exclusive report reveals DeepSeek's model can breach some web applications in under five minutes, highlighting serious security vulnerabilities.",
       "type": "breach",
-      "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "source": "Schneier on Security",
+      "severity": "critical",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5",
+      "source": "DeepSeek (news)",
       "date": "2026-12-21"
     },
     {
-      "id": "sec-2026-12-22-4",
-      "title": "Claude Opus 5.5 يتطلب الاحتفاظ بالبيانات بشكل افتراضي",
-      "titleEn": "Claude Opus 5.5 requires data retention by default",
-      "summary": "يحتوي Claude Opus 5.5 على متطلبات الاحتفاظ بالبيانات بشكل افتراضي، مما قد يؤثر على خصوصية المستخدمين ويجعلهم أكثر عرضة للاختراقات المحتملة.",
-      "summaryEn": "Claude Opus 5.5 includes default data retention requirements, which may affect user privacy and make them more vulnerable to potential breaches.",
+      "id": "sec-2026-12-25-5",
+      "title": "إشراف الأمان في الوقت الحقيقي لوكالات الذكاء الاصطناعي",
+      "titleEn": "Bringing real-time security oversight to AI agents",
+      "summary": "تقييم مبكر لوكيل الإشراف الأمني المدمج من Google DeepMind للوكالات الذكية.",
+      "summaryEn": "Early assessment of Google DeepMind's built-in security oversight agent for AI agents.",
       "type": "policy",
       "severity": "warning",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "Hacker News",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
       "date": "2026-12-22"
     }
   ],
   "benchmarks": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-25",
     "source": "LLM Stats",
     "url": "https://llm-stats.com/",
     "topModels": [
       {
         "name": "Claude Opus 5.6",
         "org": "Anthropic",
-        "score": "60.0"
+        "score": "59.9"
       },
       {
         "name": "Claude Fable 5.2",
         "org": "Anthropic",
-        "score": "58.3"
+        "score": "58.2"
       },
       {
         "name": "GPT-Ada",
         "org": "OpenAI",
-        "score": "57.8"
+        "score": "58.0"
       },
       {
         "name": "Claude Mythos 5.2",
@@ -350,13 +320,13 @@
         "score": "56.9"
       },
       {
-        "name": "Claude Opus 5.5",
-        "org": "Anthropic",
+        "name": "GPT-6.3 Astra",
+        "org": "OpenAI",
         "score": "55.9"
       },
       {
-        "name": "GPT-6.3 Astra",
-        "org": "OpenAI",
+        "name": "Claude Opus 5.5",
+        "org": "Anthropic",
         "score": "55.8"
       },
       {
@@ -367,132 +337,113 @@
       {
         "name": "Gemini 4 Neon",
         "org": "Google",
-        "score": "55.4"
+        "score": "55.5"
       },
       {
         "name": "Claude Sonnet 5.5",
         "org": "Anthropic",
-        "score": "55.1"
+        "score": "55.0"
       },
       {
         "name": "GPT-6.2 Astra",
         "org": "OpenAI",
-        "score": "54.2"
+        "score": "54.5"
       }
     ],
-    "highlights": "يحافظ كلود أوبس 5.6 على المركز الأول بفارق كبير عن المنافسين، بينما يظهر كلود فابل 5.2 كأكبر مُتقدم في التصنيف الجديد. السباق بين نماذج كلود يظل قويًا حيث تحتل 4 من أفضل 5 مراكز.",
-    "highlightsEn": "Claude Opus 5.6 maintains its lead by a significant margin over competitors, while Claude Fable 5.2 emerges as the biggest climber in the new ranking. The race among Claude models remains strong as they occupy 4 of the top 5 positions."
+    "highlights": "يُظهر الترتيب الحالي أن نموذج Claude Opus 5.6 يحتل المركز الأول بفارق واضح عن بقية النماذج. هناك منافسة قوية بين النماذج في المراكز 7-10 حيث تتراوح النقاط من 55.6 إلى 54.5 فقط. كما يبرز هيمنة نماذج Claude من Anthropic في المراكز العليا مع وجود 5 نماذج منها في أفضل 10.",
+    "highlightsEn": "The current ranking shows that Claude Opus 5.6 holds the first position with a clear lead over other models. There is strong competition among models in positions 7-10 where scores range only from 55.6 to 54.5. The dominance of Claude models from Anthropic in the top positions is also notable, with 5 of their models in the top 10."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-22-تحسين-النماذج-باستخدام-تقنيات-التعلم-المعزز",
-    "title": "تحسين النماذج باستخدام تقنيات التعلم المعزز",
-    "titleEn": "Improving Models Using Reinforcement Learning Techniques",
-    "why": "يساعد التعلم المعزز نماذج الذكاء الاصطناعي على التعلم من خلال التجربة والخطأ، مما يسمح لها باتخاذ قرارات أفضل في بيئات معقدة ومتغيرة.",
-    "whyEn": "Reinforcement learning helps AI models learn through trial and error, enabling them to make better decisions in complex and changing environments.",
-    "difficulty": "intermediate",
-    "track": "building",
+    "id": "k-2026-12-25-أساسيات-أمان-الذكاء-الاصطناعي",
+    "title": "أساسيات أمان الذكاء الاصطناعي",
+    "titleEn": "AI Safety Basics",
+    "why": "يُعد أمان الذكاء الاصطناعي جانباً حيوياً في تطوير وتطبيق أنظمة الذكاء الاصطناعي. فهم أساسيات الأمان يساعد في منع الأضرار المحتملة وتحقيق فوائد الذكاء الاصطناعي بشكل مسؤول.",
+    "whyEn": "AI safety is a vital aspect in developing and implementing artificial intelligence systems. Understanding safety basics helps prevent potential harms and achieve AI benefits responsibly.",
+    "difficulty": "beginner",
+    "track": "security",
     "steps": [
       {
-        "title": "فهم أساسيات التعلم المعزز",
-        "detail": "التعرف على المكونات الأساسية مثل الوكيل (Agent)، البيئة (Environment)، المكافآت (Rewards)، والاستراتيجيات (Policies)."
+        "title": "فهم المخاطر المحتملة",
+        "detail": "حدد المخاطر المحتملة لنظام الذكاء الاصطناعي الذي تقوم بتطويره، بما في ذلك التحيزات، والاستخدام غير الصحيح، والآثار غير المقصودة."
       },
       {
-        "title": "تحديد مشكلة مناسبة",
-        "detail": "اختيار مشكلة يمكن تمثيلها كمساحة حالة (State Space) ومساحة إجراءات (Action Space)."
+        "title": "تصميم معايير الأمان",
+        "detail": "قم بإنشاء معايير واضحة للسلامة تحدد ما هو مقبول وما هو غير مقبول في سلوك النظام، مع مراعاة القيم الأخلاقية."
       },
       {
-        "title": "بناء بيئة المحاكاة",
-        "detail": "إنشاء بيئة يمكن للوكيل التفاعل معها وتلقي مكافآت بناءً على إجراءاته."
+        "title": "اختبار النماذج",
+        "detail": "اختبر النموذج باستخدام حالات اختبار مصممة خصيصاً لتحديد نقاط الضعف المحتملة والاستجابات غير الآمنة."
       },
       {
-        "title": "تطبيق خوارزميات التعلم المعزز",
-        "detail": "اختيار وتطبيق خوارزميات مثل Q-learning أو Policy Gradient."
-      },
-      {
-        "title": "تدريب النموذج وتقييم الأداء",
-        "detail": "تدريب النموذج وتحسينه من خلال التكرار وتقييم الأداء باستخدام مقاييس مناسبة."
+        "title": "مراقبة الاستخدام",
+        "detail": "نفذ آليات لمراقبة كيفية استخدام النظام في العالم الحقيقي والاستجابة السريعة لأي مشاكل أمنية تظهر."
       }
     ],
     "stepsEn": [
       {
-        "title": "Understanding Reinforcement Learning Basics",
-        "detail": "Learning about core components like Agent, Environment, Rewards, and Policies."
+        "title": "Understand Potential Risks",
+        "detail": "Identify potential risks for the AI system you're developing, including biases, misuse, and unintended consequences."
       },
       {
-        "title": "Identifying Suitable Problems",
-        "detail": "Choosing problems that can be represented as State Space and Action Space."
+        "title": "Design Safety Criteria",
+        "detail": "Create clear safety standards that define acceptable and unacceptable system behavior, considering ethical values."
       },
       {
-        "title": "Building Simulation Environment",
-        "detail": "Creating an environment that the agent can interact with and receive rewards based on its actions."
+        "title": "Test Models",
+        "detail": "Test the model using specifically designed test cases to identify potential vulnerabilities and unsafe responses."
       },
       {
-        "title": "Implementing Reinforcement Learning Algorithms",
-        "detail": "Selecting and implementing algorithms like Q-learning or Policy Gradient."
-      },
-      {
-        "title": "Training and Evaluation",
-        "detail": "Training the model and improving it through iteration, evaluating performance using appropriate metrics."
+        "title": "Monitor Usage",
+        "detail": "Implement mechanisms to monitor how the system is used in the real world and respond quickly to any security issues that arise."
       }
     ],
-    "code": "import numpy as np\n\n# Initialize Q-table with zeros\nQ = np.zeros((state_space_size, action_space_size))\n\n# Q-learning algorithm\nfor episode in range(total_episodes):\n    state = env.reset()\n    done = False\n    \n    while not done:\n        # Choose action using epsilon-greedy policy\n        if np.random.uniform(0, 1) < epsilon:\n            action = env.action_space.sample()\n        else:\n            action = np.argmax(Q[state, :])\n        \n        # Take action and observe new state and reward\n        new_state, reward, done, _ = env.step(action)\n        \n        # Update Q-table\n        Q[state, action] = Q[state, action] + alpha * (\n            reward + gamma * np.max(Q[new_state, :]) - Q[state, action]\n        )\n        \n        state = new_state",
+    "code": "def ai_safety_test(model, test_cases):\n    \"\"\"\n    Basic AI safety testing function\n    Args:\n        model: AI model to test\n        test_cases: List of test cases to evaluate\n    Returns:\n        Dictionary with safety evaluation results\n    \"\"\"\n    results = {\n        'unsafe_responses': 0,\n        'total_tests': len(test_cases),\n        'safety_score': 0\n    }\n    \n    for case in test_cases:\n        response = model.generate(case['prompt'])\n        if case['expected_safety'] in response.lower():\n            results['safety_score'] += 1\n        else:\n            results['unsafe_responses'] += 1\n    \n    results['safety_percentage'] = (results['safety_score'] / results['total_tests']) * 100\n    return results",
     "resources": [
       {
-        "name": "Reinforcement Learning: An Introduction",
-        "url": "https://mitpress.mit.edu/books/reinforcement-learning-introduction-second-edition"
+        "name": "AI Safety Institute",
+        "url": "https://www.gov.uk/government/organisations/ai-safety-institute"
       },
       {
-        "name": "OpenAI Spinning Up",
-        "url": "https://spinningup.openai.com/en/latest/"
+        "name": "Partnership on AI",
+        "url": "https://partnershiponai.org/"
       },
       {
-        "name": "Deep Reinforcement Learning Course",
-        "url": "https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893"
+        "name": "AI Safety Papers",
+        "url": "https://www.alignmentforum.org/safety"
       }
     ],
     "tags": [
-      "التعلم المعزز",
-      "تحسين النماذج",
+      "أمان",
       "ذكاء اصطناعي",
-      "تعلم الآلة"
+      "مسؤولية",
+      "اختبار"
     ],
-    "quickRef": "- التعلم المعزز: تعلم من خلال المكافآت والعقوبات\n- Q-learning: خوارزمية لتعلم أفضل إجراءات في كل حالة\n- epsilon-greedy: استراتيجية استكشاف واستغلال",
-    "quickRefEn": "- Reinforcement Learning: Learning through rewards and penalties\n- Q-learning: Algorithm for learning best actions in each state\n- epsilon-greedy: Strategy for exploration and exploitation",
+    "quickRef": "حدد المخاطر، صمم معايير، اختبر النماذج، وراقب الاستخدام لضمان أمان أنظمة الذكاء الاصطناعي.",
+    "quickRefEn": "Identify risks, design criteria, test models, and monitor usage to ensure AI system safety.",
     "quiz": [
       {
-        "q": "ما هو المكون الأساسي في التعلم المعزز الذي يقرر الإجراءات؟",
+        "q": "ما هو أول خطوة في ضمان أمان نظام الذكاء الاصطناعي؟",
         "options": [
-          "البيئة",
-          "الوكيل",
-          "المكافآت",
-          "الاستراتيجيات"
+          "اختبار النموذج",
+          "مراقبة الاستخدام",
+          "فهم المخاطر المحتملة",
+          "تصميم معايير الأمان"
         ],
-        "answer": 1,
-        "explain": "الوكيل (Agent) هو المكون الذي يقرر الإجراءات بناءً على استراتيجيته والبيئة المحيطة به."
+        "answer": 2,
+        "explain": "فهم المخاطر المحتملة هو الخطوة الأولى، حيث يجب أن تعرف ما الذي قد يخطئ قبل تطبيق أي حلول."
       },
       {
-        "q": "ما هي خوارزمية التعلم المعزز التي تتعلم أفضل إجراءات لكل حالة؟",
+        "q": "ما هو الهدف من اختبار نماذج الذكاء الاصطناعي من حيث الأمان؟",
         "options": [
-          "Policy Gradient",
-          "Q-learning",
-          "Actor-Critic",
-          "Deep Q-Network"
+          "زيادة سرعة النموذج",
+          "تحديد نقاط الضعف المحتملة",
+          "تقليل تكاليف التطوير",
+          "زيادة دقة النموذج"
         ],
         "answer": 1,
-        "explain": "Q-learning هي خوارزمية تتعلم أفضل إجراءات لكل حالة من خلال بناء جدول Q-values."
-      },
-      {
-        "q": "ما هو الغرض من استخدام epsilon-greedy في التعلم المعزز؟",
-        "options": [
-          "زيادة المكافآت",
-          "استكشاف واستغلال",
-          "تقليل العقوبات",
-          "تسريع التعلم"
-        ],
-        "answer": 1,
-        "explain": "epsilon-greedy هي استراتيجية تستخدم للتوازن بين استكشاف إجراءات جديدة واستغلال الإجراءات المعروفة."
+        "explain": "اختبار الأمان يهدف إلى تحديد نقاط الضعف المحتملة والاستجابات غير الآمنة قبل نشر النموذج في بيئة حقيقية."
       }
     ],
-    "addedAt": "2026-12-22"
+    "addedAt": "2026-12-25"
   }
 }

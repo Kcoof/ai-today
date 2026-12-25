@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:18:35.199Z",
+  "updatedAt": "2026-12-25T18:08:32.985Z",
   "servers": [
     {
       "id": "jinzcdev/Markmap",
@@ -13,7 +13,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/0b35c428-874e-4272-9d18-ff2abe20ac44.png",
-      "views": 1618773,
+      "views": 1633391,
       "url": "https://modelscope.cn/mcp/servers/jinzcdev/Markmap"
     },
     {
@@ -30,7 +30,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_402ed2b0-a575-4187-813f-ae82d89af6a1.png",
-      "views": 1124320,
+      "views": 1138914,
       "url": "https://modelscope.cn/mcp/servers/jinzcdev/leetcode-mcp-server"
     },
     {
@@ -45,7 +45,7 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_761f7bfe-fc5c-4753-b955-dcdd3288941b.png",
-      "views": 676065,
+      "views": 677901,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/fetch"
     },
     {
@@ -60,7 +60,7 @@
         "location-services"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_982efeea-b6fe-4c38-91da-501de5a7f098.png",
-      "views": 485070,
+      "views": 486571,
       "url": "https://modelscope.cn/mcp/servers/@amap/amap-maps"
     },
     {
@@ -76,7 +76,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/73d15a75-fe8c-4c67-813a-c9ba74bc9cfc.png",
-      "views": 462218,
+      "views": 463842,
       "url": "https://modelscope.cn/mcp/servers/@Joooook/12306-mcp"
     },
     {
@@ -91,7 +91,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_c1a4feec-7dd2-4188-bd72-aebde64758f3.png",
-      "views": 251554,
+      "views": 252195,
       "url": "https://modelscope.cn/mcp/servers/slcatwujian/bing-cn-mcp-server"
     },
     {
@@ -106,23 +106,8 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/ec4a0829-8d46-4709-88e9-67927e639b18.JPG",
-      "views": 162286,
+      "views": 162734,
       "url": "https://modelscope.cn/mcp/servers/antvis/mcp-server-chart"
-    },
-    {
-      "id": "Alipay/mcp-server-alipay",
-      "nameEn": "mcp-server-alipay",
-      "nameZh": "支付宝MCP",
-      "nameAr": "mcp-server-alipay",
-      "descEn": "@alipay/mcp-server-alipay 是支付宝开放平台提供的 MCP Server，让你可以轻松将支付宝开放平台提供的交易创建、查询、退款等能力集成到你的 LLM 应用中，并进一步创建具备支付能力的智能工具。",
-      "descZh": "是支付宝开放平台提供的 MCP Server，让你可以轻松将支付宝开放平台提供的交易创建、查询、退款等能力集成到你的 LLM 应用中，并进一步创建具备支付能力的智能工具。",
-      "descAr": "@alipay/mcp-server-alipay هو خادم MCP المقدم من منصة Alipay المفتوحة، مما يسمح لك بسهولة دمج قدرات مثل إنشاء المعاملات والاستعلام والاسترداد التي توفرها منصة Alipay المفتوحة في تطبيق LLM الخاص بك، وإنشاء أدوات ذكية قادرة على الدفع بشكل إضافي.",
-      "categories": [
-        "finance"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-server-cover/a2a75cf8-470e-4d12-a0fe-8e02d6995ce2.png",
-      "views": 98084,
-      "url": "https://modelscope.cn/mcp/servers/Alipay/mcp-server-alipay"
     },
     {
       "id": "@worryzyy/howtocook-mcp",
@@ -136,8 +121,23 @@
         "art-and-culture"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_07affeaa-4d37-4e6d-bad8-47b5f57f0ce4.png",
-      "views": 97811,
+      "views": 98350,
       "url": "https://modelscope.cn/mcp/servers/@worryzyy/howtocook-mcp"
+    },
+    {
+      "id": "Alipay/mcp-server-alipay",
+      "nameEn": "mcp-server-alipay",
+      "nameZh": "支付宝MCP",
+      "nameAr": "mcp-server-alipay",
+      "descEn": "@alipay/mcp-server-alipay 是支付宝开放平台提供的 MCP Server，让你可以轻松将支付宝开放平台提供的交易创建、查询、退款等能力集成到你的 LLM 应用中，并进一步创建具备支付能力的智能工具。",
+      "descZh": "是支付宝开放平台提供的 MCP Server，让你可以轻松将支付宝开放平台提供的交易创建、查询、退款等能力集成到你的 LLM 应用中，并进一步创建具备支付能力的智能工具。",
+      "descAr": "@alipay/mcp-server-alipay هو خادم MCP المقدم من منصة Alipay المفتوحة، مما يسمح لك بسهولة دمج قدرات مثل إنشاء المعاملات والاستعلام والاسترداد التي توفرها منصة Alipay المفتوحة في تطبيق LLM الخاص بك، وإنشاء أدوات ذكية قادرة على الدفع بشكل إضافي.",
+      "categories": [
+        "finance"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-server-cover/a2a75cf8-470e-4d12-a0fe-8e02d6995ce2.png",
+      "views": 98290,
+      "url": "https://modelscope.cn/mcp/servers/Alipay/mcp-server-alipay"
     },
     {
       "id": "yspdsh/mind-mcp-v1.2",
@@ -151,7 +151,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resouces.modelscope.cn/mcp-server-cover/232d400c-fb7e-4574-ab5b-662682493194",
-      "views": 87545,
+      "views": 87995,
       "url": "https://modelscope.cn/mcp/servers/yspdsh/mind-mcp-v1.2"
     },
     {
@@ -168,7 +168,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_71c6eb33-fe4a-4142-918f-34c3fe6e6d3a.png",
-      "views": 80999,
+      "views": 81113,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/github"
     },
     {
@@ -183,7 +183,7 @@
         "file-systems"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_6fa38c35-7f1b-479c-80fa-4a6903e59568.jpg",
-      "views": 77373,
+      "views": 77475,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/filesystem"
     },
     {
@@ -198,24 +198,8 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/12024e82-58cd-431f-9038-77f3b25c2a61.png",
-      "views": 74667,
+      "views": 74973,
       "url": "https://modelscope.cn/mcp/servers/@ChromeDevTools/chrome-devtools-mcp"
-    },
-    {
-      "id": "@microsoft/playwright-mcp",
-      "nameEn": "playwright-mcp",
-      "nameZh": "微软Playwright",
-      "nameAr": "playwright-mcp",
-      "descEn": "A Model Context Protocol server that enables LLMs to interact with web pages through structured accessibility snapshots without requiring vision models or screenshots.",
-      "descZh": "一种模型上下文协议服务器，它使大型语言模型能够通过结构化的可访问性快照与网页交互，而无需使用视觉模型或截图。",
-      "descAr": "خادم بروتوكول سياق النموذج الذي يسمح لنماذج اللغة الكبيرة بالتفاعل مع صفحات الويب من خلال لقطات الوصول المنظمة دون الحاجة إلى نماذج رؤية أو لقطات شاشة.",
-      "categories": [
-        "browser-automation",
-        "developer-tools"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-covers/avatar/microsoft.png",
-      "views": 72286,
-      "url": "https://modelscope.cn/mcp/servers/@microsoft/playwright-mcp"
     },
     {
       "id": "@tavily-ai/tavily-mcp",
@@ -230,8 +214,24 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/tavily-ai.png",
-      "views": 72255,
+      "views": 72439,
       "url": "https://modelscope.cn/mcp/servers/@tavily-ai/tavily-mcp"
+    },
+    {
+      "id": "@microsoft/playwright-mcp",
+      "nameEn": "playwright-mcp",
+      "nameZh": "微软Playwright",
+      "nameAr": "playwright-mcp",
+      "descEn": "A Model Context Protocol server that enables LLMs to interact with web pages through structured accessibility snapshots without requiring vision models or screenshots.",
+      "descZh": "一种模型上下文协议服务器，它使大型语言模型能够通过结构化的可访问性快照与网页交互，而无需使用视觉模型或截图。",
+      "descAr": "خادم بروتوكول سياق النموذج الذي يسمح لنماذج اللغة الكبيرة بالتفاعل مع صفحات الويب من خلال لقطات الوصول المنظمة دون الحاجة إلى نماذج رؤية أو لقطات شاشة.",
+      "categories": [
+        "browser-automation",
+        "developer-tools"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-covers/avatar/microsoft.png",
+      "views": 72427,
+      "url": "https://modelscope.cn/mcp/servers/@microsoft/playwright-mcp"
     },
     {
       "id": "@modelcontextprotocol/sequentialthinking",
@@ -245,7 +245,7 @@
         "research-and-data"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/modelcontextprotocol.png",
-      "views": 70731,
+      "views": 70815,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/sequentialthinking"
     },
     {
@@ -261,7 +261,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/af9e8d5f-0e30-4092-a9f8-c869bc868391.png",
-      "views": 67531,
+      "views": 67873,
       "url": "https://modelscope.cn/mcp/servers/ZhipuAI/Zhipu-Web-Search"
     },
     {
@@ -276,7 +276,7 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 66797,
+      "views": 67540,
       "url": "https://modelscope.cn/mcp/servers/metasota/metaso-search"
     },
     {
@@ -292,7 +292,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/upstash.png",
-      "views": 66348,
+      "views": 66430,
       "url": "https://modelscope.cn/mcp/servers/@upstash/context7-mcp"
     },
     {
@@ -309,7 +309,7 @@
         "location-services"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/f8d1d758-b73c-4e80-bca5-7c4bad5619d3.png",
-      "views": 65822,
+      "views": 66154,
       "url": "https://modelscope.cn/mcp/servers/MChina/mcd_mcp_server"
     },
     {
@@ -324,7 +324,7 @@
         "entertainment-and-media"
       ],
       "logo": "",
-      "views": 65262,
+      "views": 65643,
       "url": "https://modelscope.cn/mcp/servers/zephyr/douyin-mcp-server"
     },
     {
@@ -339,7 +339,7 @@
         "calendar-management"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_ac639221-aa2e-4235-8087-abd65ab6ab73.jpg",
-      "views": 62994,
+      "views": 63233,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/time"
     },
     {
@@ -354,7 +354,7 @@
         "location-services"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_e6ac53fa-6eec-4ba3-8fb1-c66b12b28a9a.png",
-      "views": 62927,
+      "views": 63189,
       "url": "https://modelscope.cn/mcp/servers/@baidu-maps/mcp"
     },
     {
@@ -370,7 +370,7 @@
         "art-and-culture"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/a08d182b-91b6-46c2-b28c-e18ffc3cc106.png",
-      "views": 60265,
+      "views": 60388,
       "url": "https://modelscope.cn/mcp/servers/@cantian-ai/Bazi-MCP"
     },
     {
@@ -385,7 +385,7 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_a5ee45a5-d67c-488e-b5df-bd4be85643a5.png",
-      "views": 57021,
+      "views": 57128,
       "url": "https://modelscope.cn/mcp/servers/@mendableai/firecrawl-mcp-server"
     },
     {
@@ -400,7 +400,7 @@
         "communication"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/a8605868-b41f-4826-b44c-272b4568b028.jpeg",
-      "views": 53091,
+      "views": 53300,
       "url": "https://modelscope.cn/mcp/servers/@open-dingtalk/dingtalk-mcp"
     },
     {
@@ -415,7 +415,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_533dd447-0a44-4f35-b723-0e331da31cde.png",
-      "views": 51769,
+      "views": 51874,
       "url": "https://modelscope.cn/mcp/servers/@GLips/Figma-Context-MCP"
     },
     {
@@ -431,7 +431,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/507ae2d8-8f5f-427f-9ace-e0e7d29f3a8f.jpg",
-      "views": 50193,
+      "views": 50269,
       "url": "https://modelscope.cn/mcp/servers/ddpenpal/pozansky-stock-server"
     },
     {
@@ -446,7 +446,7 @@
         "AIGC"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_4b0061a7-e072-48cc-ba12-df0cc1201ae0.jpeg",
-      "views": 47587,
+      "views": 47726,
       "url": "https://modelscope.cn/mcp/servers/@MiniMax-AI/MiniMax-MCP"
     },
     {
@@ -461,7 +461,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/7e5668b2-a694-4d07-9e57-c4ef6b5a7029.png",
-      "views": 45168,
+      "views": 45443,
       "url": "https://modelscope.cn/mcp/servers/MemTensor/MemoryOperatingSystem"
     },
     {
@@ -476,7 +476,7 @@
         "file-systems"
       ],
       "logo": "",
-      "views": 44687,
+      "views": 44735,
       "url": "https://modelscope.cn/mcp/servers/@negokaz/excel-mcp-server"
     },
     {
@@ -493,7 +493,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_f25abcc8-4e80-4d9c-8944-a5de1db7eb8e.png",
-      "views": 44104,
+      "views": 44263,
       "url": "https://modelscope.cn/mcp/servers/@variflight-ai/variflight-mcp"
     },
     {
@@ -510,7 +510,7 @@
         "research-and-data"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/a0450a13-31e0-48c1-9f61-51309894f02a.png",
-      "views": 42428,
+      "views": 42539,
       "url": "https://modelscope.cn/mcp/servers/@regenrek/mcp-deepwiki"
     },
     {
@@ -523,7 +523,7 @@
       "descAr": "أداة استعلام طقس بسيطة تتيح لك التحقق من الطقس العالمي بجملة واحدة، ومتكاملة بشكل مثالي مع محرر Cursor.",
       "categories": [],
       "logo": "",
-      "views": 41632,
+      "views": 41785,
       "url": "https://modelscope.cn/mcp/servers/@MrCare/mcp_tool"
     },
     {
@@ -538,7 +538,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/70b2d49b-7425-452d-ba3f-79a84a30ebf5.png",
-      "views": 40984,
+      "views": 41052,
       "url": "https://modelscope.cn/mcp/servers/@package/mcp-server-weread"
     },
     {
@@ -554,7 +554,7 @@
         "browser-automation"
       ],
       "logo": "",
-      "views": 38590,
+      "views": 38649,
       "url": "https://modelscope.cn/mcp/servers/@baranwang/mcp-trends-hub"
     },
     {
@@ -570,7 +570,7 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/9525bc2f-8694-4a75-ac09-58921ffcfddf.png",
-      "views": 38439,
+      "views": 38477,
       "url": "https://modelscope.cn/mcp/servers/Dennisyk348/TuriX-Computer-Use-Agent"
     },
     {
@@ -585,7 +585,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_97ce290c-1269-428f-87d0-f90f46f039a9.png",
-      "views": 37641,
+      "views": 37746,
       "url": "https://modelscope.cn/mcp/servers/AgentBay/wuying-agentbay-mcp-server"
     },
     {
@@ -602,38 +602,8 @@
         "file-systems"
       ],
       "logo": "",
-      "views": 36369,
+      "views": 36417,
       "url": "https://modelscope.cn/mcp/servers/KUN03036/LLM_output_with_docxpdf_MCP_Agent_Challenge"
-    },
-    {
-      "id": "@designcomputer/mysql_mcp_server",
-      "nameEn": "mysql_mcp_server",
-      "nameZh": "MySQL MCP 服务器",
-      "nameAr": "mysql_mcp_server",
-      "descEn": "Allows AI assistants to list tables, read data, and execute SQL queries through a controlled interface, making database exploration and analysis safer and more structured.",
-      "descZh": "允许AI助手通过受控接口列出表、读取数据和执行SQL查询，使数据库的探索和分析更加安全和有结构。",
-      "descAr": "يسمح للمساعدين بالذكاء الاصطناعي بإنشاء قوائم الجداول، قراءة البيانات، وتنفيذ استعلامات SQL من خلال واجهة خاضعة للرقابة، مما يجعل استكشاف وتحليل قواعد البيانات أكثر أمانًا ومنظمة.",
-      "categories": [
-        "databases"
-      ],
-      "logo": "",
-      "views": 36213,
-      "url": "https://modelscope.cn/mcp/servers/@designcomputer/mysql_mcp_server"
-    },
-    {
-      "id": "@XGenerationLab/xhs_mcp_server",
-      "nameEn": "xhs_mcp_server",
-      "nameZh": "小红书MCP发布器",
-      "nameAr": "xhs_mcp_server",
-      "descEn": "A Model Context Protocol (MCP) server to post xiaohongshu(rednote)",
-      "descZh": "一种用于发布小红书（红笔记）的模型上下文协议（MCP）服务器",
-      "descAr": "خادم بروتوكول سياق النموذج (MCP) لنشر المحتوى على xiaohongshu(rednote)",
-      "categories": [
-        "art-and-culture"
-      ],
-      "logo": "https://img.alicdn.com/imgextra/i4/O1CN01wBl8wv1cqD5Dpfn4O_!!6000000003651-2-tps-1929-2007.png",
-      "views": 36202,
-      "url": "https://modelscope.cn/mcp/servers/@XGenerationLab/xhs_mcp_server"
     },
     {
       "id": "itshen/xsct-bench",
@@ -647,24 +617,38 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 36017,
+      "views": 36273,
       "url": "https://modelscope.cn/mcp/servers/itshen/xsct-bench"
     },
     {
-      "id": "@blazickjp/arxiv-mcp-server",
-      "nameEn": "arxiv-mcp-server",
-      "nameZh": "ArXiv AI搜索服务",
-      "nameAr": "خادم arxiv-mcp",
-      "descEn": "The ArXiv MCP Server bridges the gap between AI models and academic research by providing a sophisticated interface to arXiv's extensive research repository. This server enables AI assistants to perform precise paper searches and access full paper content, enhancing their ability to engage with scientific literature.",
-      "descZh": "ArXiv MCP服务器通过提供一个 sophisticated interface（ sophisticated接口）来连接arXiv庞大的研究资源库，从而弥合了人工智能模型与学术研究之间的差距。该服务器使人工智能助手能够进行精确的论文搜索并访问完整的论文内容，从而增强了它们与科学文献互动的能力。",
-      "descAr": "يوفر خادم ArXiv MCP واجهة متطورة لمكتبة arXiv البحثية الشاملة، مما يربط بين نماذج الذكاء الاصطناعي والأبحاث الأكاديمية. يسمح هذا الخادم لمساعدات الذكاء الاصطناعي بإجراء بحث دقيق للأوراق والوصول إلى محتواها الكامل، مما يعزز قدرتها على التفاعل مع الأدبيات العلمية.",
+      "id": "@XGenerationLab/xhs_mcp_server",
+      "nameEn": "xhs_mcp_server",
+      "nameZh": "小红书MCP发布器",
+      "nameAr": "xhs_mcp_server",
+      "descEn": "A Model Context Protocol (MCP) server to post xiaohongshu(rednote)",
+      "descZh": "一种用于发布小红书（红笔记）的模型上下文协议（MCP）服务器",
+      "descAr": "خادم بروتوكول سياق النموذج (MCP) لنشر المحتوى على xiaohongshu(rednote)",
       "categories": [
-        "research-and-data",
-        "search"
+        "art-and-culture"
+      ],
+      "logo": "https://img.alicdn.com/imgextra/i4/O1CN01wBl8wv1cqD5Dpfn4O_!!6000000003651-2-tps-1929-2007.png",
+      "views": 36255,
+      "url": "https://modelscope.cn/mcp/servers/@XGenerationLab/xhs_mcp_server"
+    },
+    {
+      "id": "@designcomputer/mysql_mcp_server",
+      "nameEn": "mysql_mcp_server",
+      "nameZh": "MySQL MCP 服务器",
+      "nameAr": "mysql_mcp_server",
+      "descEn": "Allows AI assistants to list tables, read data, and execute SQL queries through a controlled interface, making database exploration and analysis safer and more structured.",
+      "descZh": "允许AI助手通过受控接口列出表、读取数据和执行SQL查询，使数据库的探索和分析更加安全和有结构。",
+      "descAr": "يسمح للمساعدين بالذكاء الاصطناعي بإنشاء قوائم الجداول، قراءة البيانات، وتنفيذ استعلامات SQL من خلال واجهة خاضعة للرقابة، مما يجعل استكشاف وتحليل قواعد البيانات أكثر أمانًا ومنظمة.",
+      "categories": [
+        "databases"
       ],
       "logo": "",
-      "views": 35332,
-      "url": "https://modelscope.cn/mcp/servers/@blazickjp/arxiv-mcp-server"
+      "views": 36240,
+      "url": "https://modelscope.cn/mcp/servers/@designcomputer/mysql_mcp_server"
     },
     {
       "id": "TianYanCha/tyc-mcp",
@@ -680,8 +664,24 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/dd09b25d-0a9e-4d82-b34b-39c9ec5b6fa3.jpeg",
-      "views": 35032,
+      "views": 35504,
       "url": "https://modelscope.cn/mcp/servers/TianYanCha/tyc-mcp"
+    },
+    {
+      "id": "@blazickjp/arxiv-mcp-server",
+      "nameEn": "arxiv-mcp-server",
+      "nameZh": "ArXiv AI搜索服务",
+      "nameAr": "خادم arxiv-mcp",
+      "descEn": "The ArXiv MCP Server bridges the gap between AI models and academic research by providing a sophisticated interface to arXiv's extensive research repository. This server enables AI assistants to perform precise paper searches and access full paper content, enhancing their ability to engage with scientific literature.",
+      "descZh": "ArXiv MCP服务器通过提供一个 sophisticated interface（ sophisticated接口）来连接arXiv庞大的研究资源库，从而弥合了人工智能模型与学术研究之间的差距。该服务器使人工智能助手能够进行精确的论文搜索并访问完整的论文内容，从而增强了它们与科学文献互动的能力。",
+      "descAr": "يوفر خادم ArXiv MCP واجهة متطورة لمكتبة arXiv البحثية الشاملة، مما يربط بين نماذج الذكاء الاصطناعي والأبحاث الأكاديمية. يسمح هذا الخادم لمساعدات الذكاء الاصطناعي بإجراء بحث دقيق للأوراق والوصول إلى محتواها الكامل، مما يعزز قدرتها على التفاعل مع الأدبيات العلمية.",
+      "categories": [
+        "research-and-data",
+        "search"
+      ],
+      "logo": "",
+      "views": 35417,
+      "url": "https://modelscope.cn/mcp/servers/@blazickjp/arxiv-mcp-server"
     },
     {
       "id": "@GongRzhe/Office-Word-MCP-Server",
@@ -696,7 +696,7 @@
         "note-taking"
       ],
       "logo": "",
-      "views": 34698,
+      "views": 34763,
       "url": "https://modelscope.cn/mcp/servers/@GongRzhe/Office-Word-MCP-Server"
     },
     {
@@ -713,7 +713,7 @@
         "knowledge-and-memory"
       ],
       "logo": "",
-      "views": 32964,
+      "views": 33135,
       "url": "https://modelscope.cn/mcp/servers/AdrianWangs/MinerU"
     },
     {
@@ -728,7 +728,7 @@
         "other"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/125fb451-e89d-4ea9-aee9-c731c12a3f51.png",
-      "views": 32694,
+      "views": 32918,
       "url": "https://modelscope.cn/mcp/servers/Launini/ChatPPT-MCP"
     },
     {
@@ -743,7 +743,7 @@
         "aigc"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/0750ab4a-efde-4ee6-835a-ee1faa036594.png",
-      "views": 31677,
+      "views": 31864,
       "url": "https://modelscope.cn/mcp/servers/modelscope/ModelScope-Image-Generation-MCP"
     },
     {
@@ -760,7 +760,7 @@
         "other"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_075663ba-3797-4876-9667-b7bd3a7bcc84.jpg",
-      "views": 31087,
+      "views": 31536,
       "url": "https://modelscope.cn/mcp/servers/@ahujasid/blender-mcp"
     },
     {
@@ -777,7 +777,7 @@
         "communication"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/c5e95335-aaf0-4396-afbb-17db050ae542.png",
-      "views": 30430,
+      "views": 30601,
       "url": "https://modelscope.cn/mcp/servers/WEIAIb/mind-map-mcp"
     },
     {
@@ -792,7 +792,7 @@
         "search"
       ],
       "logo": "",
-      "views": 29609,
+      "views": 29933,
       "url": "https://modelscope.cn/mcp/servers/A15570082312/12306"
     },
     {
@@ -807,7 +807,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/87cc7d4b-3431-4156-8552-1ec18d75271c.png",
-      "views": 29298,
+      "views": 29456,
       "url": "https://modelscope.cn/mcp/servers/Aasee1/open-webSearch"
     },
     {
@@ -823,7 +823,7 @@
         "entertainment-and-media"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/076cbec9-9156-4108-936d-99da7362f10a.png",
-      "views": 28861,
+      "views": 28950,
       "url": "https://modelscope.cn/mcp/servers/Alobak/automation-xhs"
     },
     {
@@ -838,7 +838,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_10e23f96-0608-412b-9bda-40b1b740cc1a.png",
-      "views": 28618,
+      "views": 28677,
       "url": "https://modelscope.cn/mcp/servers/@mastergo-design/mastergo-magic-mcp"
     },
     {
@@ -853,7 +853,7 @@
         "Knowledge&Memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/6a92b62f-fb85-4410-abb1-25b15dafa354.png",
-      "views": 28021,
+      "views": 28061,
       "url": "https://modelscope.cn/mcp/servers/@mem0ai/OpenMemory"
     },
     {
@@ -870,7 +870,7 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 27071,
+      "views": 27111,
       "url": "https://modelscope.cn/mcp/servers/@zcaceres/markdownify-mcp"
     },
     {
@@ -886,7 +886,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/wopal-cn.png",
-      "views": 26553,
+      "views": 26619,
       "url": "https://modelscope.cn/mcp/servers/@wopal-cn/mcp-hotnews-server"
     },
     {
@@ -901,7 +901,7 @@
         "browser-automation"
       ],
       "logo": "",
-      "views": 26504,
+      "views": 26514,
       "url": "https://modelscope.cn/mcp/servers/Halfmm/sequentialthinking"
     },
     {
@@ -916,24 +916,8 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn//mcp-covers/avatar/TencentEdgeOne.jpeg",
-      "views": 26098,
+      "views": 26239,
       "url": "https://modelscope.cn/mcp/servers/@TencentEdgeOne/edgeone-pages-mcp"
-    },
-    {
-      "id": "@zhiwei5576/excel-mcp-server",
-      "nameEn": "excel-mcp-server",
-      "nameZh": "Excel-MCP服务",
-      "nameAr": "خادم excel-mcp",
-      "descEn": "Enables seamless reading, writing, and analyzing of Excel files through Model Context Protocol, with features for worksheet management, structure analysis, and automated caching.",
-      "descZh": "通过模型上下文协议（Model Context Protocol）， enables 无缝读取、写入和分析 Excel 文件，具有工作表管理、结构分析和自动缓存等功能。",
-      "descAr": "يتمكن من قراءة وكتابة وتحليل ملفات Excel بسلاسة من خلال بروتوكول سياق النموذج، مع ميزات لإدارة أوراق العمل وتح الهيكل وتخزين مؤقت تلقائي.",
-      "categories": [
-        "file-systems",
-        "developer-tools"
-      ],
-      "logo": "",
-      "views": 25941,
-      "url": "https://modelscope.cn/mcp/servers/@zhiwei5576/excel-mcp-server"
     },
     {
       "id": "yorklu/AI_Go_Hotel_MCP",
@@ -949,8 +933,24 @@
         "location-services"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/0c192ba1-cbec-4d97-828d-54c501dc594f.png",
-      "views": 25867,
+      "views": 26053,
       "url": "https://modelscope.cn/mcp/servers/yorklu/AI_Go_Hotel_MCP"
+    },
+    {
+      "id": "@zhiwei5576/excel-mcp-server",
+      "nameEn": "excel-mcp-server",
+      "nameZh": "Excel-MCP服务",
+      "nameAr": "خادم excel-mcp",
+      "descEn": "Enables seamless reading, writing, and analyzing of Excel files through Model Context Protocol, with features for worksheet management, structure analysis, and automated caching.",
+      "descZh": "通过模型上下文协议（Model Context Protocol）， enables 无缝读取、写入和分析 Excel 文件，具有工作表管理、结构分析和自动缓存等功能。",
+      "descAr": "يتمكن من قراءة وكتابة وتحليل ملفات Excel بسلاسة من خلال بروتوكول سياق النموذج، مع ميزات لإدارة أوراق العمل وتح الهيكل وتخزين مؤقت تلقائي.",
+      "categories": [
+        "file-systems",
+        "developer-tools"
+      ],
+      "logo": "",
+      "views": 25980,
+      "url": "https://modelscope.cn/mcp/servers/@zhiwei5576/excel-mcp-server"
     },
     {
       "id": "postback/china-stock-mcp",
@@ -964,7 +964,7 @@
         "finance"
       ],
       "logo": "",
-      "views": 25432,
+      "views": 25580,
       "url": "https://modelscope.cn/mcp/servers/postback/china-stock-mcp"
     },
     {
@@ -979,7 +979,7 @@
         "Search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/3981b5de-be7a-4134-9ced-488018601ebc.png",
-      "views": 24565,
+      "views": 24616,
       "url": "https://modelscope.cn/mcp/servers/@PsychArch/Jina-AI-MCP-Tools"
     },
     {
@@ -994,7 +994,7 @@
         "file-systems"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/837d7fcd-b531-43f4-969f-43dc1af4583a.png",
-      "views": 23280,
+      "views": 23319,
       "url": "https://modelscope.cn/mcp/servers/rockcj/Docx_MCP"
     },
     {
@@ -1009,7 +1009,7 @@
         "AIGC"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/0242c547-e0a6-4fd7-a636-59aea5ce6cb1.png",
-      "views": 22535,
+      "views": 22576,
       "url": "https://modelscope.cn/mcp/servers/@deckflow/gezhe-mcp-server"
     },
     {
@@ -1024,7 +1024,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_2e30f8dc-57ac-47c3-a1d4-ae99e41bbaed.png",
-      "views": 22197,
+      "views": 22231,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/redis"
     },
     {
@@ -1040,7 +1040,7 @@
         "art-and-culture"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/16b32714-6fb0-4eef-b574-aa57a47878fb.png",
-      "views": 21760,
+      "views": 21794,
       "url": "https://modelscope.cn/mcp/servers/@allvoicelab/AllVoiceLab"
     },
     {
@@ -1055,7 +1055,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/48d5a74f-4ce0-47ed-98d9-2311ca56e4a4.jpeg",
-      "views": 21651,
+      "views": 21780,
       "url": "https://modelscope.cn/mcp/servers/@supabase-community/supabase-mcp"
     },
     {
@@ -1070,7 +1070,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/exa-labs.png",
-      "views": 21416,
+      "views": 21502,
       "url": "https://modelscope.cn/mcp/servers/@exa-labs/exa-mcp-server"
     },
     {
@@ -1085,7 +1085,7 @@
         "finance"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/c9e49ac6-649e-4626-8aa7-3d95a8e68c43.png",
-      "views": 21025,
+      "views": 21152,
       "url": "https://modelscope.cn/mcp/servers/Alipay/alipay-subscription"
     },
     {
@@ -1101,7 +1101,7 @@
         "search"
       ],
       "logo": "",
-      "views": 20569,
+      "views": 20588,
       "url": "https://modelscope.cn/mcp/servers/@giptilabs/mcp-stock-analysis"
     },
     {
@@ -1116,7 +1116,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/modelcontextprotocol.png",
-      "views": 19836,
+      "views": 19856,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/knowledge-graph-memory-server"
     },
     {
@@ -1131,7 +1131,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_0d3bee45-492b-499d-9f44-b5b32a0e5ce8.png",
-      "views": 19329,
+      "views": 19360,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/brave-search"
     },
     {
@@ -1147,8 +1147,23 @@
         "databases"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/elastic.png",
-      "views": 18858,
+      "views": 18913,
       "url": "https://modelscope.cn/mcp/servers/@elastic/mcp-server-elasticsearch"
+    },
+    {
+      "id": "heyboy/jianying-mcp",
+      "nameEn": "jianying-mcp",
+      "nameZh": "剪映mcp",
+      "nameAr": "جيانينغ-mcp",
+      "descEn": "",
+      "descZh": "",
+      "descAr": "",
+      "categories": [
+        "entertainment-and-media"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-server-cover/5d6fd17d-e8ac-4855-be8b-85b0bc65bcc6.png",
+      "views": 18413,
+      "url": "https://modelscope.cn/mcp/servers/heyboy/jianying-mcp"
     },
     {
       "id": "@NeekChaw/okppt",
@@ -1163,7 +1178,7 @@
         "research-and-data"
       ],
       "logo": "",
-      "views": 18286,
+      "views": 18318,
       "url": "https://modelscope.cn/mcp/servers/@NeekChaw/okppt"
     },
     {
@@ -1180,7 +1195,7 @@
         "search"
       ],
       "logo": "",
-      "views": 18164,
+      "views": 18204,
       "url": "https://modelscope.cn/mcp/servers/@wukan1986/query_table"
     },
     {
@@ -1197,23 +1212,8 @@
         "research-and-data"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/54e9dd07-21c0-43fd-8a99-a2a8d0344181.png",
-      "views": 17749,
+      "views": 18000,
       "url": "https://modelscope.cn/mcp/servers/modelscope/modelscope-mcp-server"
-    },
-    {
-      "id": "heyboy/jianying-mcp",
-      "nameEn": "jianying-mcp",
-      "nameZh": "剪映mcp",
-      "nameAr": "جيانينغ-mcp",
-      "descEn": "",
-      "descZh": "",
-      "descAr": "",
-      "categories": [
-        "entertainment-and-media"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-server-cover/5d6fd17d-e8ac-4855-be8b-85b0bc65bcc6.png",
-      "views": 17601,
-      "url": "https://modelscope.cn/mcp/servers/heyboy/jianying-mcp"
     },
     {
       "id": "mcpdev/gaokao-expert-mcp",
@@ -1229,7 +1229,7 @@
         "research-and-data"
       ],
       "logo": "",
-      "views": 17425,
+      "views": 17455,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/gaokao-expert-mcp"
     },
     {
@@ -1244,8 +1244,23 @@
         "browser-automation"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_aefa5ea6-7938-479f-bffb-0ad5609607f4.png",
-      "views": 17117,
+      "views": 17159,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/puppeteer"
+    },
+    {
+      "id": "DannyWong/real-time-stock-mcp",
+      "nameEn": "real-time-stock-mcp",
+      "nameZh": "实时股票分析 MCP 服务",
+      "nameAr": "real-time-stock-mcp",
+      "descEn": "",
+      "descZh": "",
+      "descAr": "",
+      "categories": [
+        "finance"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-server-cover/4c20d589-efae-4860-869f-c7ccb23bd6a7.png",
+      "views": 16994,
+      "url": "https://modelscope.cn/mcp/servers/DannyWong/real-time-stock-mcp"
     },
     {
       "id": "@modelcontextprotocol/everything",
@@ -1259,7 +1274,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_b7b44d22-e3c5-42af-b350-a4af1debc333.png",
-      "views": 16800,
+      "views": 16825,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/everything"
     },
     {
@@ -1276,7 +1291,7 @@
         "research-and-data"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/714a51dd-c5a3-4f1c-8292-53e77edae222.png",
-      "views": 16745,
+      "views": 16800,
       "url": "https://modelscope.cn/mcp/servers/tianyuio/worldbank-mcp"
     },
     {
@@ -1293,23 +1308,8 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/57a64291-0ee1-42c6-8367-c26b58c7c3fb",
-      "views": 16694,
+      "views": 16794,
       "url": "https://modelscope.cn/mcp/servers/Arsene/jimenggen-mcp"
-    },
-    {
-      "id": "DannyWong/real-time-stock-mcp",
-      "nameEn": "real-time-stock-mcp",
-      "nameZh": "实时股票分析 MCP 服务",
-      "nameAr": "real-time-stock-mcp",
-      "descEn": "",
-      "descZh": "",
-      "descAr": "",
-      "categories": [
-        "finance"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-server-cover/4c20d589-efae-4860-869f-c7ccb23bd6a7.png",
-      "views": 16693,
-      "url": "https://modelscope.cn/mcp/servers/DannyWong/real-time-stock-mcp"
     },
     {
       "id": "haymai/fxbaogao",
@@ -1325,7 +1325,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/56c6bbdd-6615-4389-b1db-4aacaeca78b4.jpg",
-      "views": 16643,
+      "views": 16750,
       "url": "https://modelscope.cn/mcp/servers/haymai/fxbaogao"
     },
     {
@@ -1341,23 +1341,8 @@
         "search"
       ],
       "logo": "",
-      "views": 16095,
+      "views": 16119,
       "url": "https://modelscope.cn/mcp/servers/@mamertofabian/mcp-everything-search"
-    },
-    {
-      "id": "@browserbase/mcp-server-browserbase",
-      "nameEn": "mcp-server-browserbase",
-      "nameZh": "BrowserBase云浏览器自动化",
-      "nameAr": "mcp-server-browserbase",
-      "descEn": "This server provides cloud browser automation capabilities using Browserbase, Puppeteer, and Stagehand. This server enables LLMs to interact with web pages, take screenshots, and execute JavaScript in a cloud browser environment.",
-      "descZh": "该服务器使用 Browserbase、Puppeteer 和 Stagehand 提供云浏览器自动化功能。此服务器使大型语言模型（LLMs）能够与网页交互、截屏以及在云浏览器环境中执行 JavaScript。",
-      "descAr": "يوفر هذا الخادم إمكانيات أتمتة المتصفح السحابي باستخدام Browserbase و Puppeteer و Stagehand. يسمح هذا الخادم للنماذج اللغوية الكبيرة (LLMs) بالتفاعل مع صفحات الويب، والتقاط لقطات شاشة، وتنفيذ JavaScript في بيئة متصفح سحابية.",
-      "categories": [
-        "browser-automation"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-covers/avatar/browserbase.png",
-      "views": 15891,
-      "url": "https://modelscope.cn/mcp/servers/@browserbase/mcp-server-browserbase"
     },
     {
       "id": "@UnionPay/unionpay-mcp-server",
@@ -1371,8 +1356,23 @@
         "finance"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/6a3eac2d-f5db-4bbb-919c-f33a84d3b204.png",
-      "views": 15880,
+      "views": 15944,
       "url": "https://modelscope.cn/mcp/servers/@UnionPay/unionpay-mcp-server"
+    },
+    {
+      "id": "@browserbase/mcp-server-browserbase",
+      "nameEn": "mcp-server-browserbase",
+      "nameZh": "BrowserBase云浏览器自动化",
+      "nameAr": "mcp-server-browserbase",
+      "descEn": "This server provides cloud browser automation capabilities using Browserbase, Puppeteer, and Stagehand. This server enables LLMs to interact with web pages, take screenshots, and execute JavaScript in a cloud browser environment.",
+      "descZh": "该服务器使用 Browserbase、Puppeteer 和 Stagehand 提供云浏览器自动化功能。此服务器使大型语言模型（LLMs）能够与网页交互、截屏以及在云浏览器环境中执行 JavaScript。",
+      "descAr": "يوفر هذا الخادم إمكانيات أتمتة المتصفح السحابي باستخدام Browserbase و Puppeteer و Stagehand. يسمح هذا الخادم للنماذج اللغوية الكبيرة (LLMs) بالتفاعل مع صفحات الويب، والتقاط لقطات شاشة، وتنفيذ JavaScript في بيئة متصفح سحابية.",
+      "categories": [
+        "browser-automation"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-covers/avatar/browserbase.png",
+      "views": 15911,
+      "url": "https://modelscope.cn/mcp/servers/@browserbase/mcp-server-browserbase"
     },
     {
       "id": "@modelcontextprotocol/git",
@@ -1386,7 +1386,7 @@
         "version-control"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_78961bb5-6d67-4c9d-91bf-4735f0f5ae37.png",
-      "views": 15533,
+      "views": 15584,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/git"
     },
     {
@@ -1404,7 +1404,7 @@
         "AIGC"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/22aca491-c43b-4fc4-a7b7-7e54afff4d99.png",
-      "views": 15368,
+      "views": 15437,
       "url": "https://modelscope.cn/mcp/servers/@DataV-Atlas/atlas-tools-mcp-server"
     },
     {
@@ -1420,7 +1420,7 @@
         "image-and-video-processing"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/21st-dev.png",
-      "views": 15291,
+      "views": 15340,
       "url": "https://modelscope.cn/mcp/servers/@21st-dev/magic-mcp"
     },
     {
@@ -1447,7 +1447,7 @@
         "calendar-management"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/2215808c-f281-47c2-9db9-cb3ba0496c03.png",
-      "views": 14783,
+      "views": 14876,
       "url": "https://modelscope.cn/mcp/servers/kuaidi100/kuaidi100-mcp"
     },
     {
@@ -1462,7 +1462,7 @@
         "version-control"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_ef6e0ecc-062f-49fe-8ec0-dae015dcbec1.png",
-      "views": 13942,
+      "views": 13985,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/gitlab"
     },
     {
@@ -1479,7 +1479,7 @@
         "entertainment-and-media"
       ],
       "logo": "",
-      "views": 13687,
+      "views": 13711,
       "url": "https://modelscope.cn/mcp/servers/@manimohans/verge-news-mcp"
     },
     {
@@ -1495,7 +1495,7 @@
         "travel-and-transportation"
       ],
       "logo": "",
-      "views": 13079,
+      "views": 13106,
       "url": "https://modelscope.cn/mcp/servers/@shanggqm/hefeng-mcp-weather"
     },
     {
@@ -1512,7 +1512,7 @@
         "entertainment-and-media"
       ],
       "logo": "",
-      "views": 12818,
+      "views": 12885,
       "url": "https://modelscope.cn/mcp/servers/@chenningling/Redbook-Search-Comment-MCP2.0"
     },
     {
@@ -1529,7 +1529,7 @@
         "other"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_493192d0-fbad-49ca-bd67-11a78cb5270b.png",
-      "views": 12306,
+      "views": 12334,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/sqlite"
     },
     {
@@ -1545,7 +1545,7 @@
         "finance"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/685e8f5f-6509-44e7-a600-d6d3724fb669.jpg",
-      "views": 12181,
+      "views": 12198,
       "url": "https://modelscope.cn/mcp/servers/virgo777/Stock-Quant-Calculator-MCP"
     },
     {
@@ -1560,7 +1560,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_2ee48488-82a8-445c-80be-b5fb5223c6ed.png",
-      "views": 11497,
+      "views": 11542,
       "url": "https://modelscope.cn/mcp/servers/@chatmcp/mcp-server-flomo"
     },
     {
@@ -1576,7 +1576,7 @@
         "art-and-culture"
       ],
       "logo": "",
-      "views": 11039,
+      "views": 11069,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/search_movie"
     },
     {
@@ -1591,24 +1591,8 @@
         "entertainment-and-media"
       ],
       "logo": "",
-      "views": 10978,
+      "views": 11005,
       "url": "https://modelscope.cn/mcp/servers/FKWD123/RedBook_auxiliary_fuction"
-    },
-    {
-      "id": "@CodeByWaqas/weather-mcp-server",
-      "nameEn": "weather-mcp-server",
-      "nameZh": "实时天气MCP服务器",
-      "nameAr": "weather-mcp-server",
-      "descEn": "An MCP server that provides real-time weather information including temperature, humidity, wind speed, and sunrise/sunset times through the OpenWeatherMap API.",
-      "descZh": "一个通过OpenWeatherMap API提供实时天气信息（包括温度、湿度、风速和日出/日落时间）的MCP服务器。",
-      "descAr": "خادم MCP يوفر معلومات الطقس في الوقت الفعلي بما في ذلك درجة الحرارة والرطوبة وسرعة الرياح وأوقات شروق/غروب الشمس من خلال واجهة برمجة تطبيقات OpenWeatherMap.",
-      "categories": [
-        "search",
-        "other"
-      ],
-      "logo": "",
-      "views": 10440,
-      "url": "https://modelscope.cn/mcp/servers/@CodeByWaqas/weather-mcp-server"
     },
     {
       "id": "virgo777/Stock-Quant-Agent",
@@ -1628,8 +1612,24 @@
         "file-systems"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/012cf0df-0f98-4ec7-9324-185023880d0f.jpg",
-      "views": 10434,
+      "views": 10459,
       "url": "https://modelscope.cn/mcp/servers/virgo777/Stock-Quant-Agent"
+    },
+    {
+      "id": "@CodeByWaqas/weather-mcp-server",
+      "nameEn": "weather-mcp-server",
+      "nameZh": "实时天气MCP服务器",
+      "nameAr": "weather-mcp-server",
+      "descEn": "An MCP server that provides real-time weather information including temperature, humidity, wind speed, and sunrise/sunset times through the OpenWeatherMap API.",
+      "descZh": "一个通过OpenWeatherMap API提供实时天气信息（包括温度、湿度、风速和日出/日落时间）的MCP服务器。",
+      "descAr": "خادم MCP يوفر معلومات الطقس في الوقت الفعلي بما في ذلك درجة الحرارة والرطوبة وسرعة الرياح وأوقات شروق/غروب الشمس من خلال واجهة برمجة تطبيقات OpenWeatherMap.",
+      "categories": [
+        "search",
+        "other"
+      ],
+      "logo": "",
+      "views": 10459,
+      "url": "https://modelscope.cn/mcp/servers/@CodeByWaqas/weather-mcp-server"
     },
     {
       "id": "@loonghao/wecom-bot-mcp-server",
@@ -1643,7 +1643,7 @@
         "communication"
       ],
       "logo": "",
-      "views": 10118,
+      "views": 10144,
       "url": "https://modelscope.cn/mcp/servers/@loonghao/wecom-bot-mcp-server"
     },
     {
@@ -1659,7 +1659,7 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 10100,
+      "views": 10120,
       "url": "https://modelscope.cn/mcp/servers/@Yevanchen/difyapp_as_mcp_server"
     },
     {
@@ -1674,7 +1674,7 @@
         "location-services"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_b5db6529-3335-452a-a494-346dc28fee56.png",
-      "views": 9929,
+      "views": 9960,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/google-maps"
     },
     {
@@ -1689,7 +1689,7 @@
         "communication"
       ],
       "logo": "",
-      "views": 9852,
+      "views": 9904,
       "url": "https://modelscope.cn/mcp/servers/codeyijun/excel-mcp-server"
     },
     {
@@ -1704,7 +1704,7 @@
         "location-services"
       ],
       "logo": "https://resouces.modelscope.cn/mcp-server-cover/186b2e12-5ab6-4a31-9afe-3a5df4a9d6f8",
-      "views": 9665,
+      "views": 9767,
       "url": "https://modelscope.cn/mcp/servers/linkun56/GaodeMapMCPServer"
     },
     {
@@ -1719,7 +1719,7 @@
         "search"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_90ca73da-c981-4ecc-9631-2c094a42bfef.png",
-      "views": 9455,
+      "views": 9487,
       "url": "https://modelscope.cn/mcp/servers/@ppl-ai/modelcontextprotocol"
     },
     {
@@ -1734,7 +1734,7 @@
         "location-services"
       ],
       "logo": "",
-      "views": 9190,
+      "views": 9205,
       "url": "https://modelscope.cn/mcp/servers/@ipfred/aiwen-mcp-server-geoip"
     },
     {
@@ -1749,7 +1749,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/eb29e78d-ca27-4768-a0bc-dd3084a3e029.png",
-      "views": 8644,
+      "views": 8671,
       "url": "https://modelscope.cn/mcp/servers/@mobvoi/mobvoi-mcp"
     },
     {
@@ -1764,7 +1764,7 @@
         "other"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/chatmcp.png",
-      "views": 8356,
+      "views": 8365,
       "url": "https://modelscope.cn/mcp/servers/@chatmcp/mcp-server-chatsum"
     },
     {
@@ -1780,7 +1780,7 @@
         "other"
       ],
       "logo": "",
-      "views": 7988,
+      "views": 8003,
       "url": "https://modelscope.cn/mcp/servers/@vivekVells/mcp-pandoc"
     },
     {
@@ -1797,7 +1797,7 @@
         "location-services"
       ],
       "logo": "https://i01.lw.aliimg.com/media/lALPM3Zr6yRbPzPNAljNAlg_600_600.png",
-      "views": 7923,
+      "views": 7975,
       "url": "https://modelscope.cn/mcp/servers/dingtalk/Weather-query"
     },
     {
@@ -1814,7 +1814,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/9529142f-0420-4e53-9bff-2a5bed5a337e.png",
-      "views": 7756,
+      "views": 7837,
       "url": "https://modelscope.cn/mcp/servers/laiyelijingao/Agentic_Document_Processing_MCP"
     },
     {
@@ -1830,7 +1830,7 @@
         "art-and-culture"
       ],
       "logo": "",
-      "views": 7218,
+      "views": 7245,
       "url": "https://modelscope.cn/mcp/servers/@FelixFoster/enhance-prompt-server"
     },
     {
@@ -1845,7 +1845,7 @@
         "art-and-culture"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/8c21b5c7-8d3a-427c-a0a3-39b59868a17a.png",
-      "views": 7200,
+      "views": 7241,
       "url": "https://modelscope.cn/mcp/servers/deeppathai/mcp-chinese-fortune"
     },
     {
@@ -1861,7 +1861,7 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 7112,
+      "views": 7130,
       "url": "https://modelscope.cn/mcp/servers/@suekou/mcp-notion-server"
     },
     {
@@ -1877,7 +1877,7 @@
         "art-and-culture"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_7be5ca79-43a0-49e3-a4da-9d0abb6de4df.jpg",
-      "views": 5788,
+      "views": 5803,
       "url": "https://modelscope.cn/mcp/servers/@Kuaizi/Kuaizi-MCP"
     },
     {
@@ -1893,7 +1893,7 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/thirdstrandstudio.png",
-      "views": 5786,
+      "views": 5796,
       "url": "https://modelscope.cn/mcp/servers/@thirdstrandstudio/mcp-figma"
     },
     {
@@ -1908,7 +1908,7 @@
         "communication"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_481f03bd-3b9f-4da7-b7a1-eb89a5c76d5e.png",
-      "views": 5696,
+      "views": 5706,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/slack"
     },
     {
@@ -1925,7 +1925,7 @@
         "research-and-data"
       ],
       "logo": "",
-      "views": 5144,
+      "views": 5167,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/bilibili_api"
     },
     {
@@ -1941,7 +1941,7 @@
         "location-services"
       ],
       "logo": "",
-      "views": 5083,
+      "views": 5094,
       "url": "https://modelscope.cn/mcp/servers/@yting27/weather-my-mcp"
     },
     {
@@ -1957,7 +1957,7 @@
         "calendar-management"
       ],
       "logo": "",
-      "views": 4634,
+      "views": 4702,
       "url": "https://modelscope.cn/mcp/servers/@abhiz123/todoist-mcp-server"
     },
     {
@@ -1974,7 +1974,7 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/7e143629-f250-4fea-ab97-08d50c934a12.png",
-      "views": 4554,
+      "views": 4693,
       "url": "https://modelscope.cn/mcp/servers/ths/thsfazhi-law"
     },
     {
@@ -1990,7 +1990,7 @@
         "cloud-platforms"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/cloudflare.png",
-      "views": 4277,
+      "views": 4296,
       "url": "https://modelscope.cn/mcp/servers/@cloudflare/workers-mcp"
     },
     {
@@ -2005,7 +2005,7 @@
         "databases"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/neondatabase-labs.png",
-      "views": 4031,
+      "views": 4047,
       "url": "https://modelscope.cn/mcp/servers/@neondatabase-labs/mcp-server-neon"
     },
     {
@@ -2022,24 +2022,8 @@
         "calendar-management"
       ],
       "logo": "",
-      "views": 3882,
+      "views": 3887,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/airbnb_search"
-    },
-    {
-      "id": "@ahujasid/ableton-mcp",
-      "nameEn": "ableton-mcp",
-      "nameZh": "Ableton",
-      "nameAr": "ableton-mcp",
-      "descEn": "Connects Ableton Live to Claude AI through the Model Context Protocol, enabling AI-assisted music production by allowing Claude to directly interact with and control Ableton Live sessions.",
-      "descZh": "通过模型上下文协议将Ableton Live与Claude AI连接起来，通过允许Claude直接与Ableton Live会话交互和控制，实现人工智能辅助的音乐制作。",
-      "descAr": "يربط Ableton Live بـ Claude AI من خلال Model Context Protocol، مما يتيح إنتاج موسيقى مدعوم بالذكاء الاصطناعي من خلال السماح لـ Claude بالتفاعل المباشر والتحكم في جلسات Ableton Live.",
-      "categories": [
-        "entertainment-and-media",
-        "os-automation"
-      ],
-      "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_4f162c8b-eb82-4634-9d86-61981b735e3c.jpg",
-      "views": 3699,
-      "url": "https://modelscope.cn/mcp/servers/@ahujasid/ableton-mcp"
     },
     {
       "id": "ths/ths-kuaicha-search",
@@ -2055,8 +2039,24 @@
         "knowledge-and-memory"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/2729d0df-4d22-41ea-9b38-9dd4cd0ec8b0.png",
-      "views": 3678,
+      "views": 3806,
       "url": "https://modelscope.cn/mcp/servers/ths/ths-kuaicha-search"
+    },
+    {
+      "id": "@ahujasid/ableton-mcp",
+      "nameEn": "ableton-mcp",
+      "nameZh": "Ableton",
+      "nameAr": "ableton-mcp",
+      "descEn": "Connects Ableton Live to Claude AI through the Model Context Protocol, enabling AI-assisted music production by allowing Claude to directly interact with and control Ableton Live sessions.",
+      "descZh": "通过模型上下文协议将Ableton Live与Claude AI连接起来，通过允许Claude直接与Ableton Live会话交互和控制，实现人工智能辅助的音乐制作。",
+      "descAr": "يربط Ableton Live بـ Claude AI من خلال Model Context Protocol، مما يتيح إنتاج موسيقى مدعوم بالذكاء الاصطناعي من خلال السماح لـ Claude بالتفاعل المباشر والتحكم في جلسات Ableton Live.",
+      "categories": [
+        "entertainment-and-media",
+        "os-automation"
+      ],
+      "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_4f162c8b-eb82-4634-9d86-61981b735e3c.jpg",
+      "views": 3724,
+      "url": "https://modelscope.cn/mcp/servers/@ahujasid/ableton-mcp"
     },
     {
       "id": "@wllcnm/dingding_mcp_v2",
@@ -2071,7 +2071,7 @@
         "calendar-management"
       ],
       "logo": "",
-      "views": 3665,
+      "views": 3676,
       "url": "https://modelscope.cn/mcp/servers/@wllcnm/dingding_mcp_v2"
     },
     {
@@ -2086,7 +2086,7 @@
         "developer-tools"
       ],
       "logo": "",
-      "views": 3603,
+      "views": 3615,
       "url": "https://modelscope.cn/mcp/servers/@microsoft/MarkItDown"
     },
     {
@@ -2103,8 +2103,24 @@
         "calendar-management"
       ],
       "logo": "",
-      "views": 3576,
+      "views": 3586,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/AI-persona"
+    },
+    {
+      "id": "bailian/BailianAutoMcp",
+      "nameEn": "BailianAutoMcp",
+      "nameZh": "百炼AutoMCP",
+      "nameAr": "BailianAutoMcp",
+      "descEn": "",
+      "descZh": "",
+      "descAr": "",
+      "categories": [
+        "search",
+        "developer-tools"
+      ],
+      "logo": "https://resources.modelscope.cn/mcp-server-cover/a6a6b111-2656-4889-a8ff-ddfcb8b70397.png",
+      "views": 3350,
+      "url": "https://modelscope.cn/mcp/servers/bailian/BailianAutoMcp"
     },
     {
       "id": "harykali/7daysfoodHelperV3.0",
@@ -2120,7 +2136,7 @@
         "knowledge-and-memory"
       ],
       "logo": "",
-      "views": 3223,
+      "views": 3227,
       "url": "https://modelscope.cn/mcp/servers/harykali/7daysfoodHelperV3.0"
     },
     {
@@ -2135,24 +2151,8 @@
         "research-and-data"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_bbbedf4b-06fa-4b63-a558-c00938e8ee65.png",
-      "views": 3007,
+      "views": 3026,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/gdrive"
-    },
-    {
-      "id": "bailian/BailianAutoMcp",
-      "nameEn": "BailianAutoMcp",
-      "nameZh": "百炼AutoMCP",
-      "nameAr": "BailianAutoMcp",
-      "descEn": "",
-      "descZh": "",
-      "descAr": "",
-      "categories": [
-        "search",
-        "developer-tools"
-      ],
-      "logo": "https://resources.modelscope.cn/mcp-server-cover/a6a6b111-2656-4889-a8ff-ddfcb8b70397.png",
-      "views": 2892,
-      "url": "https://modelscope.cn/mcp/servers/bailian/BailianAutoMcp"
     },
     {
       "id": "mcpdev/time_zone",
@@ -2167,7 +2167,7 @@
         "calendar-management"
       ],
       "logo": "",
-      "views": 2818,
+      "views": 2821,
       "url": "https://modelscope.cn/mcp/servers/mcpdev/time_zone"
     },
     {
@@ -2182,7 +2182,7 @@
         "file-systems"
       ],
       "logo": "",
-      "views": 2727,
+      "views": 2751,
       "url": "https://modelscope.cn/mcp/servers/@wonderwhy-er/desktop-commander"
     },
     {
@@ -2199,7 +2199,7 @@
         "calendar-management"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/40293932-91b8-46de-a9e8-949e62244619",
-      "views": 2517,
+      "views": 2529,
       "url": "https://modelscope.cn/mcp/servers/aalone/mcp-notify"
     },
     {
@@ -2216,7 +2216,7 @@
         "other"
       ],
       "logo": "",
-      "views": 2418,
+      "views": 2427,
       "url": "https://modelscope.cn/mcp/servers/@Ejb503/systemprompt-mcp-google"
     },
     {
@@ -2231,7 +2231,7 @@
         "monitoring"
       ],
       "logo": "https://resources.modelscope.cn/studio-cover-pre/studio-cover_c1f05f51-704c-45c2-8091-444c8149c912.png",
-      "views": 2369,
+      "views": 2375,
       "url": "https://modelscope.cn/mcp/servers/@modelcontextprotocol/sentry"
     },
     {
@@ -2246,7 +2246,7 @@
         "databases"
       ],
       "logo": "https://resources.modelscope.cn/mcp-covers/avatar/mongodb-developer.png",
-      "views": 1848,
+      "views": 1871,
       "url": "https://modelscope.cn/mcp/servers/@mongodb-developer/mongodb-mcp-server"
     },
     {
@@ -2261,7 +2261,7 @@
         "customer-and-marketing"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/3a4e963c-bde3-454d-b866-4d49e86f2216.png",
-      "views": 1282,
+      "views": 1298,
       "url": "https://modelscope.cn/mcp/servers/deeppathai/mcp-marketing-site"
     },
     {
@@ -2277,7 +2277,7 @@
         "other"
       ],
       "logo": "",
-      "views": 1044,
+      "views": 1049,
       "url": "https://modelscope.cn/mcp/servers/@evalstate/mcp-miro"
     },
     {
@@ -2293,7 +2293,7 @@
         "customer-and-marketing"
       ],
       "logo": "https://i01.lw.aliimg.com/media/lALPD1oVOqutM8vNAljNAlg_600_600.png",
-      "views": 1013,
+      "views": 1021,
       "url": "https://modelscope.cn/mcp/servers/dingtalk/Parcel-tracking"
     },
     {
@@ -2309,7 +2309,7 @@
         "customer-and-marketing"
       ],
       "logo": "https://img.alicdn.com/imgextra/i4/O1CN01hal37H1lMHoLIrwcp_!!6000000004804-2-tps-480-480.png",
-      "views": 775,
+      "views": 786,
       "url": "https://modelscope.cn/mcp/servers/dingtalk/DingTalk-OA-Approval"
     },
     {
@@ -2322,7 +2322,7 @@
       "descAr": "خادم Azure MCP",
       "categories": [],
       "logo": "https://resouces.modelscope.cn/mcp-covers/avatar/Azure.png",
-      "views": 659,
+      "views": 670,
       "url": "https://modelscope.cn/mcp/servers/@Azure/azure-mcp"
     },
     {
@@ -2338,24 +2338,8 @@
         "customer-and-marketing"
       ],
       "logo": "https://img.alicdn.com/imgextra/i2/O1CN01YGwD3b20y2hMZuhT0_!!6000000006917-2-tps-480-480.png",
-      "views": 610,
+      "views": 629,
       "url": "https://modelscope.cn/mcp/servers/dingtalk/Attendance-clock-in"
-    },
-    {
-      "id": "dingtalk/Corporate-job-postings",
-      "nameEn": "Corporate-job-postings",
-      "nameZh": "企业招聘信息",
-      "nameAr": "إعلانات الوظائف الشركات",
-      "descEn": "One-click to query the details of enterprise recruitment, and keep track of job positions and candidate dynamics as if observing a chess game in your hand.",
-      "descZh": "一键查询企业招聘详情，掌握职位与候选人动态如掌中观棋。",
-      "descAr": "بنقرة واحدة للاستعلام عن تفاصيل توظيف الشركات، وتتبع مواعيد الوظائف وديناميكيات المرشحين كما لو كنت تراقب لعبة الشطرنج في يدك.",
-      "categories": [
-        "communication",
-        "customer-and-marketing"
-      ],
-      "logo": "https://i01.lw.aliimg.com/media/lALPM2xCw1MKJh_NAljNAlg_600_600.png",
-      "views": 420,
-      "url": "https://modelscope.cn/mcp/servers/dingtalk/Corporate-job-postings"
     },
     {
       "id": "cjilyy/LivePage",
@@ -2371,8 +2355,24 @@
         "developer-tools"
       ],
       "logo": "https://resources.modelscope.cn/mcp-server-cover/1d1d6ae3-6750-48a8-a687-6067946665ef.png",
-      "views": 386,
+      "views": 444,
       "url": "https://modelscope.cn/mcp/servers/cjilyy/LivePage"
+    },
+    {
+      "id": "dingtalk/Corporate-job-postings",
+      "nameEn": "Corporate-job-postings",
+      "nameZh": "企业招聘信息",
+      "nameAr": "إعلانات الوظائف الشركات",
+      "descEn": "One-click to query the details of enterprise recruitment, and keep track of job positions and candidate dynamics as if observing a chess game in your hand.",
+      "descZh": "一键查询企业招聘详情，掌握职位与候选人动态如掌中观棋。",
+      "descAr": "بنقرة واحدة للاستعلام عن تفاصيل توظيف الشركات، وتتبع مواعيد الوظائف وديناميكيات المرشحين كما لو كنت تراقب لعبة الشطرنج في يدك.",
+      "categories": [
+        "communication",
+        "customer-and-marketing"
+      ],
+      "logo": "https://i01.lw.aliimg.com/media/lALPM2xCw1MKJh_NAljNAlg_600_600.png",
+      "views": 421,
+      "url": "https://modelscope.cn/mcp/servers/dingtalk/Corporate-job-postings"
     }
   ]
 }
