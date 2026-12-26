@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-26-تقييم-النماذج-الأخلاقية",
+      "title": "تقييم النماذج الأخلاقية",
+      "titleEn": "Evaluating Ethical AI Models",
+      "why": "يضمن تقييم النماذج الأخلاقية أن أنظمة الذكاء الاصطناعي تعمل بشكل عادل وشفاف ومسؤول، مما يقلل من التحيزات المحتملة ويحافظ على الثقة في التطبيقات القائمة على الذكاء الاصطناعي.",
+      "whyEn": "Evaluating ethical AI models ensures that AI systems operate fairly, transparently, and responsibly, reducing potential biases and maintaining trust in AI-powered applications.",
+      "difficulty": "intermediate",
+      "track": "security",
+      "steps": [
+        {
+          "title": "تحديد معايير التقييم الأخلاقي",
+          "detail": "حدد المعايير الأساسية للتقييم الأخلاقي مثل الإنصاف والشفافية والمساءلة والخصوصية والسلامة. تأكد من أن هذه المعايير تتوافق مع المبادئ التوجيهية المناسبة لصناعتك واللوائح المحلية."
+        },
+        {
+          "title": "جمع البيانات للتدقيق",
+          "detail": "قم بجمع مجموعة متنوعة من البيانات للتدقيق، وتأكد من تغطيتها لمختلف السيناريوهات والفئات السكانية. قم بتوثيق عملية جمع البيانات وأساليبك لضمان الشفافية."
+        },
+        {
+          "title": "تنفيذ اختبارات التحيز",
+          "detail": "نفذ اختبارات التحيز باستخدام مجموعات بيانات متنوعة لتحديد أي تحيزات محتملة في النموذج. استخدم مقاييس مثل معدلات الدقة عبر المجموعات المختلفة وتحليل الأخطاء حسب الفئات."
+        },
+        {
+          "title": "تقييم الشفافية",
+          "detail": "تقييم مدى قدرة النموذج على شرح قراراته. تأكد من أن النموذج يوفر تفسيرات واضحة وقابلة للفهم لعملياته وقراراته، خاصة في الحالات الحرجة."
+        },
+        {
+          "title": "التدقيق المستمر",
+          "detail": "أنشئ آليات للمراجعة المستمرة لتقييم النموذج في بيئات التشغيل الفعلية. حدد مؤشرات الأداء الرئيسية (KPIs) لتتبع الأداء الأخلاقي مع مرور الوقت."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define ethical evaluation criteria",
+          "detail": "Establish core evaluation criteria such as fairness, transparency, accountability, privacy, and safety. Ensure these criteria align with relevant industry guidelines and local regulations."
+        },
+        {
+          "title": "Collect audit data",
+          "detail": "Gather diverse datasets for auditing, ensuring they cover various scenarios and demographic groups. Document your data collection methods and processes to maintain transparency."
+        },
+        {
+          "title": "Implement bias testing",
+          "detail": "Conduct bias testing using diverse datasets to identify potential biases in the model. Use metrics like accuracy rates across different groups and error analysis by category."
+        },
+        {
+          "title": "Evaluate transparency",
+          "detail": "Assess the model's ability to explain its decisions. Ensure the model provides clear, understandable explanations for its operations and decisions, especially in critical cases."
+        },
+        {
+          "title": "Continuous auditing",
+          "detail": "Establish mechanisms for continuous review to evaluate the model in real-world operational environments. Define key performance indicators (KPIs) to track ethical performance over time."
+        }
+      ],
+      "code": "",
+      "resources": [
+        {
+          "name": "AI Ethics Guidelines",
+          "url": "https://www.oecd.ai/en/ai-principles"
+        },
+        {
+          "name": "Fairness Indicators",
+          "url": "https://www.tensorflow.org/tfx/guide/fairness_indicators"
+        },
+        {
+          "name": "Responsible AI Toolkit",
+          "url": "https://www.microsoft.com/en-us/ai/responsible-ai"
+        }
+      ],
+      "tags": [
+        "أخلاقيات",
+        "تقييم",
+        "شفافية",
+        "تحيز"
+      ],
+      "quickRef": "تقييم النماذج الأخلاقية: تحديد المعايير، جمع البيانات، اختبار التحيز، تقييم الشفافية، التدقيق المستمر",
+      "quickRefEn": "Ethical Model Evaluation: Define criteria, collect data, test bias, evaluate transparency, continuous auditing",
+      "quiz": [
+        {
+          "q": "ما هو أول خطوة في تقييم نموذج الذكاء الاصطناعي من حيث الأخلاق؟",
+          "options": [
+            "جمع البيانات",
+            "تحديد معايير التقييم الأخلاقي",
+            "تنفيذ اختبارات التحيز",
+            "تقييم الشفافية"
+          ],
+          "answer": 1,
+          "explain": "الخطوة الأولى هي تحديد معايير التقييم الأخلاقي مثل الإنصاف والشفافية والمساءلة والخصوصية والسلامة."
+        },
+        {
+          "q": "ما هي الأداة التي يمكن استخدامها لقياس التحيز في نماذج الذكاء الاصطناعي؟",
+          "options": [
+            "مقاييس الدقة عبر المجموعات المختلفة",
+            "سرعة المعالجة",
+            "استهلاك الطاقة",
+            "حجم النموذج"
+          ],
+          "answer": 0,
+          "explain": "مقاييس الدقة عبر المجموعات المختلفة تساعد في تحديد أي تحيزات محتملة في النموذج من خلال مقارنة الأداء عبر فئات مختلفة."
+        },
+        {
+          "q": "لماذا يعتبر التدقيق المستمر مهمًا لتقييم النماذج الأخلاقية؟",
+          "options": [
+            "للحصول على نتائج سريعة",
+            "لتتبع الأداء الأخلاقي مع مرور الوقت في بيئات التشغيل الفعلية",
+            "لخفض تكاليف التطوير",
+            "لزيادة دقة النموذج"
+          ],
+          "answer": 1,
+          "explain": "التدقيق المستمر يسمح بتتبع الأداء الأخلاقي للنموذج في بيئات التشغيل الفعلية مع مرور الوقت، مما يضمن استمرارية الامتثال للمبادئ الأخلاقية."
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
       "id": "k-2026-12-26-ضبط-النماذج-الصغيرة-للوظائف-المحددة",
       "title": "ضبط النماذج الصغيرة للوظائف المحددة",
       "titleEn": "Fine-tuning Small Models for Specific Tasks",

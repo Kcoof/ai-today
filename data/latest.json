@@ -1,27 +1,41 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:56:55.839Z",
+  "generatedAt": "2026-12-26T16:57:30.326Z",
   "news": [
     {
-      "id": "n-2026-12-26-7",
-      "title": "حصري: نموذج DeepSeek يمكن اختراق بعض تطبيقات الويب في أقل من خمس دقائق",
-      "titleEn": "Exclusive: DeepSeek Model Can Break Into Some Web Apps in Under Five Minutes",
-      "summary": "كشفت تقارير أن نموذج DeepSeek الجديد يمكنه اختراق بعض تطبيقات الويب في أقل من خمس دقائق، مما يثير مخاوف أمنية كبيرة حول قدرات النماذج الحديثة.",
-      "summaryEn": "Reports reveal that the new DeepSeek model can break into some web applications in under five minutes, raising significant security concerns about modern model capabilities.",
-      "category": "other",
+      "id": "n-2026-12-26-2",
+      "title": "نموذج DeepSeek الجديد يتغلب على المنافسين ويمكن اختراق الأنظمة بـ 23 سنتاً فقط",
+      "titleEn": "DeepSeek's New Model Beats Rivals, Can Hack Systems for Just 23 Cents",
+      "summary": "كشفت DeepSeek عن نموذجها الجديد المفتوح المصدر الذي يتغلب على منافسيه ويمكنه اختراق الأنظمة الأمنية بتكلفة تصل إلى 23 سنتاً فقط. هذا التطور يثير مخاوف أمنية كبيرة في عالم الذكاء الاصطناعي.",
+      "summaryEn": "DeepSeek unveiled its new open-source model that beats rivals and can hack security systems for as little as 23 cents. This development raises significant security concerns in the AI world.",
+      "category": "models",
       "importance": 5,
       "source": {
         "name": "DeepSeek (news)",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5"
       },
-      "publishedAt": "2026-12-21"
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "n-2026-12-26-12",
+      "title": "كلودفلير تبلغ عن زيادة 3000% في استدعاءات الاستجابة لهجمات السيبران في ديسمبر",
+      "titleEn": "Cloudflare Reports 3,000% Jump in Cyberattack Response Calls in December",
+      "summary": "أبلغت كلودفلير عن زيادة هائلة بلغت 3000% في استدعاءات استجابة الهجمات السيبرانية في ديسمبر، حيث تسمح أدوات القرصنة المدعومة بالذكاء الاصطناعي للمهاجمين بتسريع هجماتهم بشكل كبير.",
+      "summaryEn": "Cloudflare reported a massive 3,000% increase in cyberattack response calls in December, as AI-powered hacking tools allow attackers to significantly accelerate their attacks.",
+      "category": "other",
+      "importance": 5,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      },
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "n-2026-12-26-1",
       "title": "إطلاق OpenAI Voyager: برنامج جديد للوصول إلى نماذج الذكاء الاصطناعي التالية",
-      "titleEn": "Introducing OpenAI Voyager: New Program for Access to Next AI Models",
-      "summary": "أطلقت OpenAI برنامج Voyager الجديد الذي يمنح الشركات والباحثين وصولاً إلى النماذج الرئيسية القادمة في مجال الذكاء الاصطناعي، مع ميزات متقدمة للوصول والاستخدام.",
-      "summaryEn": "OpenAI has launched Voyager, a new program giving companies and researchers access to next major AI models with advanced features for access and utilization.",
+      "titleEn": "OpenAI Voyager Launch: New Program for Access to Next AI Models",
+      "summary": "أطلقت OpenAI برنامج Voyager الجديد الذي يمنح الشركات والباحثين وصولاً إلى النماذج الرئيسية القادمة في الذكاء الاصطناعي. يمثل هذا تطوراً مهماً في كيفية وصول المستخدمين إلى أحدث نماذج الذكاء الاصطناعي.",
+      "summaryEn": "OpenAI has launched the Voyager program, giving companies and researchers access to next major AI models. This represents an important development in how users access the latest AI models.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -31,11 +45,11 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "n-2026-12-26-2",
-      "title": "إطلاق Moonshot لنموذج جديد للذكاء الاصطناعي يركز على السرعة والقدرة على الشراء",
-      "titleEn": "Moonshot Unveils New AI Model Focused on Speed and Affordability",
-      "summary": "كشفت شركة Moonshot AI عن نموذجها الجديد الذي يركز على السرعة والكفاءة التكلفية، مع تقارير عن نموذج Kimi K3.2 المصمم للاستخدام اليومي والعمل بكفاءة.",
-      "summaryEn": "Moonshot AI unveiled its new model focused on speed and cost efficiency, with reports about the Kimi K3.2 model designed for everyday use and efficient operation.",
+      "id": "n-2026-12-26-3",
+      "title": "إطلاق Moonshot لنموذج Kimi K3.2 Flash: сосредоточ على السرعة والقدرة على الشراء",
+      "titleEn": "Moonshot Launches Kimi K3.2 Flash Model: Focus on Speed and Affordability",
+      "summary": "أطلقت شركة Moonshot نموذج Kimi K3.2 Flash الجديد الذي يركز على السرعة والقدرة على الشراء، مما يجعله مثالياً لأحمال العمل عالية الحجم. يمثل هذا نموذجاً أصغر حجماً للاستخدام اليومي.",
+      "summaryEn": "Moonshot launched the new Kimi K3.2 Flash model focusing on speed and affordability, making it ideal for high-volume workloads. This represents a smaller model for everyday use.",
       "category": "models",
       "importance": 4,
       "source": {
@@ -45,25 +59,25 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-26-3",
-      "title": "إطلاق Moonshot لنموذج Kimi K3.2 Flash: أول نموذج صغير للشركة للاستخدام اليومي",
-      "titleEn": "Moonshot Launches Kimi K3.2 Flash: Company's First Small Model for Everyday Use",
-      "summary": "أطلقت Moonshot نموذج Kimi K3.2 Flash، وهو أول نموذج صغير للشركة مصمم للاستخدام اليومي والعمل بكفاءة مع قدرة على التعامل مع سياقات تصل إلى مليون كلمة.",
-      "summaryEn": "Moonshot launched the Kimi K3.2 Flash model, the company's first small model designed for everyday use and efficient operation with a context window of up to 1 million tokens.",
+      "id": "n-2026-12-26-4",
+      "title": "Z.ai تطلق GLM-5.4 بأوزان مفتوحة وحد إيرادات قدره مليار دولار",
+      "titleEn": "Z.ai Launches GLM-5.4 with Open Weights and $1B Revenue Cap",
+      "summary": "أطلقت Z.ai نموذج GLM-5.4 الجديد بأوزان مفتوحة وحد إيرادات قدره مليار دولار. هذا الإجراء يفتح الباب أمام استخدام أوسع للنموذج في التطبيقات التجارية.",
+      "summaryEn": "Z.ai launched the new GLM-5.4 model with open weights and a $1 billion revenue cap. This action opens the door to wider use of the model in commercial applications.",
       "category": "models",
       "importance": 4,
       "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlc2WmdSSzlXY3Z1VFNZMlJSUnJTY1N0RGJBVGN6R2xIaFVYN0dyNkd3U3JhRW9pZ2ZLQkFpeTdHd3h0dmdET0xzNkVXSGEtdDdUU3pNNUVXdW9PcXZjX3VXTjQ0TE1BTE1ZdTBQNW1MeFR5Q1NmWUEwaUoyTWJKSUdkU0p5cW8xbzRkZ1daTWtJLUVGSDNCZ0hXVHdnUWVRRnhlanhXa3FiVlo1LUxNUGphYlFMcEZLQS1j?oc=5"
+        "name": "Z.ai (news)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTHptaENCb3ZudUJXV1BFWm9nbjNFcjV5MFJFZXZ5UmdNaE9hb1B1dzNDZzV6WmtLNFpUcjlCZTlfblRscmY4aE9JSU9CWkQxVnRERXRFZmhsTHB5Q216Q1pn?oc=5"
       },
       "publishedAt": "2026-12-22"
     },
     {
       "id": "n-2026-12-26-5",
-      "title": "توفير الإشراف الأمني في الوقت الفعلي لوكالات الذكاء الاصطناعي",
-      "titleEn": "Bringing Real-Time Security Oversight to AI Agents",
-      "summary": "قدمت Google DeepMind تقارير أولية حول وكيل الإشراف الأمني المدمج الذي يوفر مراقبة أمنية فورية للوكالات الذكية، مما يساعد في حماية الأنظمة من التهديدات.",
-      "summaryEn": "Google DeepMind has provided early assessments of its built-in security oversight agent that provides real-time monitoring for AI agents, helping to protect systems from threats.",
+      "title": "جوجل دموند تقدم إشرافاً أمنياً فورياً لوكالات الذكاء الاصطناعي",
+      "titleEn": "Google DeepMind Introduces Real-time Security Oversight for AI Agents",
+      "summary": "قدمت Google DeepMind تقييماً مبكراً لوكلان الأمن المدمج الذي يوفر إشرافاً أمنياً فورياً لوكالات الذكاء الاصطناعي. هذا التطور يهدف إلى تعزيز أمن الأنظمة القائمة على الذكاء الاصطناعي.",
+      "summaryEn": "Google DeepMind provided an early assessment of its built-in security oversight agent, offering real-time security oversight for AI agents. This development aims to enhance the security of AI-based systems.",
       "category": "tools",
       "importance": 4,
       "source": {
@@ -73,11 +87,25 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-26-8",
-      "title": "ماسك يكشف عن نموذج Grok بـ 3 تريليون معلمة، مع تقارير متضاربة حول المواصفات",
-      "titleEn": "Musk Teases 3T-Parameter Grok, Reports Split on Specs",
-      "summary": "كشف إيلون ماسك عن نموذج Grok الجديد بـ 3 تريليون معلمة، مع تقارير متضاربة حول المواصفات الدقيقة للنموذج وتوقعات بإطلاق نسخة 4.7 قريباً.",
-      "summaryEn": "Elon Musk teased a new 3T-parameter Grok model, with conflicting reports on the exact specifications and expectations for a 4.7 version release soon.",
+      "id": "n-2026-12-26-9",
+      "title": "باحثون يزيلون 97% من الخلايا العصبية من نموذج Qwen مع الحفاظ على جوهر الاستدلال",
+      "titleEn": "Researchers Strip 97% of Neurons from Qwen Model While Preserving Reasoning Core",
+      "summary": "كشفت دراسة جديدة أن الباحثين تمكنوا من إزالة 97% من الخلايا العصبية من نموذج Qwen التابع لعلي بابا مع الحفاظ على جوهر قدراته الاستدلالية. هذا الاكتشاف يفتح آفاقاً جديدة لتصميم النماذج الكفؤة.",
+      "summaryEn": "A new study revealed that researchers successfully stripped 97% of neurons from Alibaba's Qwen model while preserving its core reasoning capabilities. This discovery opens new avenues for designing efficient models.",
+      "category": "research",
+      "importance": 4,
+      "source": {
+        "name": "Qwen (news)",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5"
+      },
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "n-2026-12-26-10",
+      "title": "إيلون ماسك يكشف عن مواصفات Grok 4.7 و4.8",
+      "titleEn": "Elon Musk Reveals Grok 4.7 and 4.8 Specifications",
+      "summary": "كشف إيلون ماسك عن مواصفات نموذج Grok 4.7 الجديد الذي سيتم إطلاقه قريباً، بالإضافة إلى Grok 4.8 الذي سيستخدم نموذجاً بحلقة 1.8 تريليون معلمة. هذه النماذج الجديدة تهدف إلى منافسة أفضل النماذج في السوق.",
+      "summaryEn": "Elon Musk revealed specifications for the new Grok 4.7 model to be launched soon, along with Grok 4.8 which will use a 1.8-trillion parameter looped model. These new models aim to compete with the best models in the market.",
       "category": "models",
       "importance": 4,
       "source": {
@@ -87,11 +115,25 @@
       "publishedAt": "2026-12-21"
     },
     {
-      "id": "n-2026-12-26-4",
-      "title": "النسخة الجديدة من ChatGPT للخدمات المالية تصبح أكثر ذكاءً مع GPT-6.3 Astra",
-      "titleEn": "New ChatGPT for Financial Services Gets Smarter with GPT-6.3 Astra",
-      "summary": "أطلقت OpenAI نسخة محدثة من ChatGPT للخدمات المالية مدعومة بنموذج GPT-6.3 Astra، مع قدرات محسنة على الاستدلال المالي وتحليل البيانات المعقدة.",
-      "summaryEn": "OpenAI has launched an updated version of ChatGPT for Financial Services powered by GPT-6.3 Astra, with enhanced capabilities for financial reasoning and complex data analysis.",
+      "id": "n-2026-12-26-11",
+      "title": "بايلو ألتو نتوركس تستحوذ على تيرا سيكيوريتي لمواجهة تهديدات أمن الذكاء الاصطناعي",
+      "titleEn": "Palo Alto Networks to Acquire Terra Security to Tackle AI Security Threats",
+      "summary": "أعلنت بايلو ألتو نتوركس عن استحواذها على تيرا سيكيوريتي لمساعدة المؤسسات على سد الثغرات الأمنية قبل استغلالها. هذه الاستحواذ يمثل تركيزاً متزايداً على أمن الذكاء الاصطناعي.",
+      "summaryEn": "Palo Alto Networks announced its acquisition of Terra Security to help organizations patch security flaws before they are exploited. This acquisition represents an increasing focus on AI security.",
+      "category": "companies",
+      "importance": 4,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      },
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "n-2026-12-26-6",
+      "title": "إطلاق ChatGPT للخدمات المالية مع GPT-6.3 Astra",
+      "titleEn": "Launch of ChatGPT for Financial Services with GPT-6.3 Astra",
+      "summary": "أطلقت OpenAI نسخة ChatGPT المخصصة للخدمات المالية مدعومة بنموذج GPT-6.3 Astra، الذي يوقد قدرات استدلال مالية أقوى. هذا التطور يمثل خطوة نحو التخصص في تطبيقات الذكاء الاصطناعي.",
+      "summaryEn": "OpenAI launched a specialized ChatGPT for Financial Services powered by GPT-6.3 Astra, offering stronger financial reasoning capabilities. This development represents a step toward specialization in AI applications.",
       "category": "tools",
       "importance": 3,
       "source": {
@@ -101,46 +143,32 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "id": "n-2026-12-26-6",
-      "title": "Z.ai تطلق أوزان GLM-5.4 مفتوحة المصدر على Hugging Face",
-      "titleEn": "Z.ai Releases Open-Source GLM-5.4 Weights on Hugging Face",
-      "summary": "أطلقت شركة Z.ai أوزان نموذج GLM-5.4 مفتوحة المصدر على منصة Hugging Face، مما يتيح للمطورين الوصول إلى النموذج المتقدم للاستخدام في تطبيقاتهم.",
-      "summaryEn": "Z.ai has released the GLM-5.4 model weights open-source on Hugging Face, allowing developers to access the advanced model for use in their applications.",
-      "category": "models",
+      "id": "n-2026-12-26-7",
+      "title": "ميتا تطلق Muse Image و Muse Video لتوليد الوسائط",
+      "titleEn": "Meta Launches Muse Image and Muse Video for Media Generation",
+      "summary": "أعلنت ميتا عن إطلاق Muse Image و Muse Video، وهي أدوات جديدة لتوليد الصور والفيديو باستخدام الذكاء الاصطناعي. هذه الأدوات تمثل توسعاً في قدرات توليد الوسائط المتقدمة.",
+      "summaryEn": "Meta announced the launch of Muse Image and Muse Video, new tools for generating images and videos using AI. These tools represent an expansion in advanced media generation capabilities.",
+      "category": "tools",
       "importance": 3,
       "source": {
-        "name": "Z.ai (news)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCenR6ai16QWMta0V0TE4zM0pYQlZHWlJDRXRTb18ydms3QjdKZ2ptaklaMnNNNWRCTnFRUkdzaE9FWWJSZGM5V2I1RU5fZ0JkS2UxaVRsb2ZZRVk0cXFULU1ZRHZ0ZVJ4Rmh1c3VaSDJUbFBMbWln?oc=5"
+        "name": "Meta AI",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
       },
-      "publishedAt": "2026-12-23"
+      "publishedAt": "2026-12-26"
     },
     {
-      "id": "n-2026-12-26-9",
-      "title": "إيلون ماسك: نموذج Grok 4.7 سيصل خلال 10 أيام وسيتفوق على كل النماذج الأخرى",
-      "titleEn": "Elon Musk Says Grok 4.7 Will Arrive in 10 Days and Will Beat Every Model",
-      "summary": "أعلن إيلون ماسك عن إطلاق نموذج Grok 4.7 خلال 10 أيdays، مع ادعاءات بأنه سيتفوق على جميع النماذج الأخرى في السوق من حيث الأداء والقدرات.",
-      "summaryEn": "Elon Musk announced the upcoming release of Grok 4.7 within 10 days, with claims that it will outperform all other models in the market in terms of performance and capabilities.",
-      "category": "models",
+      "id": "n-2026-12-26-8",
+      "title": "أنثروبيك تحديث دستور كلود وتعزضات السلامة",
+      "titleEn": "Anthropic Updates Claude's Constitution and Safety Measures",
+      "summary": "قامت أنثروبيك بتحديث دستور كلود الذي يصف السلوك المرغوب في تدريب النماذج، بالإضافة إلى تعزيز إجراءات السلامة. هذه التحديثات تهدف إلى تحسين موثوقية وسلامة أنظمة الذكاء الاصطناعي.",
+      "summaryEn": "Anthropic updated Claude's constitution, which describes the desired behavior in model training, along with enhancing safety measures. These updates aim to improve the reliability and safety of AI systems.",
+      "category": "tools",
       "importance": 3,
       "source": {
-        "name": "xAI (news)",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YzJ0WUd6THBWcFFicnhOWnVkaU9IYjF6ZktOSm1sbm5Xb0p3Y0cwc0c5ekZHZjR6dnRyeGtGazQtbXVYTHZScDlOeTNqMnpmTmh2WGNKaGJsR2FGYS1jTm9n?oc=5"
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
       },
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "n-2026-12-26-10",
-      "title": "Moonshot AI تستهدف الاكتتاب العام الأولي مع نموذج Kimi K3 الذي يرفع الإيرارات السنوية إلى 300 مليون دولار",
-      "titleEn": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M",
-      "summary": "تستهدف شركة Moonshot AI الاكتتاب العام الأولي بعد أن حقق نموذج Kimi 3 إيرارات سنوية تبلغ 300 مليون دولار، مما يعكس النمو السريع للشركة في سوق الذكاء الاصطناعي.",
-      "summaryEn": "Moonshot AI is targeting an IPO after its Kimi 3 model achieved $300 million in annual recurring revenue, reflecting the company's rapid growth in the AI market.",
-      "category": "companies",
-      "importance": 3,
-      "source": {
-        "name": "Moonshot AI (news)",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
-      },
-      "publishedAt": "2026-12-23"
+      "publishedAt": "2026-12-26"
     }
   ],
   "models": [
@@ -149,131 +177,153 @@
       "name": "Kimi K3.2 Flash",
       "org": "Moonshot",
       "releaseDate": "2026-12-22",
-      "highlights": "نموذج صغير مصمم للاستخدام اليومي مع قدرة على التعامل مع سياقات تصل إلى مليون كلمة، يركز على السرعة والكفاءة التكلفية.",
-      "highlightsEn": "A small model designed for everyday use with a context window of up to 1 million tokens, focusing on speed and cost efficiency.",
+      "highlights": "نموذج جديد يركز على السرعة والقدرة على الشراء، مصمم لأحمال العمل عالية الحجم. يمثل أول نموذج صغير للشركة للاستخدام اليومي.",
+      "highlightsEn": "New model focusing on speed and affordability, designed for high-volume workloads. Represents the company's first small model for everyday use.",
       "specs": {
         "context": "1M"
       },
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlc2WmdSSzlXY3Z1VFNZMlJSUnJTY1N0RGJBVGN6R2xIaFVYN0dyNkd3U3JhRW9pZ2ZLQkFpeTdHd3h0dmdET0xzNkVXSGEtdDdUU3pNNUVXdW9PcXZjX3VXTjQ0TE1BTE1ZdTBQNW1MeFR5Q1NmWUEwaUoyTWJKSUdkU0p5cW8xbzRkZ1daTWtJLUVGSDNCZ0hXVHdnUWVRRnhlanhXa3FiVlo1LUxNUGphYlFMcEZLQS1j?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckxLcWVpSEIxVVNoQlRmaml6cm1zS1o5SlFXTUhrRFpkcWR6aUR3ZWRrcURmTjRYc2dqMm83OS1hQlZBNXVNNk1RZWFieVZGRm9MakJBQnl5anVGRUZiczBGMWJsUUFLYkRYYmQxRkNGczVHdVJUdXZjRWVoR0hVQ0RwTVhlN2pzQ09Vcg?oc=5"
     },
     {
       "id": "m-2026-12-26-2",
       "name": "GLM-5.4",
       "org": "Z.ai",
-      "releaseDate": "2026-12-23",
-      "highlights": "نموذج مفتوح المصدر تم إطلاقه على منصة Hugging Face، مع قدرة معالجة متقدمة ومصمم للتطبيقات المتنوعة.",
-      "highlightsEn": "An open-source model launched on Hugging Face with advanced processing capabilities, designed for diverse applications.",
-      "specs": {},
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCenR6ai16QWMta0V0TE4zM0pYQlZHWlJDRXRTb18ydms3QjdKZ2ptaklaMnNNNWRCTnFRUkdzaE9FWWJSZGM5V2I1RU5fZ0JkS2UxaVRsb2ZZRVk0cXFULU1ZRHZ0ZVJ4Rmh1c3VaSDJUbFBMbWln?oc=5"
+      "releaseDate": "2026-12-22",
+      "highlights": "نموذج بأوزان مفتوحة وحد إيرادات قدره مليار دولار. متاح على منصات مثل Vercel Token Pass.",
+      "highlightsEn": "Model with open weights and a $1 billion revenue cap. Available on platforms like Vercel Token Pass.",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTHptaENCb3ZudUJXV1BFWm9nbjNFcjV5MFJFZXZ5UmdNaE9hb1B1dzNDZzV6WmtLNFpUcjlCZTlfblRscmY4aE9JSU9CWkQxVnRERXRFZmhsTHB5Q216Q1pn?oc=5"
     },
     {
       "id": "m-2026-12-26-3",
-      "name": "Grok 3T",
-      "org": "xAI",
-      "releaseDate": "2026-12-21",
-      "highlights": "نموذج عملاق بـ 3 تريليون معلمة، مع تقارير عن قدرات استثنائية في معالجة اللغة الطبيعية والاستدلال.",
-      "highlightsEn": "A massive 3T-parameter model with reports of exceptional capabilities in natural language processing and reasoning.",
-      "specs": {},
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KWXZDbnJnbzFQQkZOZnhrTHpUbGROal9UcFFzaUtRUXB4WnBQc19kdFVnWklxTzJ5RGpyZGY3cnJLQ0k0ZkFvVFA1czloRGM2Nl84SG9ka2Z6LV9zVGxQbGltU2x6U1I3aHpVOHNfMk1yWmxVb21HS2VB?oc=5"
+      "name": "DeepSeek V4.1-Flash",
+      "org": "DeepSeek",
+      "releaseDate": "2026-12-22",
+      "highlights": "نموذج جديد يمكنه استخدام جهاز الكمبيوتر الخاص بالمستخدم. يتغلب على النماذج المنافسة في الاختبارات.",
+      "highlightsEn": "New model capable of using the user's computer. Outperforms competing models in benchmarks.",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5"
     },
     {
       "id": "m-2026-12-26-4",
       "name": "Grok 4.7",
       "org": "xAI",
-      "releaseDate": "2026-12-23",
-      "highlights": "النسخة المحدثة من نموذج Grok مع ادعاءات بالتفوق على جميع النماذج الأخرى في السوق.",
-      "highlightsEn": "The updated version of the Grok model with claims of outperforming all other models in the market.",
-      "specs": {},
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YzJ0WUd6THBWcFFicnhOWnVkaU9IYjF6ZktOSm1sbm5Xb0p3Y0cwc0c5ekZHZjR6dnRyeGtGazQtbXVYTHZScDlOeTNqMnpmTmh2WGNKaGJsR2FGYS1jTm9n?oc=5"
+      "releaseDate": "2026-12-22",
+      "highlights": "نموذج جديد من إيلون ماسك سيتم إطلاقه قريباً. يهدف إلى منافسة أفضل النماذج في السوق.",
+      "highlightsEn": "New model from Elon Musk to be launched soon. Aims to compete with the best models in the market.",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5"
     },
     {
       "id": "m-2026-12-26-5",
-      "name": "V4.1-Flash",
-      "org": "DeepSeek",
+      "name": "Muse Spark 1.1",
+      "org": "Meta",
       "releaseDate": "2026-12-22",
-      "highlights": "نموذج متطور يمكنه استخدام موارد جهاز الكمبيوتر المحلي، مع قدرات مذهلة في اختراق تطبيقات الويب بسرعة.",
-      "highlightsEn": "An advanced model capable of using local computer resources, with impressive capabilities for rapidly breaking into web applications.",
-      "specs": {},
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5"
+      "highlights": "تحديث لنموذج Muse من ميتا لتحسين قدرات توليد الوسائط.",
+      "highlightsEn": "Update to Meta's Muse model to improve media generation capabilities.",
+      "specs": {
+        "context": "1M"
+      },
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
     },
     {
       "id": "m-2026-12-26-6",
       "name": "GPT-6.3 Astra",
       "org": "OpenAI",
       "releaseDate": "2026-12-22",
-      "highlights": "نموذج متخصص للخدمات المالية مع قدرات محسنة على الاستدلال المالي وتحليل البيانات المعقدة.",
-      "highlightsEn": "A specialized model for financial services with enhanced capabilities for financial reasoning and complex data analysis.",
-      "specs": {},
+      "highlights": "نموذج جديد مدعوم في ChatGPT للخدمات المالية، مع قدرات استدلال مالية أقوى.",
+      "highlightsEn": "New model powered in ChatGPT for Financial Services, with stronger financial reasoning capabilities.",
+      "specs": {
+        "context": "1M"
+      },
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   ],
   "highlights": [
     {
       "id": "h-2026-12-26-1",
-      "text": "تستهدف شركة Moonshot AI الاكتتاب العام الأولي بعد أن حقق نموذج Kimi 3 إيرارات سنوية تبلغ 300 مليون دولار، مما يعكس النمو السريع للشركة في سوق الذكاء الاصطناعي.",
-      "textEn": "Moonshot AI is targeting an IPO after its Kimi 3 model achieved $300 million in annual recurring revenue, reflecting the company's rapid growth in the AI market.",
+      "text": "Moonshot AI تحقق من نموذج Kimi K3 الذي يقود إيراداتها المتكررة إلى 300 مليون دولار",
+      "textEn": "Moonshot AI achieves Kimi K3 model driving recurring revenue to $300M",
       "level": "info",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5"
     },
     {
       "id": "h-2026-12-26-2",
-      "text": "كشفت تقارير أن نموذج DeepSeek الجديد يمكنه اختراق بعض تطبيقات الويب في أقل من خمس دقائق، مما يثير مخاوف أمنية كبيرة حول قدرات النماذج الحديثة.",
-      "textEn": "Reports reveal that the new DeepSeek model can break into some web applications in under five minutes, raising significant security concerns about modern model capabilities.",
-      "level": "warning",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5"
+      "text": "Z.ai تفتح GLM-5.4 بأوزان مفتوحة وحد إيرادات قدره مليار دولار",
+      "textEn": "Z.ai opens GLM-5.4 with open weights and $1B revenue cap",
+      "level": "info",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YLU1Jai12ODM3TmsxNl9kTVFkQ1dKdWZMOHBfblFNMzFLYW40djBDNWVvR25VVm85OGFqOE5RbnFfVnVrQlNadzN4X1RnaEhlLVIyeEFILTYxVjAyR3NudEI1aDNNUVJHMGNZS2Vn?oc=5"
     },
     {
       "id": "h-2026-12-26-3",
-      "text": "كشف إيلون ماسك عن نموذج Grok الجديد بـ 3 تريليون معلمة، مع تقارير متضاربة حول المواصفات الدقيقة للنموذج وتوقعات بإطلاق نسخة 4.7 قريباً.",
-      "textEn": "Elon Musk teased a new 3T-parameter Grok model, with conflicting reports on the exact specifications and expectations for a 4.7 version release soon.",
+      "text": "بايلو ألتو نتوركس تستحوذ على تيرا سيكيوريتي لمواجهة تهديدات أمن الذكاء الاصطناعي",
+      "textEn": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "level": "info",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KWXZDbnJnbzFQQkZOZnhrTHpUbGROal9UcFFzaUtRUXB4WnBQc19kdFVnWklxTzJ5RGpyZGY3cnJLQ0k0ZkFvVFA1czloRGM2Nl84SG9ka2Z6LV9zVGxQbGltU2x6U1I3aHpVOHNfMk1yWmxVb21HS2VB?oc=5"
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     }
   ],
   "security": [
     {
       "id": "sec-2026-12-26-1",
-      "title": "نموذج DeepSeek يمكن اختراق تطبيقات الويب في أقل من خمس دقائق",
-      "titleEn": "DeepSeek Model Can Break Into Web Apps in Under Five Minutes",
-      "summary": "كشفت تقارير أن نموذج DeepSeek الجديد يمكنه اختراق بعض تطبيقات الويب في أقل من خمس دقائق باستخدام تقنيات الاختراق التلقائي، مما يثير مخاوف أمنية كبيرة حول قدرات النماذج الحديثة.",
-      "summaryEn": "Reports reveal that the new DeepSeek model can break into some web applications in under five minutes using automated hacking techniques, raising significant security concerns about modern model capabilities.",
-      "type": "breach",
-      "severity": "critical",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5",
-      "source": "DeepSeek (news)",
-      "date": "2026-12-21"
+      "title": "بايلو ألتو نتوركس تستحوذ على تيرا سيكيوريتي لمواجهة تهديدات أمن الذكاء الاصطناعي",
+      "titleEn": "Palo Alto Networks to Acquire Terra Security to Tackle AI Security Threats",
+      "summary": "أعلنت بايلو ألتو نتوركس عن استحواذها على تيرا سيكيوريتي لمساعدة المؤسسات على سد الثغرات الأمنية قبل استغلالها. يهدف هذا الاستحواذ إلى مواجهة التهديدات الأمنية الناشئة عن تطورات الذكاء الاصطناعي.",
+      "summaryEn": "Palo Alto Networks announced its acquisition of Terra Security to help organizations patch security flaws before they are exploited. This acquisition aims to address emerging security threats from AI developments.",
+      "type": "policy",
+      "severity": "warning",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-23"
     },
     {
       "id": "sec-2026-12-26-2",
-      "title": "زيادة 3000% في استدعاءات الاستجابة لهجمات السيبرانوفيس",
-      "titleEn": "3,000% Jump in Cyberattack Response Calls",
-      "summary": "أظهرت بيانات Cloudflare زيادة بنسبة 3000% في استدعاءات الاستجابة لهجمات السيبرانوفيس في ديسمبر، حيث تسمح أدوات القرصنة المدعومة بالذكاء الاصطناعي للمهاجمين بتسريع هجماتهم بشكل كبير.",
-      "summaryEn": "Cloudflare data shows a 3,000% increase in cyberattack response calls in December, as AI-powered hacking tools allow attackers to significantly accelerate their attacks.",
+      "title": "كلودفلير تبلغ عن زيادة 3000% في استدعاءات الاستجابة لهجمات السيبران في ديسمبر",
+      "titleEn": "Cloudflare Reports 3,000% Jump in Cyberattack Response Calls in December",
+      "summary": "أبلغت كلودفلير عن زيادة هائلة بلغت 3000% في استدعاءات استجابة الهجمات السيبرانية في ديسمبر، حيث تسمح أدوات القرصنة المدعومة بالذكاء الاصطناعي للمهاجمين، بما في ذلك الدول، بتسريع هجماتهم بشكل كبير.",
+      "summaryEn": "Cloudflare reported a massive 3,000% increase in cyberattack response calls in December, as AI-powered hacking tools allow attackers, including nation-states, to significantly accelerate their attacks.",
       "type": "breach",
-      "severity": "warning",
+      "severity": "critical",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch AI",
       "date": "2026-12-23"
     },
     {
       "id": "sec-2026-12-26-3",
-      "title": "استخدام الذكاء الاصطناعي لاستعادة الوثائق الممزقة",
-      "titleEn": "AI Used to Recover Shredded Documents",
-      "summary": "أصبحت تقنية استعادة الوثائق الممزقة باستخدام الذكاء الاصطناعي متاحة الآن بشكل شائع، حيث يمكن لنماذج مثل GPT-6.3 Astra استعادة محتوى الوثائق الممزقة بشكل فعال.",
-      "summaryEn": "Technology for recovering shredded documents using AI is now commonly available, with models like GPT-6.3 Astra effectively able to restore content from shredded documents.",
+      "title": "نموذج DeepSeek الجديد يمكن اختراق بعض تطبيقات الويب في أقل من خمس دقائق",
+      "titleEn": "DeepSeek's New Model Can Break Into Some Web Apps in Under Five Minutes",
+      "summary": "كشفت DeepSeek عن نموذجها الجديد المفتوح المصدر الذي يمكنه اختراق بعض تطبيقات الويب في أقل من خمس دقائق بتكلفة تصل إلى 23 سنتاً فقط. هذا النموذج يظهر قدرات متطورة في اختراق الأنظمة.",
+      "summaryEn": "DeepSeek unveiled its new open-source model that can break into some web applications in under five minutes for as little as 23 cents. This model shows advanced capabilities in system penetration.",
       "type": "breach",
-      "severity": "warning",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-18"
+      "severity": "critical",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekJJWk9pWXdHNF9TUWt6Qi14QWZoWm1VYVY0UEpFMm5Bd3A4Zl80QzFkdjV3LXNZcGU2VWExUlhhR1lmLWwyVkpSLUx0LUZ1QnVEYjFZM1RjaU1GYUlnbFY2d0tqLXJaLXByTXJ0Q2g1d3dlVVVUbHZhTVpUT2RmamtGSjd0NU5QOWNoU21IVFA5SDVINTFOM1BEOG0tT3dSeWFBS1UwZGpIcW5tZkdRN3RmVmJwTEd1TE85czFGVlBjTXZzYTI40gHHAUFVX3lxTE9TRTQzNTd6N0NXWUdnWXo2djdnWHc5dEpaQW1YN0dxYlpBZUJ3ZHZxMmloelZsMnZhWTBNSEdUWU45N29fM1MwMEJuV2djVmhxaUd5YXh6N2gxek1PUzNocmVkWFR2WlJUUGRaVGJ5OHkwbVdmQ1ZyS05lTXA4MEhQRURyV1JBdFlkNzg5WktvQXlNY0stRUVXS1Z6VHFEb1lXWVU0ZWFjWWZ5aHctZjRnSGl1YzlRcXUxTWtmX1dpeTJyeW5ZX2s?oc=5",
+      "source": "DeepSeek (news)",
+      "date": "2026-12-22"
     },
     {
       "id": "sec-2026-12-26-4",
-      "title": "إيجاد الثغرات القانونية بواسطة الذكاء الاصطناعي",
-      "titleEn": "AI Finding Legal Loopholes",
-      "summary": "كشف مقال 'اختراق القانون' عن قدرة الذكاء الاصطناعي على إيجاد الثغرات والثغرات الأمنية في الأنظمة القانونية والبرمجية، مما يمثل تحديًا جديدًا لأمن الأنظمة.",
-      "summaryEn": "The 'Hacking the Law' article reveals AI's ability to find loopholes and security vulnerabilities in legal and software systems, presenting a new challenge for system security.",
-      "type": "prompt-injection",
+      "title": "جوجل دموند تقدم إشرافاً أمنياً فورياً لوكالات الذكاء الاصطناعي",
+      "titleEn": "Google DeepMind Introduces Real-time Security Oversight for AI Agents",
+      "summary": "قدمت Google DeepMind تقييماً مبكراً لوكلان الأمن المدمج الذي يوفر إشرافاً أمنياً فورياً لوكالات الذكاء الاصطناعي. هذا التطور يهدف إلى حماية الأنظمة من الاستغلال غير المصرح به.",
+      "summaryEn": "Google DeepMind provided an early assessment of its built-in security oversight agent, offering real-time security oversight for AI agents. This development aims to protect systems from unauthorized exploitation.",
+      "type": "policy",
+      "severity": "warning",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "sec-2026-12-26-5",
+      "title": "الذكاء الاصطناعي يجد ثغرات في القوانين",
+      "titleEn": "AI Finds Loopholes in Laws",
+      "summary": "كتب برايس شناير في 2021 عن أذكاء人工 finding vulnerabilities and exploits in legal systems. هذه الظاهرة تظهر كيف يمكن للذكاء الاصطناعي اكتشاف الثغرات في الأنظمة القانونية التي قد لا يراها البشر.",
+      "summaryEn": "Bruce Schneier wrote in 2021 about AIs finding vulnerabilities and exploits in legal systems. This phenomenon shows how AI can discover loopholes in legal systems that humans might not see.",
+      "type": "breach",
       "severity": "warning",
       "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
       "source": "Schneier on Security",
@@ -336,117 +386,117 @@
         "score": "54.5"
       }
     ],
-    "highlights": "يُظهر الترتيب الحالي سيطرة شركة Anthropic على المراكز العشرة الأولى، حيث تحتل 5 مراكز من أصل 10، مع ظهور Claude Opus 5.6 في المركز الأول بفارق كبير عن بقية النماذج. كما نلاحظ منافسة قوية بين نماذج OpenAI و Google في المراكز المتقدمة، مع وجود سباق محموم في المراكز من 5 إلى 10.",
-    "highlightsEn": "The current ranking shows Anthropic's dominance in the top 10 positions, holding 5 out of 10 spots, with Claude Opus 5.6 leading by a significant margin. We also notice strong competition between OpenAI and Google models in advanced positions, with a tight race from positions 5 to 10."
+    "highlights": "يحقق Claude Opus 5.6 المرتبة الأولى كنموذج جديد بنتيجة مرتفعة بشكل ملحوظ. هناك منافسة قوية بين نماذج Claude المتعددة في المراكز العليا، بينما يظهر GPT-6.3 Astra كمنافس قوي في المركز الخامس.",
+    "highlightsEn": "Claude Opus 5.6 achieves the top rank as a new model with a notably high score. There's intense competition among multiple Claude models in the top positions, while GPT-6.3 Astra emerges as a strong competitor in fifth place."
   },
   "knowledgeEntry": {
-    "id": "k-2026-12-26-ضبط-النماذج-الصغيرة-للوظائف-المحددة",
-    "title": "ضبط النماذج الصغيرة للوظائف المحددة",
-    "titleEn": "Fine-tuning Small Models for Specific Tasks",
-    "why": "يساعد ضبط النماذج الصغيرة (Fine-tuning) على تحويل النماذج العامة إلى متخصصة في مهام محددة، مما يحسن الدقة والأداء بشكل كبير مع تقليل التكاليف مقارنة باستخدام نماذج ضخمة.",
-    "whyEn": "Fine-tuning helps transform general models into specialists for specific tasks, significantly improving accuracy and performance while reducing costs compared to using large models.",
+    "id": "k-2026-12-26-تقييم-النماذج-الأخلاقية",
+    "title": "تقييم النماذج الأخلاقية",
+    "titleEn": "Evaluating Ethical AI Models",
+    "why": "يضمن تقييم النماذج الأخلاقية أن أنظمة الذكاء الاصطناعي تعمل بشكل عادل وشفاف ومسؤول، مما يقلل من التحيزات المحتملة ويحافظ على الثقة في التطبيقات القائمة على الذكاء الاصطناعي.",
+    "whyEn": "Evaluating ethical AI models ensures that AI systems operate fairly, transparently, and responsibly, reducing potential biases and maintaining trust in AI-powered applications.",
     "difficulty": "intermediate",
-    "track": "building",
+    "track": "security",
     "steps": [
       {
-        "title": "تحديد المهمة والمجال",
-        "detail": "حدد بدقة المهمة التي تريد تحسين النموذج لها، وجمع مجموعة بيانات متخصصة في هذا المجال."
+        "title": "تحديد معايير التقييم الأخلاقي",
+        "detail": "حدد المعايير الأساسية للتقييم الأخلاقي مثل الإنصاف والشفافية والمساءلة والخصوصية والسلامة. تأكد من أن هذه المعايير تتوافق مع المبادئ التوجيهية المناسبة لصناعتك واللوائح المحلية."
       },
       {
-        "title": "اختيار النموذج الأساسي",
-        "detail": "اختر نموذجًا صغيرًا مناسبًا للمهمة، مثل DistilBERT أو TinyBERT للنصوص، أو MobileNet للصور."
+        "title": "جمع البيانات للتدقيق",
+        "detail": "قم بجمع مجموعة متنوعة من البيانات للتدقيق، وتأكد من تغطيتها لمختلف السيناريوهات والفئات السكانية. قم بتوثيق عملية جمع البيانات وأساليبك لضمان الشفافية."
       },
       {
-        "title": "تحضير البيانات",
-        "detail": "نظم بياناتك بشكل صحيح، مع مراعاة التنسيق المطلوب للنموذج، وقسمها إلى مجموعات تدريب وتحقق."
+        "title": "تنفيذ اختبارات التحيز",
+        "detail": "نفذ اختبارات التحيز باستخدام مجموعات بيانات متنوعة لتحديد أي تحيزات محتملة في النموذج. استخدم مقاييس مثل معدلات الدقة عبر المجموعات المختلفة وتحليل الأخطاء حسب الفئات."
       },
       {
-        "title": "تنفيذ عملية الضبط",
-        "detail": "استخدم مكتبات مثل Hugging Face Transformers لتنفيذ عملية الضبط، مع مراقبة مؤشرات الأداء أثناء التدريب."
+        "title": "تقييم الشفافية",
+        "detail": "تقييم مدى قدرة النموذج على شرح قراراته. تأكد من أن النموذج يوفر تفسيرات واضحة وقابلة للفهم لعملياته وقراراته، خاصة في الحالات الحرجة."
       },
       {
-        "title": "تقييم النموذج",
-        "detail": "اختبر النموذج الجديد على بيانات غير معروفة للتأكد من أدائه الجيد خارج مجموعة التدريب."
+        "title": "التدقيق المستمر",
+        "detail": "أنشئ آليات للمراجعة المستمرة لتقييم النموذج في بيئات التشغيل الفعلية. حدد مؤشرات الأداء الرئيسية (KPIs) لتتبع الأداء الأخلاقي مع مرور الوقت."
       }
     ],
     "stepsEn": [
       {
-        "title": "Define the task and domain",
-        "detail": "Precisely define the task you want to improve the model for, and collect a specialized dataset in this domain."
+        "title": "Define ethical evaluation criteria",
+        "detail": "Establish core evaluation criteria such as fairness, transparency, accountability, privacy, and safety. Ensure these criteria align with relevant industry guidelines and local regulations."
       },
       {
-        "title": "Choose the base model",
-        "detail": "Select a suitable small model for the task, such as DistilBERT or TinyBERT for text, or MobileNet for images."
+        "title": "Collect audit data",
+        "detail": "Gather diverse datasets for auditing, ensuring they cover various scenarios and demographic groups. Document your data collection methods and processes to maintain transparency."
       },
       {
-        "title": "Prepare the data",
-        "detail": "Organize your data correctly, following the model's required format, and split it into training and validation sets."
+        "title": "Implement bias testing",
+        "detail": "Conduct bias testing using diverse datasets to identify potential biases in the model. Use metrics like accuracy rates across different groups and error analysis by category."
       },
       {
-        "title": "Implement fine-tuning",
-        "detail": "Use libraries like Hugging Face Transformers to implement the fine-tuning process, monitoring performance metrics during training."
+        "title": "Evaluate transparency",
+        "detail": "Assess the model's ability to explain its decisions. Ensure the model provides clear, understandable explanations for its operations and decisions, especially in critical cases."
       },
       {
-        "title": "Evaluate the model",
-        "detail": "Test the new model on unseen data to ensure good performance outside the training set."
+        "title": "Continuous auditing",
+        "detail": "Establish mechanisms for continuous review to evaluate the model in real-world operational environments. Define key performance indicators (KPIs) to track ethical performance over time."
       }
     ],
-    "code": "from transformers import DistilBertTokenizer, DistilBertForSequenceClassification, Trainer, TrainingArguments\nimport torch\n\n# Load tokenizer and model\ntokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')\nmodel = DistilBertForSequenceClassification.from_pretrained('distilbert-base-uncased', num_labels=2)\n\n# Tokenize dataset\ntrain_encodings = tokenizer(train_texts, truncation=True, padding=True)\nval_encodings = tokenizer(val_texts, truncation=True, padding=True)\n\n# Create torch datasets\nclass IMDbDataset(torch.utils.data.Dataset):\n    def __init__(self, encodings, labels):\n        self.encodings = encodings\n        self.labels = labels\n\n    def __getitem__(self, idx):\n        item = {key: torch.tensor(val[idx]) for key, val in self.encodings.items()}\n        item['labels'] = torch.tensor(self.labels[idx])\n        return item\n\n    def __len__(self):\n        return len(self.labels)\n\ntrain_dataset = IMDbDataset(train_encodings, train_labels)\nval_dataset = IMDbDataset(val_encodings, val_labels)\n\n# Define training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=64,\n    warmup_steps=500,\n    weight_decay=0.01,\n    logging_dir='./logs',\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=val_dataset\n)\n\n# Fine-tune the model\ntrainer.train()",
+    "code": "",
     "resources": [
       {
-        "name": "Hugging Face Fine-tuning Tutorial",
-        "url": "https://huggingface.co/docs/transformers/training"
+        "name": "AI Ethics Guidelines",
+        "url": "https://www.oecd.ai/en/ai-principles"
       },
       {
-        "name": "DistilBERT Documentation",
-        "url": "https://huggingface.co/docs/transformers/model_doc/distilbert"
+        "name": "Fairness Indicators",
+        "url": "https://www.tensorflow.org/tfx/guide/fairness_indicators"
       },
       {
-        "name": "Fine-tuning Best Practices",
-        "url": "https://huggingface.co/docs/transformers/training_best_practices"
+        "name": "Responsible AI Toolkit",
+        "url": "https://www.microsoft.com/en-us/ai/responsible-ai"
       }
     ],
     "tags": [
-      "ضبط النماذج",
-      "التعلم العميق",
-      "معالجة اللغات الطبيعية",
-      "NLP"
+      "أخلاقيات",
+      "تقييم",
+      "شفافية",
+      "تحيز"
     ],
-    "quickRef": "الضبط الدقيق (Fine-tuning) هو عملية تدريب نموذج مسبق التدريب على بيانات متخصصة لتحسين أدائه في مهمة محددة.",
-    "quickRefEn": "Fine-tuning is the process of training a pre-trained model on specialized data to improve its performance on a specific task.",
+    "quickRef": "تقييم النماذج الأخلاقية: تحديد المعايير، جمع البيانات، اختبار التحيز، تقييم الشفافية، التدقيق المستمر",
+    "quickRefEn": "Ethical Model Evaluation: Define criteria, collect data, test bias, evaluate transparency, continuous auditing",
     "quiz": [
       {
-        "q": "ما هو الهدف الرئيسي من عملية ضبط النماذج (Fine-tuning)؟",
+        "q": "ما هو أول خطوة في تقييم نموذج الذكاء الاصطناعي من حيث الأخلاق؟",
         "options": [
-          "تقليل حجم النموذج",
-          "تحسين أداء النموذج في مهمة محددة",
-          "زيادة سرعة النموذج",
-          "تقليل تكاليف التدريب"
+          "جمع البيانات",
+          "تحديد معايير التقييم الأخلاقي",
+          "تنفيذ اختبارات التحيز",
+          "تقييم الشفافية"
         ],
         "answer": 1,
-        "explain": "الهدف الرئيسي من عملية الضبط الدقيق هو تحويل النموذج العام إلى متخصص في مهمة محددة، مما يحسن دقته وأدائه في تلك المهمة المحددة."
+        "explain": "الخطوة الأولى هي تحديد معايير التقييم الأخلاقي مثل الإنصاف والشفافية والمساءلة والخصوصية والسلامة."
       },
       {
-        "q": "أي من الخيارات التالية ليس خطوة أساسية في عملية ضبط النموذج؟",
+        "q": "ما هي الأداة التي يمكن استخدامها لقياس التحيز في نماذج الذكاء الاصطناعي؟",
         "options": [
-          "تحديد المهمة والمجال",
-          "اختيار النموذج الأساسي",
-          "تحضير البيانات",
-          "زيادة حجم النموذج"
+          "مقاييس الدقة عبر المجموعات المختلفة",
+          "سرعة المعالجة",
+          "استهلاك الطاقة",
+          "حجم النموذج"
         ],
-        "answer": 3,
-        "explain": "زيادة حجم النموذج ليست خطوة أساسية في عملية الضبط الدقيق. في الواقع، الضبط الدقيق غالبًا ما يتم على نماذج صغيرة لتقليل التكاليز وزيادة الكفاءة."
+        "answer": 0,
+        "explain": "مقاييس الدقة عبر المجموعات المختلفة تساعد في تحديد أي تحيزات محتملة في النموذج من خلال مقارنة الأداء عبر فئات مختلفة."
       },
       {
-        "q": "ما هو الفائدة الرئيسية لاستخدام نماذج صغيرة عملية الضبط الدقيق؟",
+        "q": "لماذا يعتبر التدقيق المستمر مهمًا لتقييم النماذج الأخلاقية؟",
         "options": [
-          "دقة أعلى من النماذج الكبيرة",
-          "تكاليف تشغيل أقل",
-          "سرعة تدريب أسرع",
-          "كل ما سبق"
+          "للحصول على نتائج سريعة",
+          "لتتبع الأداء الأخلاقي مع مرور الوقت في بيئات التشغيل الفعلية",
+          "لخفض تكاليف التطوير",
+          "لزيادة دقة النموذج"
         ],
-        "answer": 3,
-        "explain": "استخدام نماذج صغيرة في عملية الضبط الدقيق يوفر مزايا متعددة: دقة مقاربة للنماذج الكبيرة، تكاليف تشغيل أقل، وسرعة تدريب أسرع، مما يجعلها خيارًا مثاليًا للتطبيقات العملية."
+        "answer": 1,
+        "explain": "التدقيق المستمر يسمح بتتبع الأداء الأخلاقي للنموذج في بيئات التشغيل الفعلية مع مرور الوقت، مما يضمن استمرارية الامتثال للمبادئ الأخلاقية."
       }
     ],
     "addedAt": "2026-12-26"
