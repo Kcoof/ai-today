@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "id": "k-2026-12-26-ضبط-النماذج-الصغيرة-للوظائف-المحددة",
+      "title": "ضبط النماذج الصغيرة للوظائف المحددة",
+      "titleEn": "Fine-tuning Small Models for Specific Tasks",
+      "why": "يساعد ضبط النماذج الصغيرة (Fine-tuning) على تحويل النماذج العامة إلى متخصصة في مهام محددة، مما يحسن الدقة والأداء بشكل كبير مع تقليل التكاليف مقارنة باستخدام نماذج ضخمة.",
+      "whyEn": "Fine-tuning helps transform general models into specialists for specific tasks, significantly improving accuracy and performance while reducing costs compared to using large models.",
+      "difficulty": "intermediate",
+      "track": "building",
+      "steps": [
+        {
+          "title": "تحديد المهمة والمجال",
+          "detail": "حدد بدقة المهمة التي تريد تحسين النموذج لها، وجمع مجموعة بيانات متخصصة في هذا المجال."
+        },
+        {
+          "title": "اختيار النموذج الأساسي",
+          "detail": "اختر نموذجًا صغيرًا مناسبًا للمهمة، مثل DistilBERT أو TinyBERT للنصوص، أو MobileNet للصور."
+        },
+        {
+          "title": "تحضير البيانات",
+          "detail": "نظم بياناتك بشكل صحيح، مع مراعاة التنسيق المطلوب للنموذج، وقسمها إلى مجموعات تدريب وتحقق."
+        },
+        {
+          "title": "تنفيذ عملية الضبط",
+          "detail": "استخدم مكتبات مثل Hugging Face Transformers لتنفيذ عملية الضبط، مع مراقبة مؤشرات الأداء أثناء التدريب."
+        },
+        {
+          "title": "تقييم النموذج",
+          "detail": "اختبر النموذج الجديد على بيانات غير معروفة للتأكد من أدائه الجيد خارج مجموعة التدريب."
+        }
+      ],
+      "stepsEn": [
+        {
+          "title": "Define the task and domain",
+          "detail": "Precisely define the task you want to improve the model for, and collect a specialized dataset in this domain."
+        },
+        {
+          "title": "Choose the base model",
+          "detail": "Select a suitable small model for the task, such as DistilBERT or TinyBERT for text, or MobileNet for images."
+        },
+        {
+          "title": "Prepare the data",
+          "detail": "Organize your data correctly, following the model's required format, and split it into training and validation sets."
+        },
+        {
+          "title": "Implement fine-tuning",
+          "detail": "Use libraries like Hugging Face Transformers to implement the fine-tuning process, monitoring performance metrics during training."
+        },
+        {
+          "title": "Evaluate the model",
+          "detail": "Test the new model on unseen data to ensure good performance outside the training set."
+        }
+      ],
+      "code": "from transformers import DistilBertTokenizer, DistilBertForSequenceClassification, Trainer, TrainingArguments\nimport torch\n\n# Load tokenizer and model\ntokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')\nmodel = DistilBertForSequenceClassification.from_pretrained('distilbert-base-uncased', num_labels=2)\n\n# Tokenize dataset\ntrain_encodings = tokenizer(train_texts, truncation=True, padding=True)\nval_encodings = tokenizer(val_texts, truncation=True, padding=True)\n\n# Create torch datasets\nclass IMDbDataset(torch.utils.data.Dataset):\n    def __init__(self, encodings, labels):\n        self.encodings = encodings\n        self.labels = labels\n\n    def __getitem__(self, idx):\n        item = {key: torch.tensor(val[idx]) for key, val in self.encodings.items()}\n        item['labels'] = torch.tensor(self.labels[idx])\n        return item\n\n    def __len__(self):\n        return len(self.labels)\n\ntrain_dataset = IMDbDataset(train_encodings, train_labels)\nval_dataset = IMDbDataset(val_encodings, val_labels)\n\n# Define training arguments\ntraining_args = TrainingArguments(\n    output_dir='./results',\n    num_train_epochs=3,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=64,\n    warmup_steps=500,\n    weight_decay=0.01,\n    logging_dir='./logs',\n)\n\n# Create trainer\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=train_dataset,\n    eval_dataset=val_dataset\n)\n\n# Fine-tune the model\ntrainer.train()",
+      "resources": [
+        {
+          "name": "Hugging Face Fine-tuning Tutorial",
+          "url": "https://huggingface.co/docs/transformers/training"
+        },
+        {
+          "name": "DistilBERT Documentation",
+          "url": "https://huggingface.co/docs/transformers/model_doc/distilbert"
+        },
+        {
+          "name": "Fine-tuning Best Practices",
+          "url": "https://huggingface.co/docs/transformers/training_best_practices"
+        }
+      ],
+      "tags": [
+        "ضبط النماذج",
+        "التعلم العميق",
+        "معالجة اللغات الطبيعية",
+        "NLP"
+      ],
+      "quickRef": "الضبط الدقيق (Fine-tuning) هو عملية تدريب نموذج مسبق التدريب على بيانات متخصصة لتحسين أدائه في مهمة محددة.",
+      "quickRefEn": "Fine-tuning is the process of training a pre-trained model on specialized data to improve its performance on a specific task.",
+      "quiz": [
+        {
+          "q": "ما هو الهدف الرئيسي من عملية ضبط النماذج (Fine-tuning)؟",
+          "options": [
+            "تقليل حجم النموذج",
+            "تحسين أداء النموذج في مهمة محددة",
+            "زيادة سرعة النموذج",
+            "تقليل تكاليف التدريب"
+          ],
+          "answer": 1,
+          "explain": "الهدف الرئيسي من عملية الضبط الدقيق هو تحويل النموذج العام إلى متخصص في مهمة محددة، مما يحسن دقته وأدائه في تلك المهمة المحددة."
+        },
+        {
+          "q": "أي من الخيارات التالية ليس خطوة أساسية في عملية ضبط النموذج؟",
+          "options": [
+            "تحديد المهمة والمجال",
+            "اختيار النموذج الأساسي",
+            "تحضير البيانات",
+            "زيادة حجم النموذج"
+          ],
+          "answer": 3,
+          "explain": "زيادة حجم النموذج ليست خطوة أساسية في عملية الضبط الدقيق. في الواقع، الضبط الدقيق غالبًا ما يتم على نماذج صغيرة لتقليل التكاليز وزيادة الكفاءة."
+        },
+        {
+          "q": "ما هو الفائدة الرئيسية لاستخدام نماذج صغيرة عملية الضبط الدقيق؟",
+          "options": [
+            "دقة أعلى من النماذج الكبيرة",
+            "تكاليف تشغيل أقل",
+            "سرعة تدريب أسرع",
+            "كل ما سبق"
+          ],
+          "answer": 3,
+          "explain": "استخدام نماذج صغيرة في عملية الضبط الدقيق يوفر مزايا متعددة: دقة مقاربة للنماذج الكبيرة، تكاليف تشغيل أقل، وسرعة تدريب أسرع، مما يجعلها خيارًا مثاليًا للتطبيقات العملية."
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
       "id": "k-2026-12-25-أساسيات-أمان-الذكاء-الاصطناعي",
       "title": "أساسيات أمان الذكاء الاصطناعي",
       "titleEn": "AI Safety Basics",
